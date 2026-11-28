@@ -1,11 +1,30 @@
 {
- "updated": "2026-11-28T21:55:38.014Z",
+ "updated": "2026-11-28T22:29:43.279Z",
  "items": [
+  {
+   "title": "Man arrested on suspicion of murdering girl, 16",
+   "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-28T22:23:48.000Z"
+  },
+  {
+   "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-28T22:03:14.000Z"
+  },
   {
    "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
    "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-11-28T21:22:56.000Z"
+  },
+  {
+   "title": "Traffic deaths hit historic low — and more good news from this week: November 28, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026",
+   "source": "Good Good Good",
+   "published": "2026-11-28T13:00:00.000Z",
+   "good": true
   },
   {
    "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
@@ -20,17 +39,17 @@
    "published": "2026-11-28T19:54:16.000Z"
   },
   {
-   "title": "Traffic deaths hit historic low — and more good news from this week: November 28, 2026",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026",
-   "source": "Good Good Good",
-   "published": "2026-11-28T13:00:00.000Z",
-   "good": true
-  },
-  {
    "title": "More than 50 Labour MPs and peers call for new assisted dying legislation",
    "url": "https://www.bbc.co.uk/news/articles/cqrkgjze48p2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-11-28T19:33:02.000Z"
+  },
+  {
+   "title": "Making Peace With a Himalayan ‘Ghost’",
+   "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-11-27T08:00:59.000Z",
+   "good": true
   },
   {
    "title": "Jury directions on rape myths should always be given, new guidance for England and Wales says",
@@ -45,29 +64,10 @@
    "published": "2026-11-28T18:11:00.000Z"
   },
   {
-   "title": "Making Peace With a Himalayan ‘Ghost’",
-   "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-11-27T08:00:59.000Z",
-   "good": true
-  },
-  {
    "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
    "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-11-28T18:02:35.000Z"
-  },
-  {
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-28T18:01:05.000Z"
-  },
-  {
-   "title": "Man arrested on suspicion of murdering girl, 16",
-   "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-28T16:58:09.000Z"
   },
   {
    "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-11-28T16:53:20.000Z"
+   "published": "2026-11-28T18:01:05.000Z"
   },
   {
    "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
