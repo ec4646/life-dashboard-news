@@ -1,10 +1,28 @@
 {
- "updated": "2026-11-28T12:17:49.215Z",
+ "updated": "2026-11-28T17:19:22.315Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
+    {
+     "title": "A UK macro and wildlife specialist makes the case for protecting native species",
+     "url": "https://www.dpreview.com/articles/a-uk-macro-and-wildlife-specialist-makes-the-case-for-protecting-native-species/",
+     "source": "DPReview",
+     "published": "2026-11-28T15:22:18.000Z"
+    },
+    {
+     "title": "What It’s Actually Like to Shoot With Viltrox’s 35-Pound, $100,000 Cinema Lenses",
+     "url": "https://petapixel.com/2026/11/28/what-its-actually-like-to-shoot-with-viltroxs-35-pound-100000-cinema-lenses/",
+     "source": "PetaPixel",
+     "published": "2026-11-28T15:00:01.000Z"
+    },
+    {
+     "title": "Photographer Captured Northern England in the 1970s Before It Disappeared",
+     "url": "https://petapixel.com/2026/11/28/photographer-captured-northern-england-in-the-1970s-before-it-disappeared/",
+     "source": "PetaPixel",
+     "published": "2026-11-28T13:00:01.000Z"
+    },
     {
      "title": "‘It reminds me of a bright star in the night sky’: Sophia Dom’s best phone picture",
      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sophia-dom-best-phone-picture-flower-ivanova-russia",
@@ -24,12 +42,6 @@
      "published": "2026-11-27T21:33:49.000Z"
     },
     {
-     "title": "The Best Black Friday Lens Deals of 2026",
-     "url": "https://petapixel.com/2026/11/27/the-best-black-friday-lens-deals-of-2026/",
-     "source": "PetaPixel",
-     "published": "2026-11-27T19:36:49.000Z"
-    },
-    {
      "title": "The week around the world in 20 pictures",
      "url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/27/the-week-around-the-world-in-20-pictures",
      "source": "The Guardian",
@@ -42,12 +54,6 @@
      "published": "2026-11-27T18:44:24.000Z"
     },
     {
-     "title": "Black (and White) Film Friday: There are Over 45 Emulsions to Explore",
-     "url": "https://petapixel.com/2026/11/27/black-and-white-film-friday-there-are-over-45-emulsions-to-explore/",
-     "source": "PetaPixel",
-     "published": "2026-11-27T17:30:31.000Z"
-    },
-    {
      "title": "Wild weather and smoking dancers: Friday’s photos of the day",
      "url": "https://www.theguardian.com/world/gallery/2026/nov/27/wild-weather-and-smoking-dancers-fridays-photos-of-the-day",
      "source": "The Guardian",
@@ -58,12 +64,6 @@
      "url": "https://www.dpreview.com/articles/throwback-thursday-canons-2006-powershot-g7-the-only-g-camera-without-raw/",
      "source": "DPReview",
      "published": "2026-11-26T18:23:52.000Z"
-    },
-    {
-     "title": "Share your instant camera photos to celebrate the first Polaroid camera sold in 1948",
-     "url": "https://www.dpreview.com/articles/share-your-instant-camera-photos-to-celebrate-the-first-polaroid-camera-sold-in-1948/",
-     "source": "DPReview",
-     "published": "2026-11-26T14:45:32.000Z"
     }
    ]
   },
@@ -71,6 +71,18 @@
    "id": "ai",
    "name": "AI",
    "items": [
+    {
+     "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+     "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+     "source": "The Guardian",
+     "published": "2026-11-28T17:09:41.000Z"
+    },
+    {
+     "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+     "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+     "source": "The Guardian",
+     "published": "2026-11-28T16:00:43.000Z"
+    },
     {
      "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
@@ -84,7 +96,7 @@
      "published": "2026-11-28T07:00:34.000Z"
     },
     {
-     "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+     "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
      "source": "The Guardian",
      "published": "2026-11-28T05:00:30.000Z"
@@ -118,18 +130,6 @@
      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
      "source": "The Verge",
      "published": "2026-11-25T17:44:51.000Z"
-    },
-    {
-     "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-     "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-     "source": "Ars Technica",
-     "published": "2026-11-25T16:47:14.000Z"
-    },
-    {
-     "title": "Nothing offers a full look at its AI earbuds and charging case",
-     "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-     "source": "The Verge",
-     "published": "2026-11-25T16:00:59.000Z"
     }
    ]
   },
@@ -137,6 +137,30 @@
    "id": "politics",
    "name": "UK politics",
    "items": [
+    {
+     "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+     "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T16:18:15.000Z"
+    },
+    {
+     "title": "‘Andy holds the pen’: will Burnham’s 10-year plan live up to the hype?",
+     "url": "https://www.theguardian.com/politics/2026/nov/28/andy-holds-the-pen-will-burnhams-10-year-plan-live-up-to-the-hype",
+     "source": "The Guardian",
+     "published": "2026-11-28T14:00:41.000Z"
+    },
+    {
+     "title": "Argentina fails to block oil drilling off Falkland Islands",
+     "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+     "source": "The Guardian",
+     "published": "2026-11-28T13:22:10.000Z"
+    },
+    {
+     "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
+     "url": "https://www.theguardian.com/law/2026/nov/28/black-barrister-tells-of-racist-abuse-after-rupert-lowe-viral-tweet",
+     "source": "The Guardian",
+     "published": "2026-11-28T13:00:40.000Z"
+    },
     {
      "title": "Rayner summons housebuilding bosses for cladding remediation talks",
      "url": "https://news.sky.com/story/rayner-summons-housebuilding-bosses-for-cladding-remediation-talks-13617436",
@@ -156,24 +180,6 @@
      "published": "2026-11-27T20:42:44.000Z"
     },
     {
-     "title": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline",
-     "url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
-     "source": "The Guardian",
-     "published": "2026-11-27T19:45:51.000Z"
-    },
-    {
-     "title": "Martin Rowson on the Conservatives and Brexit – cartoon",
-     "url": "https://www.theguardian.com/commentisfree/picture/2026/nov/27/martin-rowson-conservatives-brexit-cartoon",
-     "source": "The Guardian",
-     "published": "2026-11-27T17:46:27.000Z"
-    },
-    {
-     "title": "Labour row over Rosebank deepens as dozens of MPs warn PM not to block oilfield",
-     "url": "https://www.theguardian.com/politics/2026/nov/27/rosebank-supporting-mps-warn-pm-blocking-the-oilfield-would-mean-lights-out-for-labour-in-scotland",
-     "source": "The Guardian",
-     "published": "2026-11-27T17:39:10.000Z"
-    },
-    {
      "title": "Ex-council leader jailed for fraud and tax evasion",
      "url": "https://www.bbc.co.uk/news/articles/cmkgdjyd5j98o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
@@ -190,12 +196,6 @@
      "url": "https://www.bbc.co.uk/news/videos/cm8680n2x405o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-11-27T16:30:38.000Z"
-    },
-    {
-     "title": "Government to limit costly legal claims aimed at silencing whistleblowers",
-     "url": "https://www.bbc.co.uk/news/articles/cw24ez2zvge0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-27T16:00:14.000Z"
     }
    ]
   },
@@ -203,6 +203,12 @@
    "id": "business",
    "name": "Business",
    "items": [
+    {
+     "title": "Being scammed is 'such a challenge to overcome'",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T15:05:00.000Z"
+    },
     {
      "title": "Christmas market 'absolutely vital' for businesses",
      "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
@@ -216,6 +222,12 @@
      "published": "2026-11-28T12:07:08.000Z"
     },
     {
+     "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+     "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+     "source": "The Guardian",
+     "published": "2026-11-28T12:00:39.000Z"
+    },
+    {
      "title": "Under the influence: how creator marketing upended advertising",
      "url": "https://www.theguardian.com/media/2026/nov/28/influencer-marketing-advertising-brands-millions-followers-social-media",
      "source": "The Guardian",
@@ -226,12 +238,6 @@
      "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
      "source": "The Guardian",
      "published": "2026-11-28T10:52:00.000Z"
-    },
-    {
-     "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
-     "url": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
-     "source": "The Guardian",
-     "published": "2026-11-28T10:00:36.000Z"
     },
     {
      "title": "National Gallery visitors don’t need an algorithm to tell them what to like",
@@ -256,12 +262,6 @@
      "url": "https://www.cityam.com/how-qpr-pioneered-365-day-stadium/",
      "source": "City AM",
      "published": "2026-11-28T07:00:00.000Z"
-    },
-    {
-     "title": "Will new energy fixes cost more in January?",
-     "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-27T16:05:32.000Z"
     }
    ]
   },
@@ -269,6 +269,30 @@
    "id": "tech",
    "name": "Tech",
    "items": [
+    {
+     "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+     "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+     "source": "The Verge",
+     "published": "2026-11-28T17:15:00.000Z"
+    },
+    {
+     "title": "Here’s what other Verge readers bought during Black Friday",
+     "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+     "source": "The Verge",
+     "published": "2026-11-28T16:17:05.000Z"
+    },
+    {
+     "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+     "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+     "source": "The Verge",
+     "published": "2026-11-28T16:04:47.000Z"
+    },
+    {
+     "title": "Pensions and benefits services still down after 'cyber incident'",
+     "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T16:01:09.000Z"
+    },
     {
      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
@@ -282,34 +306,10 @@
      "published": "2026-11-28T11:35:34.000Z"
     },
     {
-     "title": "Pensions and benefits services still down after 'cyber incident'",
-     "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T09:10:32.000Z"
-    },
-    {
-     "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-     "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-     "source": "The Verge",
-     "published": "2026-11-28T03:30:00.000Z"
-    },
-    {
-     "title": "The absolute best Black Friday deals you can still get",
-     "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-     "source": "The Verge",
-     "published": "2026-11-28T03:28:32.000Z"
-    },
-    {
      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-11-28T01:30:50.000Z"
-    },
-    {
-     "title": "We found 60-odd Black Friday deals we love for $100 or less",
-     "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-     "source": "The Verge",
-     "published": "2026-11-28T01:30:00.000Z"
     },
     {
      "title": "Tech Now",
@@ -336,52 +336,52 @@
    "name": "Arts",
    "items": [
     {
+     "title": "John Green: ‘I do have a nemesis. And my publicist would rather I not talk about it’",
+     "url": "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author",
+     "source": "The Guardian",
+     "published": "2026-11-28T14:00:41.000Z"
+    },
+    {
+     "title": "Actor and comedian PJ Gallagher dies aged 51",
+     "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T13:34:39.000Z"
+    },
+    {
+     "title": "Channel 4 defends controversial Huw Edwards documentary",
+     "url": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
+     "source": "The Guardian",
+     "published": "2026-11-28T12:50:55.000Z"
+    },
+    {
+     "title": "Take That say 10th number one album feels as special as first",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T12:45:19.000Z"
+    },
+    {
+     "title": "Babydoll singer lands longest-running UK number one by Welsh artist in 56 years",
+     "url": "https://www.bbc.co.uk/news/articles/c920x6071g10o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T12:30:41.000Z"
+    },
+    {
+     "title": "A riot grrrl song inspired me to leave a controlling relationship",
+     "url": "https://www.theguardian.com/music/2026/nov/28/my-cultural-awakening-sleater-kinney-inspired-me-leave-controlling-relationship",
+     "source": "The Guardian",
+     "published": "2026-11-28T12:00:40.000Z"
+    },
+    {
      "title": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
      "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
      "source": "Dezeen",
      "published": "2026-11-28T11:00:00.000Z"
     },
     {
-     "title": "Actor and comedian PJ Gallagher dies aged 51",
-     "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T10:17:01.000Z"
-    },
-    {
      "title": "Five novelty streetwear products that add a touch of fun to the everyday",
      "url": "https://www.dezeen.com/2026/11/28/novelty-streetwear-products-elevate-everyday/",
      "source": "Dezeen",
      "published": "2026-11-28T10:00:00.000Z"
-    },
-    {
-     "title": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
-     "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
-     "source": "The Guardian",
-     "published": "2026-11-28T09:00:35.000Z"
-    },
-    {
-     "title": "The radical clarity of NAZA makes You Can See Everything seem irrelevant | Charlotte Higgins",
-     "url": "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
-     "source": "The Guardian",
-     "published": "2026-11-28T08:00:34.000Z"
-    },
-    {
-     "title": "Trinity: Jed Mercurio’s nuclear thriller is a phallus-slapping Freudian nightmare. You’ll be hooked!",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/trinity-jed-mercurios-nuclear-thriller-is-a-phallus-slapping-freudian-nightmare-youll-be-hooked",
-     "source": "The Guardian",
-     "published": "2026-11-28T07:00:33.000Z"
-    },
-    {
-     "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T03:03:36.000Z"
-    },
-    {
-     "title": "Alun Wyn Jones urges men to talk about hair loss after transplant",
-     "url": "https://www.bbc.co.uk/news/articles/c5742dygzn31o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-27T20:03:11.000Z"
     },
     {
      "title": "‘Pay attention and stay curious’: Réka Matyas on her charming little worlds filled with spotty dogs and polka-dog cats",
@@ -402,16 +402,22 @@
    "name": "London",
    "items": [
     {
-     "title": "Best luxury perfume deals for Black Friday 2026, from Chanel, Byredo to Diptyque",
-     "url": "https://www.standard.co.uk/shopping/esbest/black-friday/black-friday-luxury-perfume-2026-deals-b1302657.html",
+     "title": "This smart mattress saved my relationship – and it’s a standout Black Friday deal",
+     "url": "https://www.standard.co.uk/shopping/esbest/black-friday/eight-sleep-black-friday-sale-b1306825.html",
      "source": "The Standard",
-     "published": "2026-11-28T12:13:09.000Z"
+     "published": "2026-11-28T17:14:36.000Z"
     },
     {
-     "title": "International court rejects Argentina’s bid to block Falklands oil drilling",
-     "url": "https://www.standard.co.uk/news/politics/argentina-falklands-ellie-reeves-buenos-aires-british-b1306805.html",
+     "title": "Best travel Black Friday deals: Flight offers, hotel discounts, spa days and more",
+     "url": "https://www.standard.co.uk/shopping/esbest/black-friday/best-black-friday-travel-deals-b1305071.html",
      "source": "The Standard",
-     "published": "2026-11-28T12:08:26.000Z"
+     "published": "2026-11-28T17:09:39.000Z"
+    },
+    {
+     "title": "Man arrested on suspicion of murdering girl, 16",
+     "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T16:58:09.000Z"
     },
     {
      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
@@ -430,12 +436,6 @@
      "url": "https://www.bbc.co.uk/news/articles/ck8680nn1lg7o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-11-28T07:56:49.000Z"
-    },
-    {
-     "title": "No 10 posers, petitioners and (occasional) policymakers",
-     "url": "https://www.bbc.co.uk/news/articles/cmn805gex3g1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T07:55:53.000Z"
     },
     {
      "title": "Pick Your Own Christmas Tree At These Festive Farms In And Around London",
