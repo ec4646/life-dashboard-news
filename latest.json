@@ -1,11 +1,30 @@
 {
- "updated": "2026-11-29T19:44:18.641Z",
+ "updated": "2026-11-29T20:30:34.818Z",
  "items": [
+  {
+   "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T20:01:22.000Z"
+  },
   {
    "title": "DWP deploys extra staff with services still offline after cyber attack",
    "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-11-29T19:20:36.000Z"
+  },
+  {
+   "title": "SpaceX rejects report Starlink was used by Iran against US forces",
+   "url": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+   "source": "Sky News",
+   "published": "2026-11-29T18:09:00.000Z"
+  },
+  {
+   "title": "Shedeur Sanders Pays for Everyone’s Groceries Waiting in Line at Cleveland Store for Thanksgiving (WATCH)",
+   "url": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+   "source": "Good News Network",
+   "published": "2026-11-29T15:42:22.000Z",
+   "good": true
   },
   {
    "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
@@ -20,23 +39,17 @@
    "published": "2026-11-29T16:20:02.000Z"
   },
   {
-   "title": "Traffic deaths hit historic low — and more good news from this week: November 28, 2026",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026",
-   "source": "Good Good Good",
-   "published": "2026-11-28T13:00:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-   "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-29T16:05:05.000Z"
-  },
-  {
    "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
    "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-11-29T15:50:48.000Z"
+  },
+  {
+   "title": "‘Worthless’ Chinese Coins in Shoebox Sell for $36k After Plumed Hat is Spotted – ‘The Ultimate Sleeper’",
+   "url": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
+   "source": "Good News Network",
+   "published": "2026-11-28T18:34:09.000Z",
+   "good": true
   },
   {
    "title": "Police called to Manchester United's training ground",
@@ -45,10 +58,35 @@
    "published": "2026-11-29T15:24:00.000Z"
   },
   {
-   "title": "Making Peace With a Himalayan ‘Ghost’",
-   "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-11-27T08:00:59.000Z",
+   "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T15:08:54.000Z"
+  },
+  {
+   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T14:47:03.000Z"
+  },
+  {
+   "title": "Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward",
+   "url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+   "source": "Good News Network",
+   "published": "2026-11-28T16:30:11.000Z",
+   "good": true
+  },
+  {
+   "title": "Switzerland votes to ease strict arms export rules",
+   "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T14:09:46.000Z"
+  },
+  {
+   "title": "Small Town Gets a Superhero: ‘Banana Man’ Peels Around on a Bike Leaving Smiles in His Wake",
+   "url": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
+   "source": "Good News Network",
+   "published": "2026-11-28T13:19:37.000Z",
    "good": true
   }
  ]
