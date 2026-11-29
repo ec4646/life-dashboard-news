@@ -1,10 +1,40 @@
 {
- "updated": "2026-11-29T12:20:22.423Z",
+ "updated": "2026-11-29T17:18:42.722Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
+    {
+     "title": "Horseback protests, Spanish polls and yoga: photos of the weekend",
+     "url": "https://www.theguardian.com/news/gallery/2026/nov/29/horseback-protests-spanish-polls-and-yoga-photos-of-the-weekend",
+     "source": "The Guardian",
+     "published": "2026-11-29T16:36:02.000Z"
+    },
+    {
+     "title": "Honor Magic 9 Pro Max Review: Dual 200MP Cameras and Hollywood Ambitions",
+     "url": "https://petapixel.com/2026/11/29/honor-magic-9-pro-max-review-dual-200mp-cameras-and-hollywood-ambitions/",
+     "source": "PetaPixel",
+     "published": "2026-11-29T15:00:30.000Z"
+    },
+    {
+     "title": "What was your most memorable photo taken in 2026?",
+     "url": "https://www.dpreview.com/articles/what-was-your-most-memorable-photo-taken-in-2026/",
+     "source": "DPReview",
+     "published": "2026-11-29T15:00:00.000Z"
+    },
+    {
+     "title": "Francis Bourgeois looks back: ‘I did get some fairly crude advice from Jeremy Clarkson about presenting The Grand Tour’",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/francis-bourgeois-television-present-the-grand-tour-looks-back",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:00:10.000Z"
+    },
+    {
+     "title": "From Ordinary to Abstract: Finding Unfamiliar Photos in Nature",
+     "url": "https://petapixel.com/2026/11/29/from-ordinary-to-abstract-finding-unfamiliar-photos-in-nature/",
+     "source": "PetaPixel",
+     "published": "2026-11-29T14:00:05.000Z"
+    },
     {
      "title": "Photographer Spends Ten Years Capturing The World’s Greatest Mass Celebrations",
      "url": "https://petapixel.com/2026/11/29/photographer-spends-ten-years-capturing-the-worlds-greatest-mass-celebrations/",
@@ -30,40 +60,10 @@
      "published": "2026-11-28T15:00:01.000Z"
     },
     {
-     "title": "Photographer Captured Northern England in the 1970s Before It Disappeared",
-     "url": "https://petapixel.com/2026/11/28/photographer-captured-northern-england-in-the-1970s-before-it-disappeared/",
-     "source": "PetaPixel",
-     "published": "2026-11-28T13:00:01.000Z"
-    },
-    {
-     "title": "‘It reminds me of a bright star in the night sky’: Sophia Dom’s best phone picture",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sophia-dom-best-phone-picture-flower-ivanova-russia",
-     "source": "The Guardian",
-     "published": "2026-11-28T11:00:39.000Z"
-    },
-    {
-     "title": "PGYTECH RetroVa Gives the iPhone a 400mm Reach and a Real Camera Feel",
-     "url": "https://petapixel.com/2026/11/27/pgytech-retrova-gives-the-iphone-a-400mm-reach-and-a-real-camera-feel/",
-     "source": "PetaPixel",
-     "published": "2026-11-27T21:38:03.000Z"
-    },
-    {
-     "title": "The week around the world in 20 pictures",
-     "url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/27/the-week-around-the-world-in-20-pictures",
-     "source": "The Guardian",
-     "published": "2026-11-27T18:53:32.000Z"
-    },
-    {
      "title": "Black Friday 2026: photo gear and software deals that are actually worth checking out",
      "url": "https://www.dpreview.com/news/black-friday-2026-photo-gear-and-software-deals-that-are-actually-worth-checking-out/",
      "source": "DPReview",
      "published": "2026-11-27T18:44:24.000Z"
-    },
-    {
-     "title": "Throwback Thursday: Canon’s 2006 PowerShot G7, the only G camera without Raw",
-     "url": "https://www.dpreview.com/articles/throwback-thursday-canons-2006-powershot-g7-the-only-g-camera-without-raw/",
-     "source": "DPReview",
-     "published": "2026-11-26T18:23:52.000Z"
     }
    ]
   },
@@ -71,6 +71,18 @@
    "id": "ai",
    "name": "AI",
    "items": [
+    {
+     "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+     "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+     "source": "The Guardian",
+     "published": "2026-11-29T15:00:11.000Z"
+    },
+    {
+     "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+     "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+     "source": "The Guardian",
+     "published": "2026-11-29T13:00:11.000Z"
+    },
     {
      "title": "Who will reap the riches of the AI Gilded Age?",
      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
@@ -114,18 +126,6 @@
      "published": "2026-11-28T08:00:34.000Z"
     },
     {
-     "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
-     "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
-     "source": "The Guardian",
-     "published": "2026-11-28T07:00:34.000Z"
-    },
-    {
-     "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-     "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-     "source": "The Guardian",
-     "published": "2026-11-28T05:00:30.000Z"
-    },
-    {
      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
      "source": "The Verge",
@@ -138,28 +138,40 @@
    "name": "UK politics",
    "items": [
     {
-     "title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened",
-     "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:02:57.000Z"
-    },
-    {
-     "title": "Thanks to this 15-year-old autistic boy, the government’s Send plans will now receive the scrutiny they deserve | John Harris",
-     "url": "https://www.theguardian.com/commentisfree/2026/nov/29/15-year-old-autistic-boy-government-send-plans-scrutiny-tee-jay-chetwynd",
-     "source": "The Guardian",
-     "published": "2026-11-29T11:56:23.000Z"
+     "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+     "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T15:50:48.000Z"
     },
     {
      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
      "source": "The Guardian",
-     "published": "2026-11-29T11:15:05.000Z"
+     "published": "2026-11-29T15:47:03.000Z"
     },
     {
-     "title": "Channel 4’s decision to platform Huw Edwards ‘disappointing’, Lucy Powell says",
-     "url": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
+     "title": "Labour must go further in tackling child poverty, UK voters say",
+     "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
      "source": "The Guardian",
-     "published": "2026-11-29T10:59:44.000Z"
+     "published": "2026-11-29T15:16:13.000Z"
+    },
+    {
+     "title": "Oracy added to year 6 tests in changes to national curriculum in England",
+     "url": "https://www.theguardian.com/education/2026/nov/29/oracy-year-6-tests-national-curriculum-school-england",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:29:38.000Z"
+    },
+    {
+     "title": "More than a fifth of Tory voters would back Labour to block Reform, poll finds",
+     "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:03:55.000Z"
+    },
+    {
+     "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+     "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T13:38:36.000Z"
     },
     {
      "title": "Netflix users 'will have to pay BBC licence fee even if they don't watch its shows'",
@@ -184,18 +196,6 @@
      "url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-11-27T20:42:44.000Z"
-    },
-    {
-     "title": "Ex-council leader jailed for fraud and tax evasion",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgdjyd5j98o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-27T17:37:08.000Z"
-    },
-    {
-     "title": "Tory candidates must sign pledge to scrap net-zero targets, says Badenoch",
-     "url": "https://www.bbc.co.uk/news/articles/cmwy95295835o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-27T16:42:22.000Z"
     }
    ]
   },
@@ -204,16 +204,34 @@
    "name": "Business",
    "items": [
     {
-     "title": "Are Britain’s railways becoming less safe?",
-     "url": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
+     "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
      "source": "The Guardian",
-     "published": "2026-11-29T12:00:08.000Z"
+     "published": "2026-11-29T16:39:45.000Z"
     },
     {
-     "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
-     "url": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+     "title": "Why solo dining is a rising self-care trend",
+     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T14:37:52.000Z"
+    },
+    {
+     "title": "Black Friday shopping footfall slumps as high street suffers",
+     "url": "https://www.cityam.com/black-friday-shopping-footfall-slumps-as-high-street-suffers/",
+     "source": "City AM",
+     "published": "2026-11-29T14:27:45.000Z"
+    },
+    {
+     "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+     "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
      "source": "The Guardian",
-     "published": "2026-11-29T11:26:44.000Z"
+     "published": "2026-11-29T14:00:12.000Z"
+    },
+    {
+     "title": "Christmas comes earlier as more Britons order trees and party food in November",
+     "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:00:12.000Z"
     },
     {
      "title": "Influencers accuse Chancellor of withholding interview",
@@ -222,28 +240,10 @@
      "published": "2026-11-29T11:19:15.000Z"
     },
     {
-     "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-     "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
-     "source": "The Guardian",
-     "published": "2026-11-29T11:00:06.000Z"
-    },
-    {
-     "title": "Table for one: Why my self-care treat is a fancy meal on my own",
-     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T10:42:17.000Z"
-    },
-    {
      "title": "Harsh winter could drive energy bills ‘even higher’, warns energy chief",
      "url": "https://www.cityam.com/harsh-winter-could-drive-energy-bills-even-higher-warns-energy-chief/",
      "source": "City AM",
      "published": "2026-11-29T10:23:58.000Z"
-    },
-    {
-     "title": "Ratcliffe’s Ineos slams ‘bonkers’ expulsion from £2bn army Land Rover deal",
-     "url": "https://www.cityam.com/ratcliffes-ineos-slams-bonkers-expulsion-from-2bn-army-land-rover-deal/",
-     "source": "City AM",
-     "published": "2026-11-29T10:01:25.000Z"
     },
     {
      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -270,22 +270,22 @@
    "name": "Tech",
    "items": [
     {
-     "title": "Almost every great Black Friday deal is still available",
-     "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+     "title": "How GoPro built a better action camera at the exact right time",
+     "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
      "source": "The Verge",
-     "published": "2026-11-29T00:29:18.000Z"
+     "published": "2026-11-29T17:14:57.000Z"
     },
     {
-     "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-     "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+     "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
+     "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
      "source": "The Verge",
-     "published": "2026-11-28T21:15:00.000Z"
+     "published": "2026-11-29T17:12:12.000Z"
     },
     {
-     "title": "A tech girlie’s Black Friday guide to fabulous nails",
-     "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+     "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+     "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
      "source": "The Verge",
-     "published": "2026-11-28T20:15:00.000Z"
+     "published": "2026-11-29T16:30:00.000Z"
     },
     {
      "title": "Pensions and benefits services still down after 'cyber incident'",
@@ -336,6 +336,18 @@
    "name": "Arts",
    "items": [
     {
+     "title": "Adriana Mater – a keening cry for hope and redemption amid the brutalities of war",
+     "url": "https://www.theguardian.com/music/2026/nov/29/adriana-mater-opera-kaija-saariaho-coliseum-london",
+     "source": "The Guardian",
+     "published": "2026-11-29T13:45:09.000Z"
+    },
+    {
+     "title": "We’re really walking in the air with hi-tech reboot of The Snowman",
+     "url": "https://www.theguardian.com/stage/2026/nov/29/the-snowman-raymond-briggs-peacock-theatre-london",
+     "source": "The Guardian",
+     "published": "2026-11-29T12:23:49.000Z"
+    },
+    {
      "title": "Are we in the middle of a crisis of relational intelligence?",
      "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
      "source": "The Guardian",
@@ -360,22 +372,10 @@
      "published": "2026-11-29T11:00:00.000Z"
     },
     {
-     "title": "Alan Cumming’s boyish charm brings out the spiky streak in a joyfully spirited My Fair Lady",
-     "url": "https://www.theguardian.com/stage/2026/nov/29/alan-cummings-my-fair-lady-pitlochry-festival-theatre",
-     "source": "The Guardian",
-     "published": "2026-11-29T10:51:44.000Z"
-    },
-    {
      "title": "The Beach Boys co-founder Mike Love dies aged 85",
      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-11-29T10:50:34.000Z"
-    },
-    {
-     "title": "Musketeers, Mariah Carey and the Messiah: the hottest tickets to theatre, comedy, music and more around the UK this Christmas",
-     "url": "https://www.theguardian.com/culture/2026/nov/29/christmas-culture-guide-mariah-three-musketeers-rsc-nutcracker-jungle-book-pride-messiah",
-     "source": "The Guardian",
-     "published": "2026-11-29T10:00:06.000Z"
     },
     {
      "title": "Six interiors with tartan accents that usher in an air of festivity",
@@ -402,22 +402,34 @@
    "name": "London",
    "items": [
     {
-     "title": "Murder suspect on bail before girl's death",
-     "url": "https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss",
+     "title": "Arsenal vs Man City LIVE: Premier League match stream, latest score, goal updates and fan reaction",
+     "url": "https://www.standard.co.uk/sport/football/arsenal-fc-vs-man-city-live-stream-latest-score-updates-result-premier-league-2026-b1306904.html",
+     "source": "The Standard",
+     "published": "2026-11-29T17:15:39.000Z"
+    },
+    {
+     "title": "South Africa vs France LIVE: Rugby score and latest from Nations Championship final",
+     "url": "https://www.standard.co.uk/sport/rugby/south-africa-vs-france-live-stream-latest-score-updates-result-nations-championship-b1306882.html",
+     "source": "The Standard",
+     "published": "2026-11-29T17:15:29.000Z"
+    },
+    {
+     "title": "Anne Barnes obituary",
+     "url": "https://www.theguardian.com/education/2026/nov/29/anne-barnes-obituary",
+     "source": "The Guardian",
+     "published": "2026-11-29T17:02:57.000Z"
+    },
+    {
+     "title": "Man charged with 16-year-old girl's murder",
+     "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-11-29T12:12:10.000Z"
+     "published": "2026-11-29T16:20:02.000Z"
     },
     {
-     "title": "Why do Man City fans bring inflatable bananas to stadiums?",
-     "url": "https://www.standard.co.uk/sport/football/why-man-city-fans-inflatable-bananas-b1300357.html",
-     "source": "The Standard",
-     "published": "2026-11-29T12:09:45.000Z"
-    },
-    {
-     "title": "Sunderland vs Tottenham new kick-off time explained",
-     "url": "https://www.standard.co.uk/sport/football/sunderland-vs-tottenham-new-kickoff-time-b1306621.html",
-     "source": "The Standard",
-     "published": "2026-11-29T12:04:03.000Z"
+     "title": "Dogs dress up for charity Christmas walk outside Buckingham Palace – video",
+     "url": "https://www.theguardian.com/world/video/2026/nov/29/dogs-dress-up-for-charity-christmas-walk-outside-buckingham-palace-video",
+     "source": "The Guardian",
+     "published": "2026-11-29T16:00:28.000Z"
     },
     {
      "title": "The Life And Death Of A Sweary Parrot",
@@ -448,18 +460,6 @@
      "url": "https://www.theguardian.com/uk-news/2026/nov/26/anthony-williams-guilty-attempted-murder-lner-train",
      "source": "The Guardian",
      "published": "2026-11-26T17:43:24.000Z"
-    },
-    {
-     "title": "What we learned from the government’s latest release of Mandelson documents",
-     "url": "https://www.theguardian.com/politics/2026/nov/26/what-we-learned-latest-release-peter-mandelson-documents",
-     "source": "The Guardian",
-     "published": "2026-11-26T17:18:57.000Z"
-    },
-    {
-     "title": "Ministers have ‘failed to make the case’ for Heathrow third runway, MPs say",
-     "url": "https://www.theguardian.com/environment/2026/nov/26/ministers-fail-to-make-case-for-heathrow-third-runway-mps-report-says",
-     "source": "The Guardian",
-     "published": "2026-11-26T13:43:36.000Z"
     }
    ]
   }
