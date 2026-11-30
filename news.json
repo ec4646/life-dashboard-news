@@ -1,10 +1,16 @@
 {
- "updated": "2026-11-29T17:18:42.722Z",
+ "updated": "2026-11-30T06:50:23.755Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
+    {
+     "title": "Australia’s best photos of the month – November 2026",
+     "url": "https://www.theguardian.com/australia-news/gallery/2026/nov/30/australia-best-photos-of-the-month-november-2026-ntwnfb",
+     "source": "The Guardian",
+     "published": "2026-11-29T22:42:24.000Z"
+    },
     {
      "title": "Horseback protests, Spanish polls and yoga: photos of the weekend",
      "url": "https://www.theguardian.com/news/gallery/2026/nov/29/horseback-protests-spanish-polls-and-yoga-photos-of-the-weekend",
@@ -42,12 +48,6 @@
      "published": "2026-11-29T12:00:57.000Z"
     },
     {
-     "title": "Mike Love of the Beach Boys – a life in pictures",
-     "url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/29/mike-love-the-beach-boys-life-in-pictures",
-     "source": "The Guardian",
-     "published": "2026-11-29T10:03:52.000Z"
-    },
-    {
      "title": "A UK macro and wildlife specialist makes the case for protecting native species",
      "url": "https://www.dpreview.com/articles/a-uk-macro-and-wildlife-specialist-makes-the-case-for-protecting-native-species/",
      "source": "DPReview",
@@ -71,6 +71,24 @@
    "id": "ai",
    "name": "AI",
    "items": [
+    {
+     "title": "Hear the eerily human AI bots cold calling Australians about their super",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+     "source": "The Guardian",
+     "published": "2026-11-30T06:00:30.000Z"
+    },
+    {
+     "title": "Jensen Huang scheduled to testify before Congress this week",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+     "source": "The Verge",
+     "published": "2026-11-29T21:43:48.000Z"
+    },
+    {
+     "title": "AI may not have a soul, but our encounters with it may transform ours | Letter",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/ai-may-not-have-a-soul-but-our-encounters-with-it-may-transform-ours",
+     "source": "The Guardian",
+     "published": "2026-11-29T17:59:01.000Z"
+    },
     {
      "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
      "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
@@ -108,24 +126,6 @@
      "published": "2026-11-28T18:37:22.000Z"
     },
     {
-     "title": "Google told to cease building Belgian datacentre over lack of planning permit",
-     "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-     "source": "The Guardian",
-     "published": "2026-11-28T17:09:41.000Z"
-    },
-    {
-     "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-     "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-     "source": "The Guardian",
-     "published": "2026-11-28T16:00:43.000Z"
-    },
-    {
-     "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-     "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-     "source": "The Guardian",
-     "published": "2026-11-28T08:00:34.000Z"
-    },
-    {
      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
      "source": "The Verge",
@@ -138,64 +138,64 @@
    "name": "UK politics",
    "items": [
     {
-     "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-     "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+     "title": "Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar",
+     "url": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
+     "source": "The Guardian",
+     "published": "2026-11-30T06:00:30.000Z"
+    },
+    {
+     "title": "Mahmood’s migration changes will punish exploited care workers, says union chief",
+     "url": "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief",
+     "source": "The Guardian",
+     "published": "2026-11-30T05:00:30.000Z"
+    },
+    {
+     "title": "‘How is putting me in a bikini satire?’ MP Jess Asato on a ‘stream of horror’ – and why she’s suing Elon Musk’s Grok",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/jess-asato-mp-interview-nudification-technology-suing-grok-elon-musk",
+     "source": "The Guardian",
+     "published": "2026-11-30T05:00:29.000Z"
+    },
+    {
+     "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-11-29T15:50:48.000Z"
+     "published": "2026-11-30T04:18:33.000Z"
     },
     {
-     "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-     "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-     "source": "The Guardian",
-     "published": "2026-11-29T15:47:03.000Z"
-    },
-    {
-     "title": "Labour must go further in tackling child poverty, UK voters say",
-     "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-     "source": "The Guardian",
-     "published": "2026-11-29T15:16:13.000Z"
-    },
-    {
-     "title": "Oracy added to year 6 tests in changes to national curriculum in England",
-     "url": "https://www.theguardian.com/education/2026/nov/29/oracy-year-6-tests-national-curriculum-school-england",
-     "source": "The Guardian",
-     "published": "2026-11-29T14:29:38.000Z"
-    },
-    {
-     "title": "More than a fifth of Tory voters would back Labour to block Reform, poll finds",
-     "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
-     "source": "The Guardian",
-     "published": "2026-11-29T14:03:55.000Z"
-    },
-    {
-     "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-     "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+     "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-11-29T13:38:36.000Z"
+     "published": "2026-11-30T04:09:56.000Z"
+    },
+    {
+     "title": "Government will make school 'unmissable' with 'once-in-a-generation reform'",
+     "url": "https://news.sky.com/story/government-will-make-school-unmissable-with-once-in-a-generation-reform-13618230",
+     "source": "Sky News",
+     "published": "2026-11-30T03:39:00.000Z"
+    },
+    {
+     "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+     "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T00:11:14.000Z"
+    },
+    {
+     "title": "DWP deploys extra staff with services still offline after cyber attack",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T22:13:56.000Z"
+    },
+    {
+     "title": "DWP to deploy extra staff to operate helplines after cyber attack locked out millions",
+     "url": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
+     "source": "Sky News",
+     "published": "2026-11-29T18:31:00.000Z"
     },
     {
      "title": "Netflix users 'will have to pay BBC licence fee even if they don't watch its shows'",
      "url": "https://news.sky.com/story/streaming-service-users-will-have-to-pay-bbc-licence-fee-even-if-they-dont-watch-its-programmes-report-13617895",
      "source": "Sky News",
      "published": "2026-11-29T10:02:00.000Z"
-    },
-    {
-     "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-     "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T16:18:15.000Z"
-    },
-    {
-     "title": "Rayner summons housebuilding bosses for cladding remediation talks",
-     "url": "https://news.sky.com/story/rayner-summons-housebuilding-bosses-for-cladding-remediation-talks-13617436",
-     "source": "Sky News",
-     "published": "2026-11-28T10:28:00.000Z"
-    },
-    {
-     "title": "Millions lose access to benefits and pensions services after 'cyber incident'",
-     "url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-27T20:42:44.000Z"
     }
    ]
   },
@@ -204,64 +204,64 @@
    "name": "Business",
    "items": [
     {
-     "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
-     "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-     "source": "The Guardian",
-     "published": "2026-11-29T16:39:45.000Z"
-    },
-    {
-     "title": "Why solo dining is a rising self-care trend",
-     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T14:37:52.000Z"
-    },
-    {
-     "title": "Black Friday shopping footfall slumps as high street suffers",
-     "url": "https://www.cityam.com/black-friday-shopping-footfall-slumps-as-high-street-suffers/",
+     "title": "FTSE 100 Live: Stocks to rise as tech rebounds; oil price to shed a fifth this month",
+     "url": "https://www.cityam.com/ftse-100-live-stocks-to-rise-as-tech-rebounds-oil-price-to-shed-a-fifth-this-month/",
      "source": "City AM",
-     "published": "2026-11-29T14:27:45.000Z"
+     "published": "2026-11-30T06:26:21.000Z"
     },
     {
-     "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
-     "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T06:02:15.000Z"
+    },
+    {
+     "title": "‘Row over £1,635 removals fee left me living out of a suitcase’",
+     "url": "https://www.theguardian.com/money/2026/nov/30/row-over-1635-removals-fee-left-me-living-out-of-a-suitcase",
      "source": "The Guardian",
-     "published": "2026-11-29T14:00:12.000Z"
+     "published": "2026-11-30T06:00:31.000Z"
     },
     {
-     "title": "Christmas comes earlier as more Britons order trees and party food in November",
-     "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+     "title": "UK house prices forecast to hit 25-year low relative to incomes",
+     "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
      "source": "The Guardian",
-     "published": "2026-11-29T14:00:12.000Z"
+     "published": "2026-11-30T06:00:30.000Z"
     },
     {
-     "title": "Influencers accuse Chancellor of withholding interview",
-     "url": "https://www.cityam.com/influencers-accuse-chancellor-of-withholding-interview/",
+     "title": "Lamborghini Temerario Spyder: 920hp supercar gets a folding hard-top",
+     "url": "https://www.cityam.com/lamborghini-temerario-spyder-folding-hard-top/",
      "source": "City AM",
-     "published": "2026-11-29T11:19:15.000Z"
+     "published": "2026-11-30T06:00:00.000Z"
     },
     {
-     "title": "Harsh winter could drive energy bills ‘even higher’, warns energy chief",
-     "url": "https://www.cityam.com/harsh-winter-could-drive-energy-bills-even-higher-warns-energy-chief/",
+     "title": "Warm hub expecting more users after energy bill rise",
+     "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T05:57:57.000Z"
+    },
+    {
+     "title": "‘We can’t be at the bottom indefinitely’: Can Britain’s most maligned service station be turned around? – podcast",
+     "url": "https://www.theguardian.com/news/audio/2026/nov/30/we-cant-be-at-the-bottom-indefinitely-can-britains-most-maligned-service-station-be-turned-around-podcast",
+     "source": "The Guardian",
+     "published": "2026-11-30T05:00:28.000Z"
+    },
+    {
+     "title": "Labour is waging a phoney war when it comes to defence",
+     "url": "https://www.cityam.com/labour-is-waging-a-phoney-war-when-it-comes-to-defence/",
      "source": "City AM",
-     "published": "2026-11-29T10:23:58.000Z"
+     "published": "2026-11-30T04:51:00.000Z"
     },
     {
-     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+     "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+     "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-11-29T08:54:20.000Z"
+     "published": "2026-11-30T00:02:13.000Z"
     },
     {
-     "title": "Independent shops pin hopes on Christmas events",
-     "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+     "title": "What's a tax code? And why you should check yours",
+     "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-11-29T07:36:49.000Z"
-    },
-    {
-     "title": "How to cut the cost of Christmas, from dinners to days out",
-     "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T07:08:06.000Z"
+     "published": "2026-11-30T00:01:31.000Z"
     }
    ]
   },
@@ -270,22 +270,28 @@
    "name": "Tech",
    "items": [
     {
-     "title": "How GoPro built a better action camera at the exact right time",
-     "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
+     "title": "The best Cyber Monday deals you can already shop",
+     "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
      "source": "The Verge",
-     "published": "2026-11-29T17:14:57.000Z"
+     "published": "2026-11-29T22:21:43.000Z"
     },
     {
-     "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-     "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+     "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+     "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
      "source": "The Verge",
-     "published": "2026-11-29T17:12:12.000Z"
+     "published": "2026-11-29T21:01:01.000Z"
     },
     {
-     "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-     "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+     "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+     "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
      "source": "The Verge",
-     "published": "2026-11-29T16:30:00.000Z"
+     "published": "2026-11-29T20:30:00.000Z"
+    },
+    {
+     "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+     "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+     "source": "Ars Technica",
+     "published": "2026-11-29T18:23:27.000Z"
     },
     {
      "title": "Pensions and benefits services still down after 'cyber incident'",
@@ -322,12 +328,6 @@
      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
      "source": "Ars Technica",
      "published": "2026-11-27T17:05:37.000Z"
-    },
-    {
-     "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-     "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-     "source": "Ars Technica",
-     "published": "2026-11-27T12:05:01.000Z"
     }
    ]
   },
@@ -336,34 +336,52 @@
    "name": "Arts",
    "items": [
     {
-     "title": "Adriana Mater – a keening cry for hope and redemption amid the brutalities of war",
-     "url": "https://www.theguardian.com/music/2026/nov/29/adriana-mater-opera-kaija-saariaho-coliseum-london",
-     "source": "The Guardian",
-     "published": "2026-11-29T13:45:09.000Z"
+     "title": "Rosemaund, a single-malt brand backed by Guy Ritchie, leans into a landmark year for English whisky",
+     "url": "https://www.creativeboom.com/news/rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-landmark-year-for-english-whisky/",
+     "source": "Creative Boom",
+     "published": "2026-11-30T06:45:00.000Z"
     },
     {
-     "title": "We’re really walking in the air with hi-tech reboot of The Snowman",
-     "url": "https://www.theguardian.com/stage/2026/nov/29/the-snowman-raymond-briggs-peacock-theatre-london",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:23:49.000Z"
+     "title": "Why the Natural History Museum’s new wayfinding is signage for the ages",
+     "url": "https://www.creativeboom.com/inspiration/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
+     "source": "Creative Boom",
+     "published": "2026-11-30T06:30:00.000Z"
     },
     {
-     "title": "Are we in the middle of a crisis of relational intelligence?",
-     "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
+     "title": "TV tonight: how Trump’s Iran attack affected British armed forces",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/nov/30/tv-tonight-how-trumps-iran-attack-affected-british-armed-forces",
      "source": "The Guardian",
-     "published": "2026-11-29T12:00:08.000Z"
+     "published": "2026-11-30T06:20:30.000Z"
     },
     {
-     "title": "Mike Love obituary",
-     "url": "https://www.theguardian.com/music/2026/nov/29/mike-love-obituary",
+     "title": "From Richard E Grant Traitors goblets to Tracey Emin cat bowls: it’s the world’s artsiest Christmas gift guide!",
+     "url": "https://www.theguardian.com/culture/2026/nov/30/richard-e-grant-traitors-tracey-emin-christmas-gift-guide",
      "source": "The Guardian",
-     "published": "2026-11-29T11:36:32.000Z"
+     "published": "2026-11-30T05:00:30.000Z"
     },
     {
-     "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
-     "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+     "title": "All shook up: Hollywood’s ‘queen of movement’ on how to channel Elvis, Freddie Mercury and the Beatles",
+     "url": "https://www.theguardian.com/stage/2026/nov/30/movement-director-polly-bennett-saltburn-bohemian-rhapsody-elvis-beatles",
+     "source": "The Guardian",
+     "published": "2026-11-30T05:00:29.000Z"
+    },
+    {
+     "title": "H2R draws on retro design for tactile beauty salon with sculptural details",
+     "url": "https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai/",
+     "source": "Dezeen",
+     "published": "2026-11-30T05:00:00.000Z"
+    },
+    {
+     "title": "Harry Styles fan injured after falling from balcony at concert",
+     "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-11-29T11:00:22.000Z"
+     "published": "2026-11-29T21:00:57.000Z"
+    },
+    {
+     "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T20:01:22.000Z"
     },
     {
      "title": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
@@ -376,24 +394,6 @@
      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-11-29T10:50:34.000Z"
-    },
-    {
-     "title": "Six interiors with tartan accents that usher in an air of festivity",
-     "url": "https://www.dezeen.com/2026/11/29/interiors-tartan-accents-lookbooks/",
-     "source": "Dezeen",
-     "published": "2026-11-29T10:00:00.000Z"
-    },
-    {
-     "title": "Studio Roam expands modest cottage home to accommodate \"the rituals of coastal living\"",
-     "url": "https://www.dezeen.com/2026/11/29/studio-roam-expand-cottage-home/",
-     "source": "Dezeen",
-     "published": "2026-11-29T06:00:00.000Z"
-    },
-    {
-     "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-     "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T22:03:14.000Z"
     }
    ]
   },
@@ -402,28 +402,46 @@
    "name": "London",
    "items": [
     {
-     "title": "Arsenal vs Man City LIVE: Premier League match stream, latest score, goal updates and fan reaction",
-     "url": "https://www.standard.co.uk/sport/football/arsenal-fc-vs-man-city-live-stream-latest-score-updates-result-premier-league-2026-b1306904.html",
+     "title": "Manchester United injury update: Marcus Rashford, Carlos Baleba, Benjamin Sesko latest news and return dates",
+     "url": "https://www.standard.co.uk/sport/football/man-utd-injury-update-rashford-baleba-sesko-latest-news-return-dates-b1306844.html",
      "source": "The Standard",
-     "published": "2026-11-29T17:15:39.000Z"
+     "published": "2026-11-30T06:45:18.000Z"
     },
     {
-     "title": "South Africa vs France LIVE: Rugby score and latest from Nations Championship final",
-     "url": "https://www.standard.co.uk/sport/rugby/south-africa-vs-france-live-stream-latest-score-updates-result-nations-championship-b1306882.html",
+     "title": "Wembley fire: Blaze destroys commercial laundry in north-west London overnight",
+     "url": "https://www.standard.co.uk/news/london/wembley-fire-commercial-laundry-bell-lane-east-b1306947.html",
      "source": "The Standard",
-     "published": "2026-11-29T17:15:29.000Z"
+     "published": "2026-11-30T06:33:52.000Z"
+    },
+    {
+     "title": "Christmas stamps 'my most exciting project'",
+     "url": "https://www.bbc.co.uk/news/articles/cm7524p477v2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T06:20:27.000Z"
+    },
+    {
+     "title": "Young Londoners' careers 'highly exposed' to AI",
+     "url": "https://www.bbc.co.uk/news/articles/cqevr2m1gv89o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T06:18:11.000Z"
+    },
+    {
+     "title": "Our service is unsustainable, ambulance chief says",
+     "url": "https://www.bbc.co.uk/news/articles/cvp86zkyxz88o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T06:17:01.000Z"
+    },
+    {
+     "title": "Country diary 1926: A walk across the heath in the footsteps of Keats",
+     "url": "https://www.theguardian.com/books/2026/nov/30/country-diary-1926-walk-across-hampstead-heath-john-keats",
+     "source": "The Guardian",
+     "published": "2026-11-30T06:00:29.000Z"
     },
     {
      "title": "Anne Barnes obituary",
      "url": "https://www.theguardian.com/education/2026/nov/29/anne-barnes-obituary",
      "source": "The Guardian",
      "published": "2026-11-29T17:02:57.000Z"
-    },
-    {
-     "title": "Man charged with 16-year-old girl's murder",
-     "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T16:20:02.000Z"
     },
     {
      "title": "Dogs dress up for charity Christmas walk outside Buckingham Palace – video",
@@ -438,28 +456,10 @@
      "published": "2026-11-29T09:00:03.000Z"
     },
     {
-     "title": "Ancient Market eyes up revival as traders return",
-     "url": "https://www.bbc.co.uk/news/articles/c6rmg492m7zvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T08:06:41.000Z"
-    },
-    {
-     "title": "Fire brigade warns of heater risks as 19 injured",
-     "url": "https://www.bbc.co.uk/news/articles/cj20q9y09q1qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T08:06:01.000Z"
-    },
-    {
      "title": "Where To Find Charles III Postboxes In London",
      "url": "https://londonist.com/london/features/charles-iii-postbox-london",
      "source": "Londonist",
      "published": "2026-11-28T10:00:03.000Z"
-    },
-    {
-     "title": "Man who stabbed passengers on train to London guilty of attempted murder of 14 people",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/26/anthony-williams-guilty-attempted-murder-lner-train",
-     "source": "The Guardian",
-     "published": "2026-11-26T17:43:24.000Z"
     }
    ]
   }
