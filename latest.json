@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T10:57:55.184Z",
+ "updated": "2026-11-30T11:51:26.210Z",
  "items": [
+  {
+   "title": "Amber weather warning issued for southern parts of Wales - as yellow alerts for rain in place across UK",
+   "url": "https://news.sky.com/story/uk-weather-amber-warning-issued-for-southern-parts-of-wales-as-yellow-alerts-for-rain-in-place-across-uk-13618237",
+   "source": "Sky News",
+   "published": "2026-11-30T11:30:00.000Z"
+  },
+  {
+   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-30T11:18:12.000Z"
+  },
   {
    "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
    "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
@@ -8,7 +20,14 @@
    "published": "2026-11-30T10:37:42.000Z"
   },
   {
-   "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
+   "title": "Tiny Vibrations Harnessed Inside Airplane Wings Could ‘Dramatically’ Cut Fuel Consumption",
+   "url": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
+   "source": "Good News Network",
+   "published": "2026-11-29T23:08:14.000Z",
+   "good": true
+  },
+  {
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
    "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-11-30T10:17:10.000Z"
@@ -20,17 +39,23 @@
    "published": "2026-11-30T10:13:20.000Z"
   },
   {
-   "title": "Tiny Vibrations Harnessed Inside Airplane Wings Could ‘Dramatically’ Cut Fuel Consumption",
-   "url": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
-   "source": "Good News Network",
-   "published": "2026-11-29T23:08:14.000Z",
-   "good": true
-  },
-  {
    "title": "The winners and losers in Spain's election",
    "url": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-11-30T10:07:17.000Z"
+  },
+  {
+   "title": "Iconic Tree Honored in Gingerbread Version of Hadrian’s Wall Where Sycamore was Felled by Vandals",
+   "url": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+   "source": "Good News Network",
+   "published": "2026-11-29T21:02:45.000Z",
+   "good": true
+  },
+  {
+   "title": "Poundland sale risks being torpedoed by row over Dealz chain",
+   "url": "https://news.sky.com/story/poundland-sale-risks-being-torpedoed-by-row-over-dealz-chain-13618301",
+   "source": "Sky News",
+   "published": "2026-11-30T10:05:00.000Z"
   },
   {
    "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
@@ -45,31 +70,6 @@
    "published": "2026-11-30T09:29:47.000Z"
   },
   {
-   "title": "Iconic Tree Honored in Gingerbread Version of Hadrian’s Wall Where Sycamore was Felled by Vandals",
-   "url": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
-   "source": "Good News Network",
-   "published": "2026-11-29T21:02:45.000Z",
-   "good": true
-  },
-  {
-   "title": "Man injured by 'explosive device' near Northern Ireland shopping centre",
-   "url": "https://www.bbc.co.uk/news/articles/cjn501ynd02wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-30T09:27:57.000Z"
-  },
-  {
-   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-30T09:13:09.000Z"
-  },
-  {
-   "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-   "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-30T09:12:54.000Z"
-  },
-  {
    "title": "Shedeur Sanders Pays for Everyone’s Groceries Waiting in Line at Cleveland Store for Thanksgiving (WATCH)",
    "url": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
    "source": "Good News Network",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
-   "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+   "title": "Man injured by 'explosive device' near Northern Ireland shopping centre",
+   "url": "https://www.bbc.co.uk/news/articles/cjn501ynd02wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-11-30T09:03:40.000Z"
+   "published": "2026-11-30T09:27:57.000Z"
   },
   {
    "title": "‘Worthless’ Chinese Coins in Shoebox Sell for $36k After Plumed Hat is Spotted – ‘The Ultimate Sleeper’",
