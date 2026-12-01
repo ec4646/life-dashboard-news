@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-01T20:46:03.182Z",
+ "updated": "2026-12-01T22:26:38.591Z",
  "items": [
+  {
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T22:23:25.000Z"
+  },
+  {
+   "title": "Suspicious package investigated at RAF Molesworth",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T22:16:09.000Z"
+  },
+  {
+   "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+   "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T21:40:26.000Z"
+  },
+  {
+   "title": "Two YouTubers pulled off one of the ‘largest philanthropy projects in history’",
+   "url": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid",
+   "source": "Good Good Good",
+   "published": "2026-12-01T21:45:00.000Z",
+   "good": true
+  },
+  {
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T21:10:26.000Z"
+  },
+  {
+   "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+   "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T21:07:00.000Z"
+  },
   {
    "title": "Real Housewives star on her mews house 'for guests' and going viral",
    "url": "https://www.bbc.co.uk/news/videos/cq1j690kr7reo?at_medium=RSS&at_campaign=rss",
@@ -8,10 +45,11 @@
    "published": "2026-12-01T19:44:55.000Z"
   },
   {
-   "title": "Suspicious package reported at RAF Molesworth",
-   "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T19:23:49.000Z"
+   "title": "Come Leave a Message After the Beep for Someone Who Needs Support–Or Listen if You Need One",
+   "url": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
+   "source": "Good News Network",
+   "published": "2026-12-01T19:30:10.000Z",
+   "good": true
   },
   {
    "title": "Inside a West Bank church set on fire by Israeli extremists",
@@ -20,42 +58,10 @@
    "published": "2026-12-01T19:05:05.000Z"
   },
   {
-   "title": "Indigenous elders are using lifelike holograms to preserve ancient stories and languages",
-   "url": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
-   "source": "Good Good Good",
-   "published": "2026-12-01T16:04:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T19:04:12.000Z"
-  },
-  {
-   "title": "Wales braces for weather warning as heavy rain and flooding hits",
-   "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T18:38:02.000Z"
-  },
-  {
    "title": "The extraordinary life of an icon of British cinema",
    "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-01T18:32:36.000Z"
-  },
-  {
-   "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
-   "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-12-01T08:00:51.000Z",
-   "good": true
-  },
-  {
-   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-   "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T18:19:26.000Z"
   },
   {
    "title": "Drug rape husband admits he 'ruined' family's life, court hears",
@@ -64,29 +70,23 @@
    "published": "2026-12-01T18:15:41.000Z"
   },
   {
+   "title": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
+   "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+   "source": "Good News Network",
+   "published": "2026-12-01T16:31:07.000Z",
+   "good": true
+  },
+  {
    "title": "Emergency services respond to reports of suspicious package at RAF base used by US forces",
    "url": "https://news.sky.com/story/emergency-services-respond-to-reports-of-suspicious-package-at-raf-base-used-by-us-forces-13618842",
    "source": "Sky News",
    "published": "2026-12-01T18:09:00.000Z"
   },
   {
-   "title": "Mexico passes animal welfare law recognizing animals as sentient: ‘This is a historic turning point’",
-   "url": "https://www.goodgoodgood.co/articles/mexico-animal-welfare-law-sentient",
+   "title": "Indigenous elders are using lifelike holograms to preserve ancient stories and languages",
+   "url": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
    "source": "Good Good Good",
-   "published": "2026-11-30T22:20:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Sir Michael Caine: A screen legend in pictures",
-   "url": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-01T18:04:14.000Z"
-  },
-  {
-   "title": "Uber Drivers Are Flocking to EVs",
-   "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-11-30T14:58:47.000Z",
+   "published": "2026-12-01T16:04:00.000Z",
    "good": true
   }
  ]
