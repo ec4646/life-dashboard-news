@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-02T02:09:43.875Z",
+ "updated": "2026-12-02T04:23:45.897Z",
  "items": [
+  {
+   "title": "Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt",
+   "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-02T03:24:20.000Z"
+  },
+  {
+   "title": "California officials vote to strip John Wayne's name from airport",
+   "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-02T02:40:16.000Z"
+  },
+  {
+   "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+   "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-02T02:37:27.000Z"
+  },
+  {
+   "title": "Two YouTubers pulled off one of the ‘largest philanthropy projects in history’",
+   "url": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid",
+   "source": "Good Good Good",
+   "published": "2026-12-01T21:45:00.000Z",
+   "good": true
+  },
   {
    "title": "Thousands of one-year-olds invited for flu vaccine across England",
    "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
@@ -20,31 +45,6 @@
    "published": "2026-12-02T01:19:35.000Z"
   },
   {
-   "title": "Two YouTubers pulled off one of the ‘largest philanthropy projects in history’",
-   "url": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid",
-   "source": "Good Good Good",
-   "published": "2026-12-01T21:45:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Navigating the first Christmas without a loved one - from those who have done it",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-02T00:48:12.000Z"
-  },
-  {
-   "title": "The Papers: 'The Cockney who conquered Hollywood' and 'Edwards film axed'",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jx8324jro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-02T00:45:16.000Z"
-  },
-  {
-   "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-02T00:23:36.000Z"
-  },
-  {
    "title": "Indigenous elders are using lifelike holograms to preserve ancient stories and languages",
    "url": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
    "source": "Good Good Good",
@@ -52,22 +52,22 @@
    "good": true
   },
   {
-   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-   "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "title": "India wants a bigger parliament – but who wins, who loses?",
+   "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-02T00:09:36.000Z"
+   "published": "2026-12-02T01:15:13.000Z"
   },
   {
-   "title": "Legendary US investor and billionaire Warren Buffett dies",
-   "url": "https://news.sky.com/story/legendary-us-investor-and-philanthropist-warren-buffett-dies-aged-96-13619005",
+   "title": "Flood alerts in place as heavy rain brings 'danger to life'",
+   "url": "https://news.sky.com/story/uk-weather-flood-alerts-in-place-as-heavy-rain-brings-danger-to-life-met-office-warns-13619008",
    "source": "Sky News",
-   "published": "2026-12-01T23:10:00.000Z"
+   "published": "2026-12-02T01:07:00.000Z"
   },
   {
-   "title": "Channel 4 drops Huw Edwards documentary after backlash",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+   "title": "Navigating the first Christmas without a loved one - from those who have done it",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-01T22:56:51.000Z"
+   "published": "2026-12-02T00:48:12.000Z"
   },
   {
    "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "California officials vote to strip John Wayne's name from airport",
-   "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+   "title": "The Papers: 'The Cockney who conquered Hollywood' and 'Edwards film axed'",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jx8324jro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-01T22:36:32.000Z"
+   "published": "2026-12-02T00:45:16.000Z"
   },
   {
    "title": "Mexico passes animal welfare law recognizing animals as sentient: ‘This is a historic turning point’",
