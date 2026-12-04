@@ -1,11 +1,55 @@
 {
- "updated": "2026-12-04T14:54:01.804Z",
+ "updated": "2026-12-04T15:49:48.368Z",
  "items": [
+  {
+   "title": "Man, 28, denies killing politician Ann Widdecombe",
+   "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T15:49:20.000Z"
+  },
+  {
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T15:41:38.000Z"
+  },
   {
    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
    "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-04T14:36:12.000Z"
+   "published": "2026-12-04T15:08:12.000Z"
+  },
+  {
+   "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-04T08:00:11.000Z",
+   "good": true
+  },
+  {
+   "title": "Sheep with GPS trackers could be herded by smartphone app instead of sheepdogs, trial suggests",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d7v32p9q0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T15:05:28.000Z"
+  },
+  {
+   "title": "Three men arrested in UK as part of major international people smuggling investigation",
+   "url": "https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980",
+   "source": "Sky News",
+   "published": "2026-12-04T15:00:00.000Z"
+  },
+  {
+   "title": "Thousand-carat diamond to tour world before being split and sold off",
+   "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T14:55:25.000Z"
+  },
+  {
+   "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
+   "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+   "source": "Good Good Good",
+   "published": "2026-12-03T21:02:00.000Z",
+   "good": true
   },
   {
    "title": "Watch: What we know about deadly accident at Russian nuclear centre",
@@ -20,54 +64,10 @@
    "published": "2026-12-04T14:15:13.000Z"
   },
   {
-   "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
-   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-12-04T08:00:11.000Z",
-   "good": true
-  },
-  {
    "title": "Second US judge blocks Trump's plan to build giant arch",
    "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-04T14:05:34.000Z"
-  },
-  {
-   "title": "Equalities head warns conversion practices bill risks criminalising parents",
-   "url": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T13:43:51.000Z"
-  },
-  {
-   "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
-   "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T13:30:23.000Z"
-  },
-  {
-   "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
-   "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
-   "source": "Good Good Good",
-   "published": "2026-12-03T21:02:00.000Z",
-   "good": true
-  },
-  {
-   "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T13:27:20.000Z"
-  },
-  {
-   "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T13:27:11.000Z"
-  },
-  {
-   "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T13:17:20.000Z"
   },
   {
    "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Britannia Hotels admits safety breaches after woman killed by falling wardrobe",
-   "url": "https://www.bbc.co.uk/news/articles/ckm2mydr64zmo?at_medium=RSS&at_campaign=rss",
+   "title": "Equalities head warns conversion practices bill risks criminalising parents",
+   "url": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-04T12:22:38.000Z"
+   "published": "2026-12-04T13:43:51.000Z"
   },
   {
    "title": "How Seahorses Came Home to the Gulf of Naples",
