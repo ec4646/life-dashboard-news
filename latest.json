@@ -1,11 +1,30 @@
 {
- "updated": "2026-12-04T04:42:32.122Z",
+ "updated": "2026-12-04T05:43:10.504Z",
  "items": [
+  {
+   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+   "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T04:38:48.000Z"
+  },
+  {
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T04:33:50.000Z"
+  },
   {
    "title": "Exiled opposition leader Edmundo González returns to Venezuela",
    "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-04T04:22:31.000Z"
+  },
+  {
+   "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
+   "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+   "source": "Good Good Good",
+   "published": "2026-12-03T21:02:00.000Z",
+   "good": true
   },
   {
    "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
@@ -14,16 +33,22 @@
    "published": "2026-12-04T03:39:36.000Z"
   },
   {
+   "title": "Number of billionaires reaches record high, report says",
+   "url": "https://news.sky.com/story/number-of-billionaires-hits-record-high-as-their-collective-wealth-nears-20trn-report-says-13619789",
+   "source": "Sky News",
+   "published": "2026-12-04T03:00:00.000Z"
+  },
+  {
    "title": "Number of billionaires hits record high, banking giant says",
    "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-04T01:51:56.000Z"
   },
   {
-   "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
-   "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+   "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
+   "url": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
    "source": "Good Good Good",
-   "published": "2026-12-03T21:02:00.000Z",
+   "published": "2026-12-03T15:06:00.000Z",
    "good": true
   },
   {
@@ -45,10 +70,10 @@
    "published": "2026-12-04T00:51:56.000Z"
   },
   {
-   "title": "Hard to Recycle PVC Plastic Turned into Valuable Engine Lubricants",
-   "url": "https://www.goodnewsnetwork.org/hard-to-recycle-pvc-plastic-turned-into-valuable-engine-lubricants/",
-   "source": "Good News Network",
-   "published": "2026-12-03T19:30:10.000Z",
+   "title": "How Seahorses Came Home to the Gulf of Naples",
+   "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-03T08:00:37.000Z",
    "good": true
   },
   {
@@ -58,35 +83,10 @@
    "published": "2026-12-04T00:42:54.000Z"
   },
   {
-   "title": "The Papers: David Jason says he is 'not a sexual predator' and Trump on 'Netflix tax'",
-   "url": "https://www.bbc.co.uk/news/articles/crn4k2w03pp5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T00:36:34.000Z"
-  },
-  {
-   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-   "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T00:09:49.000Z"
-  },
-  {
-   "title": "Dolly Parton’s Final Prayer for Unity that Bono Just Shared with the World",
-   "url": "https://www.goodnewsnetwork.org/dolly-parton-bono-last-prayer-unity/",
-   "source": "Good News Network",
-   "published": "2026-12-03T15:47:45.000Z",
-   "good": true
-  },
-  {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-03T23:02:31.000Z"
-  },
-  {
-   "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
-   "url": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
-   "source": "Good Good Good",
-   "published": "2026-12-03T15:06:00.000Z",
+   "title": "What We’re Reading: An Access-Centered Rave",
+   "url": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-02T15:18:14.000Z",
    "good": true
   }
  ]
