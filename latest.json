@@ -1,11 +1,30 @@
 {
- "updated": "2026-12-04T19:56:27.639Z",
+ "updated": "2026-12-04T20:40:01.377Z",
  "items": [
+  {
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T20:23:59.000Z"
+  },
   {
    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-04T19:52:30.000Z"
+   "published": "2026-12-04T20:13:49.000Z"
+  },
+  {
+   "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T20:03:12.000Z"
+  },
+  {
+   "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-04T08:00:11.000Z",
+   "good": true
   },
   {
    "title": "State pension and child maintenance sites back online after cyber-attack",
@@ -20,36 +39,23 @@
    "published": "2026-12-04T19:18:00.000Z"
   },
   {
-   "title": "10-Foot-Tall ‘Vampire’ Camel with Fang-Like Teeth Roamed North America 9–12 Million Years Ago",
-   "url": "https://www.goodnewsnetwork.org/10-foot-tall-vampire-camel-with-fang-like-teeth-roamed-north-america-9-12-million-years-ago/",
-   "source": "Good News Network",
-   "published": "2026-12-04T19:30:19.000Z",
-   "good": true
-  },
-  {
    "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
    "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-04T18:34:47.000Z"
   },
   {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T18:24:10.000Z"
+   "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
+   "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+   "source": "Good Good Good",
+   "published": "2026-12-03T21:02:00.000Z",
+   "good": true
   },
   {
    "title": "Five killed in explosion at Russian nuclear centre, officials say",
    "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-04T18:19:52.000Z"
-  },
-  {
-   "title": "After Classroom’s Gingerbread Man Escapes, Dozens of Letters Arrive Showing Where He’s Been (LOOK)",
-   "url": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
-   "source": "Good News Network",
-   "published": "2026-12-04T16:30:43.000Z",
-   "good": true
   },
   {
    "title": "Dior Dublin show is 'not a cliché', says Jonathan Anderson",
@@ -64,29 +70,23 @@
    "published": "2026-12-04T17:49:21.000Z"
   },
   {
-   "title": "Number of places for each country under UK-EU youth travel scheme revealed",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T17:32:07.000Z"
-  },
-  {
-   "title": "Tennessee High School Senior Runs Back into Burning Home to Save His Family",
-   "url": "https://www.goodnewsnetwork.org/tennessee-teen-saves-family-house-fire/",
-   "source": "Good News Network",
-   "published": "2026-12-04T14:57:21.000Z",
+   "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
+   "url": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
+   "source": "Good Good Good",
+   "published": "2026-12-03T15:06:00.000Z",
    "good": true
   },
   {
-   "title": "Government backs proposed law extending compulsory sex education to 18",
-   "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T17:30:31.000Z"
+   "title": "Nvidia's share price plunges",
+   "url": "https://news.sky.com/story/nvidia-share-price-plunges-8-amid-speculation-tech-giant-will-delay-financial-report-13620046",
+   "source": "Sky News",
+   "published": "2026-12-04T17:48:00.000Z"
   },
   {
-   "title": "Quick-Thinking Teen Rallies Family to Push 5,000-Pound SUV off Their Neighbor’s Chest (WATCH)",
-   "url": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch/",
-   "source": "Good News Network",
-   "published": "2026-12-04T14:00:48.000Z",
+   "title": "How Seahorses Came Home to the Gulf of Naples",
+   "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-03T08:00:37.000Z",
    "good": true
   }
  ]
