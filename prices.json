@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:48:20.665Z",
+ "updated": "2026-12-04T19:56:26.291Z",
  "prices": {
   "DFND": {
    "symbol": "DFND.L",
@@ -9,9 +9,9 @@
   },
   "TTWO": {
    "symbol": "TTWO",
-   "price": 175.2732,
+   "price": 176.3429,
    "prev": 176.3891,
-   "time": "2026-12-04T18:47:38.000Z"
+   "time": "2026-12-04T19:56:10.000Z"
   },
   "VUKG": {
    "symbol": "VUKG.L",
