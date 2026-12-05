@@ -1,11 +1,36 @@
 {
- "updated": "2026-12-05T11:31:19.867Z",
+ "updated": "2026-12-05T12:33:34.986Z",
  "items": [
   {
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-05T11:20:56.000Z"
+   "published": "2026-12-05T12:28:39.000Z"
+  },
+  {
+   "title": "Are weather forecasts predicting a cold snap next week?",
+   "url": "https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T12:25:29.000Z"
+  },
+  {
+   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T11:46:11.000Z"
+  },
+  {
+   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
+   "source": "Good Good Good",
+   "published": "2026-12-04T21:07:00.000Z",
+   "good": true
+  },
+  {
+   "title": "Five killed and foreign nationals held hostage in Pakistan mine attack",
+   "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
+   "source": "Sky News",
+   "published": "2026-12-05T11:32:00.000Z"
   },
   {
    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
@@ -14,17 +39,23 @@
    "published": "2026-12-05T10:59:40.000Z"
   },
   {
+   "title": "Batman's bike from The Dark Knight sells for £567k",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2drp11xvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T10:20:11.000Z"
+  },
+  {
+   "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-04T08:00:11.000Z",
+   "good": true
+  },
+  {
    "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
    "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-05T10:04:08.000Z"
-  },
-  {
-   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
-   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
-   "source": "Good Good Good",
-   "published": "2026-12-04T21:07:00.000Z",
-   "good": true
   },
   {
    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
@@ -39,37 +70,6 @@
    "published": "2026-12-05T08:53:14.000Z"
   },
   {
-   "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
-   "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T08:53:13.000Z"
-  },
-  {
-   "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
-   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-12-04T08:00:11.000Z",
-   "good": true
-  },
-  {
-   "title": "World may face 'unprecedented danger' over 'exponential technological change', MI6 chief warns",
-   "url": "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184",
-   "source": "Sky News",
-   "published": "2026-12-05T08:48:00.000Z"
-  },
-  {
-   "title": "Highway tunnel fire in China kills 26",
-   "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
-   "source": "Sky News",
-   "published": "2026-12-05T08:34:00.000Z"
-  },
-  {
-   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T08:10:36.000Z"
-  },
-  {
    "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
    "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
    "source": "Good Good Good",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Trump names Mike Waltz as White House press secretary",
-   "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169",
-   "source": "Sky News",
-   "published": "2026-12-05T07:32:00.000Z"
+   "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+   "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T08:53:13.000Z"
   },
   {
    "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
