@@ -1,10 +1,46 @@
 {
- "updated": "2026-12-05T12:25:19.897Z",
+ "updated": "2026-12-05T17:18:32.543Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
+    {
+     "title": "BenQ Creative Pro PD2732U Review: Pretty Good for Photography, Not for Video Editing",
+     "url": "https://petapixel.com/2026/12/05/benq-creative-pro-pd2732u-review-pretty-good-for-photography-not-for-video-editing/",
+     "source": "PetaPixel",
+     "published": "2026-12-05T15:00:32.000Z"
+    },
+    {
+     "title": "The DPReview team reacts to some of the year’s biggest camera launches",
+     "url": "https://www.dpreview.com/videos/the-dpreview-team-reacts-to-some-of-the-years-biggest-camera-launches/",
+     "source": "DPReview",
+     "published": "2026-12-05T15:00:00.000Z"
+    },
+    {
+     "title": "2026 DPReview Awards: Sony a7R VI earns Honorable Mention for Best Enthusiast / High-end Camera",
+     "url": "https://www.dpreview.com/news/2026-dpreview-awards-sony-a7r-vi-earns-honorable-mention-for-best-enthusiast-high-end-camera/",
+     "source": "DPReview",
+     "published": "2026-12-05T14:00:00.000Z"
+    },
+    {
+     "title": "The rewind: Get caught up on one of the craziest weeks of camera launches this year",
+     "url": "https://www.dpreview.com/news/december-5-2026-camera-roundup-week-x-t6-z70-leica-q3-43-monochrom/",
+     "source": "DPReview",
+     "published": "2026-12-05T14:00:00.000Z"
+    },
+    {
+     "title": "Peak Design Is Asking What It Should Make Next: How About a Good Everyday Photo Bag?",
+     "url": "https://petapixel.com/2026/12/05/peak-design-is-asking-what-it-should-make-next-how-about-a-good-everyday-photo-bag/",
+     "source": "PetaPixel",
+     "published": "2026-12-05T13:30:35.000Z"
+    },
+    {
+     "title": "This is The Last Known Photo of a Wild Barbary Lion Taken in 1925",
+     "url": "https://petapixel.com/2026/12/05/this-is-the-last-known-photo-of-a-wild-barbary-lion-taken-in-1925/",
+     "source": "PetaPixel",
+     "published": "2026-12-05T13:00:19.000Z"
+    },
     {
      "title": "‘I thought it would be cool to give form to the idea of breaking news’: Rufai Ismaila’s best phone picture",
      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/05/rufai-ismaila-best-phone-picture-nigeria-newspaper",
@@ -16,42 +52,6 @@
      "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/05/lilli-waters-photography-ethereal-figures-in-pictures",
      "source": "The Guardian",
      "published": "2026-12-04T23:00:09.000Z"
-    },
-    {
-     "title": "Fujifilm hints at 180MP for GFX medium format",
-     "url": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
-     "source": "DPReview",
-     "published": "2026-12-04T21:25:37.000Z"
-    },
-    {
-     "title": "Dampened Demand and Decreased Production Are Sore Spots for the Camera Industry",
-     "url": "https://petapixel.com/2026/12/04/dampened-demand-and-decreased-production-are-sore-spots-for-the-camera-industry/",
-     "source": "PetaPixel",
-     "published": "2026-12-04T20:18:29.000Z"
-    },
-    {
-     "title": "We answered Reddit’s Fujifilm X-T6 questions on autofocus, buffer depth and upgrading",
-     "url": "https://www.dpreview.com/articles/we-answered-reddits-fujifilm-x-t6-questions-on-autofocus-buffer-depth-and-upgrading/",
-     "source": "DPReview",
-     "published": "2026-12-04T19:58:02.000Z"
-    },
-    {
-     "title": "2026 DPReview Awards: Sony RX10 V earns honorable mention for Best Compact Camera",
-     "url": "https://www.dpreview.com/news/2026-awards-best-compact-honorable-mention/",
-     "source": "DPReview",
-     "published": "2026-12-04T19:19:49.000Z"
-    },
-    {
-     "title": "Cinema Film for Your 35mm Camera: A Deep Dive into the Candido Collective",
-     "url": "https://petapixel.com/2026/12/04/cinema-film-for-your-35mm-camera-a-deep-dive-into-the-candido-collective/",
-     "source": "PetaPixel",
-     "published": "2026-12-04T19:03:22.000Z"
-    },
-    {
-     "title": "Canon and Sony Made Many of Lensrentals’ Most Popular Cameras and Lenses of 2026",
-     "url": "https://petapixel.com/2026/12/04/canon-and-sony-made-many-of-lensrentals-most-popular-cameras-and-lenses-of-2026/",
-     "source": "PetaPixel",
-     "published": "2026-12-04T18:23:18.000Z"
     },
     {
      "title": "The week around the world in 20 pictures",
@@ -72,22 +72,28 @@
    "name": "AI",
    "items": [
     {
-     "title": "Why has MI6 chief issued warnings about Russian AI cyber-attacks?",
-     "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+     "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
      "source": "The Guardian",
-     "published": "2026-12-05T12:24:29.000Z"
+     "published": "2026-12-05T15:20:27.000Z"
     },
     {
-     "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-     "source": "The Guardian",
-     "published": "2026-12-05T12:00:27.000Z"
+     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+     "source": "The Verge",
+     "published": "2026-12-05T15:00:00.000Z"
     },
     {
      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
      "source": "The Guardian",
-     "published": "2026-12-05T11:28:06.000Z"
+     "published": "2026-12-05T13:49:14.000Z"
+    },
+    {
+     "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+     "source": "The Guardian",
+     "published": "2026-12-05T13:31:47.000Z"
     },
     {
      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -114,12 +120,6 @@
      "published": "2026-12-04T13:57:34.000Z"
     },
     {
-     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-     "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-     "source": "The Verge",
-     "published": "2026-12-04T12:00:00.000Z"
-    },
-    {
      "title": "Rethinking governance for AI at scale",
      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
      "source": "MIT Technology Review",
@@ -138,10 +138,22 @@
    "name": "UK politics",
    "items": [
     {
+     "title": "After the Burnham bounce, is this week the government's first wobble?",
+     "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-05T13:30:12.000Z"
+    },
+    {
+     "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+     "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-05T12:57:42.000Z"
+    },
+    {
      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
      "source": "The Guardian",
-     "published": "2026-12-05T11:00:24.000Z"
+     "published": "2026-12-05T12:52:49.000Z"
     },
     {
      "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
@@ -174,18 +186,6 @@
      "published": "2026-12-04T22:33:00.000Z"
     },
     {
-     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-04T21:32:30.000Z"
-    },
-    {
-     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-04T18:34:47.000Z"
-    },
-    {
      "title": "US raises 'concerns' over BBC licence fee plans for streaming users",
      "url": "https://news.sky.com/story/us-concerned-by-proposals-to-extend-bbc-licence-fee-to-streaming-users-13619827",
      "source": "Sky News",
@@ -204,6 +204,12 @@
    "name": "Business",
    "items": [
     {
+     "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+     "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+     "source": "The Guardian",
+     "published": "2026-12-05T16:23:16.000Z"
+    },
+    {
      "title": "Community cafe tackles food poverty and isolation",
      "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
@@ -220,12 +226,6 @@
      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
      "source": "The Guardian",
      "published": "2026-12-05T12:00:26.000Z"
-    },
-    {
-     "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-     "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-     "source": "The Guardian",
-     "published": "2026-12-05T11:00:24.000Z"
     },
     {
      "title": "‘The peril is real’ – MI6 Chief issues stark warning of ‘unprecedented’ AI threat",
@@ -270,6 +270,24 @@
    "name": "Tech",
    "items": [
     {
+     "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+     "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+     "source": "The Verge",
+     "published": "2026-12-05T16:00:00.000Z"
+    },
+    {
+     "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+     "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+     "source": "The Verge",
+     "published": "2026-12-05T15:58:00.000Z"
+    },
+    {
+     "title": "Solitaire is having a moment",
+     "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+     "source": "The Verge",
+     "published": "2026-12-05T13:00:00.000Z"
+    },
+    {
      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
      "source": "Ars Technica",
@@ -300,24 +318,6 @@
      "published": "2026-12-05T01:00:00.000Z"
     },
     {
-     "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-     "source": "The Verge",
-     "published": "2026-12-04T23:32:35.000Z"
-    },
-    {
-     "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-     "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-     "source": "The Verge",
-     "published": "2026-12-04T22:57:28.000Z"
-    },
-    {
-     "title": "Drugs aren’t good for everyone",
-     "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-     "source": "The Verge",
-     "published": "2026-12-04T22:57:14.000Z"
-    },
-    {
      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
      "source": "Ars Technica",
@@ -336,6 +336,12 @@
    "name": "Arts",
    "items": [
     {
+     "title": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
+     "url": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
+     "source": "The Guardian",
+     "published": "2026-12-05T14:00:27.000Z"
+    },
+    {
      "title": "‘It’s just the best Christmas film’: fans pay tribute to Michael Caine at screening of Muppets classic",
      "url": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
      "source": "The Guardian",
@@ -346,12 +352,6 @@
      "url": "https://www.theguardian.com/culture/2026/dec/05/my-cultural-awakening-mysterious-lost-childrens-book",
      "source": "The Guardian",
      "published": "2026-12-05T12:00:26.000Z"
-    },
-    {
-     "title": "Welsh TV drama keeps alive story of one of UK’s longest-running strikes",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike",
-     "source": "The Guardian",
-     "published": "2026-12-05T12:00:25.000Z"
     },
     {
      "title": "Kengo Kuma’s pyramidal bathhouse opens on Copenhagen waterfront",
@@ -378,10 +378,10 @@
      "published": "2026-12-04T21:55:57.000Z"
     },
     {
-     "title": "Chris Hemsworth charged at by man at Avengers event",
-     "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-04T17:17:58.000Z"
+     "published": "2026-12-04T21:32:30.000Z"
     },
     {
      "title": "Jessica Walsh and Timothy Goodman dated, went viral and fell out. Now they’ve launched a podcast",
@@ -402,16 +402,16 @@
    "name": "London",
    "items": [
     {
-     "title": "Chelsea vs Liverpool LIVE: Premier League match stream, latest score, goal updates and fan reaction",
-     "url": "https://www.standard.co.uk/sport/football/chelsea-fc-vs-liverpool-live-stream-latest-score-updates-result-b1307786.html",
+     "title": "Manchester United vs Coventry LIVE: Premier League latest score, match stream, goal updates and fan reaction",
+     "url": "https://www.standard.co.uk/sport/football/man-utd-vs-coventry-live-stream-latest-score-updates-result-premier-league-2026-b1307802.html",
      "source": "The Standard",
-     "published": "2026-12-05T12:12:10.000Z"
+     "published": "2026-12-05T17:09:45.000Z"
     },
     {
-     "title": "Transfer news LIVE: Arsenal eye huge double deal; Man Utd boost; new Chelsea plan; Liverpool, Tottenham latest",
-     "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-paz-emeka-varela-b1303142.html",
+     "title": "Nursery workers convicted after tormenting two-year-old girl in south London",
+     "url": "https://www.standard.co.uk/news/crime/nursery-workers-convicted-cruelty-bromley-b1307813.html",
      "source": "The Standard",
-     "published": "2026-12-05T12:04:35.000Z"
+     "published": "2026-12-05T16:50:51.000Z"
     },
     {
      "title": "\"A Sleeping Beauty Waiting To Be Reawakened\": The Plan To Revive Streatham Hill Theatre",
