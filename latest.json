@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-05T12:33:34.986Z",
+ "updated": "2026-12-05T13:47:32.474Z",
  "items": [
+  {
+   "title": "Girl who died crossing Channel was 11 and Turkish",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T13:37:00.000Z"
+  },
+  {
+   "title": "After the Burnham bounce, is this week the government's first wobble?",
+   "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T13:30:12.000Z"
+  },
+  {
+   "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+   "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T12:57:42.000Z"
+  },
+  {
+   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+   "source": "Good Good Good",
+   "published": "2026-12-05T13:00:00.000Z",
+   "good": true
+  },
+  {
+   "title": "Manchester United coach unable to leave training ground before key game due to protest",
+   "url": "https://news.sky.com/story/manchester-united-fans-demonstrate-outside-clubs-training-ground-ahead-of-key-premier-league-game-13620233",
+   "source": "Sky News",
+   "published": "2026-12-05T12:35:00.000Z"
+  },
   {
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
@@ -14,17 +45,17 @@
    "published": "2026-12-05T12:25:29.000Z"
   },
   {
-   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T11:46:11.000Z"
-  },
-  {
    "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
    "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
    "source": "Good Good Good",
    "published": "2026-12-04T21:07:00.000Z",
    "good": true
+  },
+  {
+   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T11:46:11.000Z"
   },
   {
    "title": "Five killed and foreign nationals held hostage in Pakistan mine attack",
@@ -37,12 +68,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-05T10:59:40.000Z"
-  },
-  {
-   "title": "Batman's bike from The Dark Knight sells for £567k",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg2drp11xvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T10:20:11.000Z"
   },
   {
    "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
@@ -58,35 +83,10 @@
    "published": "2026-12-05T10:04:08.000Z"
   },
   {
-   "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-   "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T08:54:40.000Z"
-  },
-  {
-   "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T08:53:14.000Z"
-  },
-  {
    "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
    "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
    "source": "Good Good Good",
    "published": "2026-12-03T21:02:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
-   "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T08:53:13.000Z"
-  },
-  {
-   "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
-   "url": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
-   "source": "Good Good Good",
-   "published": "2026-12-03T15:06:00.000Z",
    "good": true
   }
  ]
