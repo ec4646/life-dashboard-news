@@ -1,11 +1,55 @@
 {
- "updated": "2026-12-05T00:19:08.659Z",
+ "updated": "2026-12-05T01:54:29.241Z",
  "items": [
+  {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T01:32:28.000Z"
+  },
+  {
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T01:26:01.000Z"
+  },
   {
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-05T00:16:41.000Z"
+   "published": "2026-12-05T01:10:02.000Z"
+  },
+  {
+   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
+   "source": "Good Good Good",
+   "published": "2026-12-04T21:07:00.000Z",
+   "good": true
+  },
+  {
+   "title": "Mostly dry but murky cloud and fog persists for much of UK",
+   "url": "https://www.bbc.co.uk/weather/articles/c3vg2n8ndxego?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T01:08:52.000Z"
+  },
+  {
+   "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+   "url": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T01:00:02.000Z"
+  },
+  {
+   "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+   "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-05T00:11:33.000Z"
+  },
+  {
+   "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-04T08:00:11.000Z",
+   "good": true
   },
   {
    "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
@@ -20,54 +64,10 @@
    "published": "2026-12-04T23:19:32.000Z"
   },
   {
-   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
-   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
-   "source": "Good Good Good",
-   "published": "2026-12-04T21:07:00.000Z",
-   "good": true
-  },
-  {
    "title": "Reform mayor quits party",
    "url": "https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144",
    "source": "Sky News",
    "published": "2026-12-04T22:33:00.000Z"
-  },
-  {
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T22:26:29.000Z"
-  },
-  {
-   "title": "Trump posthumously pardons jazz legend Billie Holiday",
-   "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T21:55:57.000Z"
-  },
-  {
-   "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
-   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-12-04T08:00:11.000Z",
-   "good": true
-  },
-  {
-   "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T21:32:30.000Z"
-  },
-  {
-   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T21:14:42.000Z"
-  },
-  {
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T21:00:52.000Z"
   },
   {
    "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Donald Trump posthumously pardons singer Billie Holiday",
-   "url": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
-   "source": "Sky News",
-   "published": "2026-12-04T20:56:00.000Z"
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T22:26:29.000Z"
   },
   {
    "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
