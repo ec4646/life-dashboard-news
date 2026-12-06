@@ -1,11 +1,30 @@
 {
- "updated": "2026-12-06T09:30:06.429Z",
+ "updated": "2026-12-06T10:24:03.987Z",
  "items": [
+  {
+   "title": "Hits, misses and hidden gems - the games that made 2026",
+   "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T10:17:43.000Z"
+  },
+  {
+   "title": "Five celestial events to look out for this winter",
+   "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T09:49:06.000Z"
+  },
   {
    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
    "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-06T09:12:23.000Z"
+  },
+  {
+   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+   "source": "Good Good Good",
+   "published": "2026-12-05T13:00:00.000Z",
+   "good": true
   },
   {
    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
@@ -14,16 +33,22 @@
    "published": "2026-12-06T09:08:08.000Z"
   },
   {
+   "title": "Can Netanyahu be ousted? Rival faces crucial deadline to form government",
+   "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+   "source": "Sky News",
+   "published": "2026-12-06T08:28:00.000Z"
+  },
+  {
    "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
    "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-06T07:57:37.000Z"
   },
   {
-   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
    "source": "Good Good Good",
-   "published": "2026-12-05T13:00:00.000Z",
+   "published": "2026-12-04T21:07:00.000Z",
    "good": true
   },
   {
@@ -45,31 +70,6 @@
    "published": "2026-12-06T06:08:17.000Z"
   },
   {
-   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
-   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
-   "source": "Good Good Good",
-   "published": "2026-12-04T21:07:00.000Z",
-   "good": true
-  },
-  {
-   "title": "British man freed after 18 years in Dubai prison",
-   "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643",
-   "source": "Sky News",
-   "published": "2026-12-06T03:38:00.000Z"
-  },
-  {
-   "title": "Surfer dies in shark attack in eastern Australia",
-   "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T03:04:45.000Z"
-  },
-  {
-   "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-   "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T02:39:16.000Z"
-  },
-  {
    "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
    "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
    "source": "Reasons to be Cheerful",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Human remains found after shark attacks surfer in Australia",
-   "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+   "title": "British man freed after 18 years in Dubai prison",
+   "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643",
    "source": "Sky News",
-   "published": "2026-12-06T02:30:00.000Z"
+   "published": "2026-12-06T03:38:00.000Z"
   },
   {
    "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
