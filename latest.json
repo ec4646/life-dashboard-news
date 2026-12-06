@@ -1,11 +1,55 @@
 {
- "updated": "2026-12-06T11:57:45.542Z",
+ "updated": "2026-12-06T12:45:37.080Z",
  "items": [
+  {
+   "title": "Woman injured after pipe bomb posted through letterbox",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr5r95002o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T12:20:08.000Z"
+  },
+  {
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T12:17:02.000Z"
+  },
+  {
+   "title": "Mild start to the week ahead of cooler weather later",
+   "url": "https://www.bbc.co.uk/weather/articles/c64gn5j7jq1lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T12:16:40.000Z"
+  },
+  {
+   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+   "source": "Good Good Good",
+   "published": "2026-12-05T13:00:00.000Z",
+   "good": true
+  },
+  {
+   "title": "Chicago Med star Marlyne Barrett dies aged 48",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T12:09:52.000Z"
+  },
   {
    "title": "Business secretary warns against laws to slow AI development",
    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-06T11:56:35.000Z"
+  },
+  {
+   "title": "More than 800 migrants crossed Channel on small boats on Saturday, a record high this year",
+   "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720",
+   "source": "Sky News",
+   "published": "2026-12-06T11:56:00.000Z"
+  },
+  {
+   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
+   "source": "Good Good Good",
+   "published": "2026-12-04T21:07:00.000Z",
+   "good": true
   },
   {
    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
@@ -20,54 +64,10 @@
    "published": "2026-12-06T11:04:08.000Z"
   },
   {
-   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
-   "source": "Good Good Good",
-   "published": "2026-12-05T13:00:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T10:51:18.000Z"
-  },
-  {
-   "title": "The games that made 2026 and the ones you might have missed",
-   "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T10:17:43.000Z"
-  },
-  {
-   "title": "Five celestial events to look out for this winter",
-   "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T09:49:06.000Z"
-  },
-  {
-   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
-   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
-   "source": "Good Good Good",
-   "published": "2026-12-04T21:07:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T09:08:08.000Z"
-  },
-  {
-   "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
-   "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+   "title": "Parents of man killed by tiger launch charity to improve mental health care",
+   "url": "https://news.sky.com/story/parents-of-man-killed-by-tiger-launch-charity-to-improve-mental-health-care-13620708",
    "source": "Sky News",
-   "published": "2026-12-06T08:28:00.000Z"
-  },
-  {
-   "title": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
-   "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
-   "source": "Sky News",
-   "published": "2026-12-06T07:46:00.000Z"
+   "published": "2026-12-06T11:00:00.000Z"
   },
   {
    "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
-   "url": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-06T06:08:17.000Z"
+   "published": "2026-12-06T10:51:18.000Z"
   },
   {
    "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
