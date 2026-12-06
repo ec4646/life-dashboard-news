@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-06T08:39:22.897Z",
+ "updated": "2026-12-06T09:30:06.429Z",
  "items": [
+  {
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T09:12:23.000Z"
+  },
   {
    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-06T08:13:55.000Z"
+   "published": "2026-12-06T09:08:08.000Z"
   },
   {
    "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
@@ -14,17 +20,17 @@
    "published": "2026-12-06T07:57:37.000Z"
   },
   {
-   "title": "Thousands gather at Bondi Beach on one-year anniversary of terror attack",
-   "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
-   "source": "Sky News",
-   "published": "2026-12-06T07:46:00.000Z"
-  },
-  {
    "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
    "source": "Good Good Good",
    "published": "2026-12-05T13:00:00.000Z",
    "good": true
+  },
+  {
+   "title": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+   "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+   "source": "Sky News",
+   "published": "2026-12-06T07:46:00.000Z"
   },
   {
    "title": "Two British men freed after 18 years in Dubai prison",
@@ -39,17 +45,17 @@
    "published": "2026-12-06T06:08:17.000Z"
   },
   {
-   "title": "British man freed after 18 years in Dubai prison",
-   "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643",
-   "source": "Sky News",
-   "published": "2026-12-06T03:38:00.000Z"
-  },
-  {
    "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
    "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
    "source": "Good Good Good",
    "published": "2026-12-04T21:07:00.000Z",
    "good": true
+  },
+  {
+   "title": "British man freed after 18 years in Dubai prison",
+   "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643",
+   "source": "Sky News",
+   "published": "2026-12-06T03:38:00.000Z"
   },
   {
    "title": "Surfer dies in shark attack in eastern Australia",
@@ -64,12 +70,6 @@
    "published": "2026-12-06T02:39:16.000Z"
   },
   {
-   "title": "Human remains found after shark attacks surfer in Australia",
-   "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
-   "source": "Sky News",
-   "published": "2026-12-06T02:30:00.000Z"
-  },
-  {
    "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
    "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
    "source": "Reasons to be Cheerful",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "The battle to boost children's speaking skills in the age of screens",
-   "url": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T01:28:11.000Z"
+   "title": "Human remains found after shark attacks surfer in Australia",
+   "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+   "source": "Sky News",
+   "published": "2026-12-06T02:30:00.000Z"
   },
   {
    "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
