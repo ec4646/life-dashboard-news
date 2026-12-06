@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-06T11:14:39.792Z",
+ "updated": "2026-12-06T11:57:45.542Z",
  "items": [
+  {
+   "title": "Business secretary warns against laws to slow AI development",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T11:56:35.000Z"
+  },
   {
    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
    "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
@@ -14,12 +20,6 @@
    "published": "2026-12-06T11:04:08.000Z"
   },
   {
-   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T10:51:18.000Z"
-  },
-  {
    "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
    "source": "Good Good Good",
@@ -27,7 +27,13 @@
    "good": true
   },
   {
-   "title": "Hits, misses and hidden gems - the games that made 2026",
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T10:51:18.000Z"
+  },
+  {
+   "title": "The games that made 2026 and the ones you might have missed",
    "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-06T10:17:43.000Z"
@@ -39,17 +45,17 @@
    "published": "2026-12-06T09:49:06.000Z"
   },
   {
-   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T09:08:08.000Z"
-  },
-  {
    "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
    "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
    "source": "Good Good Good",
    "published": "2026-12-04T21:07:00.000Z",
    "good": true
+  },
+  {
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T09:08:08.000Z"
   },
   {
    "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
@@ -64,12 +70,6 @@
    "published": "2026-12-06T07:46:00.000Z"
   },
   {
-   "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
-   "url": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T06:08:17.000Z"
-  },
-  {
    "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
    "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
    "source": "Reasons to be Cheerful",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Surfer dies in shark attack in eastern Australia",
-   "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+   "url": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-06T03:04:45.000Z"
+   "published": "2026-12-06T06:08:17.000Z"
   },
   {
    "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
