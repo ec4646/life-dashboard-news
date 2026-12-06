@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-06T16:13:16.175Z",
+ "updated": "2026-12-06T17:35:22.384Z",
  "items": [
+  {
+   "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+   "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T17:18:09.000Z"
+  },
+  {
+   "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+   "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T16:45:42.000Z"
+  },
+  {
+   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T16:45:33.000Z"
+  },
+  {
+   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+   "source": "Good Good Good",
+   "published": "2026-12-05T13:00:00.000Z",
+   "good": true
+  },
   {
    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
    "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
@@ -20,11 +45,17 @@
    "published": "2026-12-06T14:43:37.000Z"
   },
   {
-   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
    "source": "Good Good Good",
-   "published": "2026-12-05T13:00:00.000Z",
+   "published": "2026-12-04T21:07:00.000Z",
    "good": true
+  },
+  {
+   "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+   "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T14:08:35.000Z"
   },
   {
    "title": "Police probe part of Lucy Letby investigation",
@@ -39,37 +70,6 @@
    "published": "2026-12-06T13:48:30.000Z"
   },
   {
-   "title": "One year on from Bondi Beach shooting, Australia remembers",
-   "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T13:04:25.000Z"
-  },
-  {
-   "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
-   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
-   "source": "Good Good Good",
-   "published": "2026-12-04T21:07:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-   "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T12:58:27.000Z"
-  },
-  {
-   "title": "Chicago Med star Marlyne Barrett dies aged 48",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-06T12:09:52.000Z"
-  },
-  {
-   "title": "Two arrested over Channel death of 11-year-old girl - as Saturday sees more than 800 arrivals on small boats",
-   "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720",
-   "source": "Sky News",
-   "published": "2026-12-06T11:56:00.000Z"
-  },
-  {
    "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
    "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
    "source": "Reasons to be Cheerful",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "'Specific aspect' of Lucy Letby convictions being investigated by Met Police",
-   "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718",
-   "source": "Sky News",
-   "published": "2026-12-06T11:51:00.000Z"
+   "title": "One year on from Bondi Beach shooting, Australia remembers",
+   "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-06T13:04:25.000Z"
   },
   {
    "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
