@@ -1,11 +1,55 @@
 {
- "updated": "2026-12-07T15:51:31.071Z",
+ "updated": "2026-12-07T16:48:15.792Z",
  "items": [
+  {
+   "title": "Arrest after two men died in Channel crossing",
+   "url": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T16:42:50.000Z"
+  },
+  {
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T16:30:23.000Z"
+  },
+  {
+   "title": "US pilot found with cocaine at Heathrow sentenced",
+   "url": "https://www.bbc.co.uk/news/articles/cmy861l30gn2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T16:23:49.000Z"
+  },
+  {
+   "title": "A record number of Latinas will serve in Congress",
+   "url": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
+   "source": "Good Good Good",
+   "published": "2026-12-07T15:55:00.000Z",
+   "good": true
+  },
+  {
+   "title": "Banksy tribute to Michael Caine appears in London",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T16:16:16.000Z"
+  },
+  {
+   "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+   "url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T15:58:57.000Z"
+  },
   {
    "title": "Girl, 16, died from neck compression, inquest told",
    "url": "https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-07T15:43:52.000Z"
+  },
+  {
+   "title": "Digital photography and AI help researchers document humpback whales' comeback in Rio",
+   "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
+   "source": "Good Good Good",
+   "published": "2026-12-07T15:38:00.000Z",
+   "good": true
   },
   {
    "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
@@ -20,17 +64,17 @@
    "published": "2026-12-07T14:50:49.000Z"
   },
   {
-   "title": "Digital photography and AI help researchers document humpback whales' comeback in Rio",
-   "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
-   "source": "Good Good Good",
-   "published": "2026-12-07T15:38:00.000Z",
-   "good": true
-  },
-  {
    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-07T14:50:45.000Z"
+  },
+  {
+   "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
+   "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-07T08:00:40.000Z",
+   "good": true
   },
   {
    "title": "Zelensky comes to UK with 'stark warning' on Russia",
@@ -39,54 +83,10 @@
    "published": "2026-12-07T14:46:39.000Z"
   },
   {
-   "title": "Counter-terror police probe barracks package",
-   "url": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T13:59:19.000Z"
-  },
-  {
-   "title": "Oysters Are Making a Comeack After Extinction from Scottish Highlands Over 100 Years Ago",
-   "url": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
-   "source": "Good News Network",
-   "published": "2026-12-07T14:30:05.000Z",
-   "good": true
-  },
-  {
-   "title": "Rapper Nemzzz on holding on to his Mancunian roots on a global stage",
-   "url": "https://www.bbc.co.uk/news/articles/c6p3e8nx32l2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T13:52:15.000Z"
-  },
-  {
-   "title": "Under-fire boss of Poundland owner steps aside as retail charity ambassador",
-   "url": "https://news.sky.com/story/under-fire-poundland-boss-steps-aside-as-retail-charity-ambassador-13621197",
-   "source": "Sky News",
-   "published": "2026-12-07T13:15:00.000Z"
-  },
-  {
-   "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-   "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T13:10:26.000Z"
-  },
-  {
-   "title": "Ferryboat Crew Plays Hero to Infant with Medical Emergency, Braving Weather When Others Wouldn’t",
-   "url": "https://www.goodnewsnetwork.org/ferryboat-crew-plays-hero-to-infant-with-medical-emergency-braving-weather-when-others-wouldnt/",
-   "source": "Good News Network",
-   "published": "2026-12-07T12:30:09.000Z",
-   "good": true
-  },
-  {
-   "title": "Man City executives face 'suitability assessments' after guilty verdict",
-   "url": "https://news.sky.com/story/manchester-city-executives-to-face-suitability-assessments-after-guilty-verdict-over-premier-league-charges-13621193",
-   "source": "Sky News",
-   "published": "2026-12-07T13:09:00.000Z"
-  },
-  {
-   "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
-   "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-12-07T08:00:40.000Z",
+   "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+   "source": "Good Good Good",
+   "published": "2026-12-05T13:00:00.000Z",
    "good": true
   }
  ]
