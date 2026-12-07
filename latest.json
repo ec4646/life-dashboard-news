@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-07T14:52:29.966Z",
+ "updated": "2026-12-07T15:51:31.071Z",
  "items": [
+  {
+   "title": "Girl, 16, died from neck compression, inquest told",
+   "url": "https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T15:43:52.000Z"
+  },
+  {
+   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T15:21:07.000Z"
+  },
   {
    "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
    "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
@@ -8,10 +20,23 @@
    "published": "2026-12-07T14:50:49.000Z"
   },
   {
+   "title": "Digital photography and AI help researchers document humpback whales' comeback in Rio",
+   "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
+   "source": "Good Good Good",
+   "published": "2026-12-07T15:38:00.000Z",
+   "good": true
+  },
+  {
    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-07T14:50:45.000Z"
+  },
+  {
+   "title": "Zelensky comes to UK with 'stark warning' on Russia",
+   "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T14:46:39.000Z"
   },
   {
    "title": "Counter-terror police probe barracks package",
@@ -52,41 +77,16 @@
    "good": true
   },
   {
-   "title": "Stonehenge to hold weddings inside stone circle from 2027",
-   "url": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T12:49:50.000Z"
-  },
-  {
-   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T12:48:42.000Z"
-  },
-  {
-   "title": "Elon Musk setback as Tesla and SpaceX end merger talks",
-   "url": "https://news.sky.com/story/musk-setback-as-tesla-and-spacex-end-merger-talks-13621166",
+   "title": "Man City executives face 'suitability assessments' after guilty verdict",
+   "url": "https://news.sky.com/story/manchester-city-executives-to-face-suitability-assessments-after-guilty-verdict-over-premier-league-charges-13621193",
    "source": "Sky News",
-   "published": "2026-12-07T12:13:00.000Z"
+   "published": "2026-12-07T13:09:00.000Z"
   },
   {
    "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
    "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-07T08:00:40.000Z",
-   "good": true
-  },
-  {
-   "title": "Pickford fined £86k for careless driving in Lamborghini",
-   "url": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-07T12:04:07.000Z"
-  },
-  {
-   "title": "8-Stories of Affordable Homes in Downtown San Diego Breaks Ground Thanks to Father Joe’s Nonprofit",
-   "url": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
-   "source": "Good News Network",
-   "published": "2026-12-06T22:11:27.000Z",
    "good": true
   }
  ]
