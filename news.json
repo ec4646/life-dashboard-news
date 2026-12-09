@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-09T07:11:16.219Z",
+ "updated": "2026-12-09T13:00:19.744Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
+    {
+     "title": "A Trump snow globe and Mamdani on a scooter: photos of the day – Wednesday",
+     "url": "https://www.theguardian.com/news/gallery/2026/dec/09/trump-snow-globe-mamdani-on-scooter-photos-of-the-day-wednesday",
+     "source": "The Guardian",
+     "published": "2026-12-09T10:08:07.000Z"
+    },
     {
      "title": "Flying the flag: am I ‘allowed’ to be Dutch? – in pictures",
      "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/09/flying-the-flag-am-i-allowed-to-be-dutch-in-pictures-marwan-magroun",
@@ -58,12 +64,6 @@
      "url": "https://www.theguardian.com/news/gallery/2026/dec/08/christmas-lights-and-a-guatemalan-devil-photos-of-the-day-tuesday",
      "source": "The Guardian",
      "published": "2026-12-08T11:12:04.000Z"
-    },
-    {
-     "title": "‘He knew he’d cracked it!’: David Bowie and the musicians that made him – in pictures",
-     "url": "https://www.theguardian.com/music/gallery/2026/dec/08/david-bowie-and-the-musicians-that-made-him-in-pictures",
-     "source": "The Guardian",
-     "published": "2026-12-08T07:00:54.000Z"
     }
    ]
   },
@@ -71,6 +71,12 @@
    "id": "ai",
    "name": "AI",
    "items": [
+    {
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "source": "The Verge",
+     "published": "2026-12-09T12:00:00.000Z"
+    },
     {
      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
@@ -108,12 +114,6 @@
      "published": "2026-12-08T19:40:46.000Z"
     },
     {
-     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-     "source": "The Verge",
-     "published": "2026-12-08T18:21:20.000Z"
-    },
-    {
      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
      "source": "MIT Technology Review",
@@ -138,52 +138,52 @@
    "name": "UK politics",
    "items": [
     {
+     "title": "Burnham and Badenoch clash over BBC funding at PMQs ahead of their cross-party meeting on social care – UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-12-09T12:45:32.000Z"
+    },
+    {
+     "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
+     "url": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
+     "source": "The Guardian",
+     "published": "2026-12-09T12:07:03.000Z"
+    },
+    {
+     "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+     "source": "The Guardian",
+     "published": "2026-12-09T11:45:11.000Z"
+    },
+    {
+     "title": "Burnham to hold cross-party talks on social care ahead of review",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T10:55:20.000Z"
+    },
+    {
+     "title": "Burnham's Man City disclosures held up by fears of missing meetings",
+     "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T08:59:27.000Z"
+    },
+    {
+     "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+     "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T07:34:38.000Z"
+    },
+    {
      "title": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
      "url": "https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-09T06:11:59.000Z"
     },
     {
-     "title": "Britain can’t have a healthy debate about Europe in a miasma of Brexit lies | Rafael Behr",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/09/britain-debate-europe-miasma-brexit-lies",
-     "source": "The Guardian",
-     "published": "2026-12-09T06:00:04.000Z"
-    },
-    {
-     "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-     "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
-     "source": "The Guardian",
-     "published": "2026-12-09T05:00:04.000Z"
-    },
-    {
-     "title": "Amount jurors can claim for lost earnings should increase, peers say",
-     "url": "https://www.bbc.co.uk/news/articles/ck868dp7pv76o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-09T02:18:13.000Z"
-    },
-    {
      "title": "Britain urged to invest in second nuclear deterrent as threats rise",
      "url": "https://news.sky.com/story/uk-urged-to-invest-in-second-nuclear-deterrent-as-threats-rise-13621764",
      "source": "Sky News",
      "published": "2026-12-09T01:48:00.000Z"
-    },
-    {
-     "title": "Councils say local government shake-up has cost millions and delayed decisions",
-     "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-09T01:18:02.000Z"
-    },
-    {
-     "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
-     "url": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
-     "source": "The Guardian",
-     "published": "2026-12-09T00:01:52.000Z"
-    },
-    {
-     "title": "Burnham's Man City disclosures held up by fears of missing meetings",
-     "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-08T23:49:11.000Z"
     },
     {
      "title": "Peter Murrell wants embezzlement victims to be compensated 'as soon as possible'",
@@ -204,64 +204,64 @@
    "name": "Business",
    "items": [
     {
-     "title": "Ski resorts in Utah: The 4 that beat the Alps for powder",
-     "url": "https://www.cityam.com/ski-resorts-utah/",
+     "title": "Melrose shares jump after FTSE 100 aerospace group receives £8.8bn private equity takeover offer - business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates",
+     "source": "The Guardian",
+     "published": "2026-12-09T12:43:08.000Z"
+    },
+    {
+     "title": "Selling price of builder Berkeley’s London homes falls by almost £100,000",
+     "url": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
+     "source": "The Guardian",
+     "published": "2026-12-09T12:41:18.000Z"
+    },
+    {
+     "title": "Latest FTSE 100 exit lays bare the crisis facing London’s public markets",
+     "url": "https://www.cityam.com/latest-ftse-100-exit-lays-bare-the-crisis-facing-londons-public-markets/",
      "source": "City AM",
-     "published": "2026-12-09T06:48:00.000Z"
+     "published": "2026-12-09T12:39:42.000Z"
     },
     {
-     "title": "'Oil costs are so high I boil a kettle to wash up'",
-     "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+     "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+     "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+     "source": "The Guardian",
+     "published": "2026-12-09T12:32:30.000Z"
+    },
+    {
+     "title": "Euan Blair’s Multiverse hits first profit milestone after decade of losses",
+     "url": "https://www.cityam.com/euan-blairs-multiverse-hits-first-profit-milestone-after-decade-of-losses/",
+     "source": "City AM",
+     "published": "2026-12-09T12:21:46.000Z"
+    },
+    {
+     "title": "Natwest offloads £8.5bn in pension responsibilities to Rothesay",
+     "url": "https://www.cityam.com/natwest-offloads-8-5bn-in-pension-responsibilities-to-rothesay/",
+     "source": "City AM",
+     "published": "2026-12-09T12:10:26.000Z"
+    },
+    {
+     "title": "L&G confirms it will lose more than 300 staff",
+     "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-09T06:38:04.000Z"
+     "published": "2026-12-09T11:17:27.000Z"
     },
     {
-     "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+     "title": "Ferrari boss says controversial EV was launched in wrong colour",
+     "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T09:57:07.000Z"
+    },
+    {
+     "title": "Anthropic tries to block Claude AI from being used to crack security systems",
      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-09T06:36:58.000Z"
+     "published": "2026-12-09T09:49:37.000Z"
     },
     {
-     "title": "FTSE 100 Live: UK stocks to gain after AI sell-off hits Asia",
-     "url": "https://www.cityam.com/ftse-100-live-uk-stocks-to-gain-after-ai-sell-off-hits-asia/",
-     "source": "City AM",
-     "published": "2026-12-09T06:28:12.000Z"
-    },
-    {
-     "title": "Fears over climate change impact on sugar prices",
-     "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
+     "title": "Living wage campaign sets higher rate for 2027",
+     "url": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-09T06:25:53.000Z"
-    },
-    {
-     "title": "Toy swap event cuts Christmas costs and waste",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-09T06:23:37.000Z"
-    },
-    {
-     "title": "Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’",
-     "url": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year",
-     "source": "The Guardian",
-     "published": "2026-12-09T06:00:03.000Z"
-    },
-    {
-     "title": "Cost-cutting with AI is ‘not a winning strategy’, warns Accenture chief executive",
-     "url": "https://www.cityam.com/cost-cutting-with-ai-is-not-a-winning-strategy-warns-accenture-chief-executive/",
-     "source": "City AM",
-     "published": "2026-12-09T06:00:00.000Z"
-    },
-    {
-     "title": "In South Korea, one family turns a field of cabbages into a year of kimchi",
-     "url": "https://www.theguardian.com/world/2026/dec/09/in-south-korea-one-family-turns-a-field-of-cabbages-into-a-year-of-kimchi",
-     "source": "The Guardian",
-     "published": "2026-12-09T00:11:54.000Z"
-    },
-    {
-     "title": "Watertight paper coating could replace plastic lining in takeaway cups",
-     "url": "https://www.theguardian.com/environment/2026/dec/09/paper-coating-could-replace-plastic-lining-takeaway-cups",
-     "source": "The Guardian",
-     "published": "2026-12-09T00:01:52.000Z"
+     "published": "2026-12-09T07:55:27.000Z"
     }
    ]
   },
@@ -269,6 +269,36 @@
    "id": "tech",
    "name": "Tech",
    "items": [
+    {
+     "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+     "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+     "source": "Ars Technica",
+     "published": "2026-12-09T12:00:04.000Z"
+    },
+    {
+     "title": "Oof, tech really got expensive this year",
+     "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+     "source": "The Verge",
+     "published": "2026-12-09T12:00:00.000Z"
+    },
+    {
+     "title": "TikTok first company to be fined under Australia's social media ban",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T11:01:36.000Z"
+    },
+    {
+     "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+     "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T10:44:41.000Z"
+    },
+    {
+     "title": "Spotify is cutting 5 percent of its global workforce",
+     "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+     "source": "The Verge",
+     "published": "2026-12-09T09:03:19.000Z"
+    },
     {
      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
@@ -280,12 +310,6 @@
      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-09T06:25:30.000Z"
-    },
-    {
-     "title": "A resurgence for the soap that grows on trees",
-     "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-09T00:00:08.000Z"
     },
     {
      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
@@ -304,30 +328,6 @@
      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
      "source": "The Verge",
      "published": "2026-12-08T22:37:20.000Z"
-    },
-    {
-     "title": "Apple’s robot HomeView may launch next year",
-     "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-     "source": "The Verge",
-     "published": "2026-12-08T21:25:51.000Z"
-    },
-    {
-     "title": "Tech Life",
-     "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-08T21:00:00.000Z"
-    },
-    {
-     "title": "Brand-new PS5 games can ship on disc in 2028",
-     "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-     "source": "The Verge",
-     "published": "2026-12-08T20:34:50.000Z"
-    },
-    {
-     "title": "US government loosens block on wind power approvals",
-     "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-     "source": "Ars Technica",
-     "published": "2026-12-08T20:14:43.000Z"
     }
    ]
   },
@@ -336,34 +336,46 @@
    "name": "Arts",
    "items": [
     {
+     "title": "Louise Minchin had toes amputated after suffering frostbite in Arctic",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/09/louise-minchin-toes-amputated-frostbite-arctic-charity-bike-race",
+     "source": "The Guardian",
+     "published": "2026-12-09T12:14:37.000Z"
+    },
+    {
+     "title": "Curving glass walls wrap minimalist cafe on Chinese lake by LZA",
+     "url": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china/",
+     "source": "Dezeen",
+     "published": "2026-12-09T11:30:00.000Z"
+    },
+    {
+     "title": "Who is Ibby Njoya? Introducing Es Devlin’s pick for the most influential designer of the next 20 years",
+     "url": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/",
+     "source": "Dezeen",
+     "published": "2026-12-09T11:25:00.000Z"
+    },
+    {
+     "title": "Wind yer neck in! Endless swans and dizzying graphs at Glasgow’s best free art shows",
+     "url": "https://www.theguardian.com/artanddesign/2026/dec/09/glasgow-best-free-art-shows-goma-tramway-hunterian-modern-institute",
+     "source": "The Guardian",
+     "published": "2026-12-09T11:10:05.000Z"
+    },
+    {
+     "title": "Women, weirdos and ‘human flesh’ dust jackets: the publisher reissuing the 19th century’s most twisted books",
+     "url": "https://www.theguardian.com/books/2026/dec/09/mandylion-press-19th-century-books",
+     "source": "The Guardian",
+     "published": "2026-12-09T11:00:37.000Z"
+    },
+    {
      "title": "What happens when you put The Shining in the world of Virtual Insanity? Lisett Ledón’s illustrations might have some answers",
      "url": "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/",
      "source": "Creative Boom",
      "published": "2026-12-09T07:00:00.000Z"
     },
     {
-     "title": "TV tonight: Mary Berry reveals her 15 best Christmas recipes",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/09/tv-tonight-mary-berry-reveals-her-15-best-christmas-recipes",
-     "source": "The Guardian",
-     "published": "2026-12-09T06:20:03.000Z"
-    },
-    {
-     "title": "The 50 best UK films of 2026",
-     "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-     "source": "The Guardian",
-     "published": "2026-12-09T06:02:31.000Z"
-    },
-    {
-     "title": "Spazio Leone replicates Venetian gallery in London for exhibition of saws",
-     "url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-in-london-for-exhibition-of-saws/",
-     "source": "Dezeen",
-     "published": "2026-12-09T06:00:00.000Z"
-    },
-    {
-     "title": "Forget Barbenheimer! Brace yourself for Dunesday – and the $1,000 ticket",
-     "url": "https://www.theguardian.com/film/2026/dec/09/barbenheimer-dunesday-dune-part-three-avengers-doomsday-cinemaxxing",
-     "source": "The Guardian",
-     "published": "2026-12-09T05:00:03.000Z"
+     "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
+     "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
+     "source": "Creative Boom",
+     "published": "2026-12-09T06:45:00.000Z"
     },
     {
      "title": "Louise Minchin says she had toe amputations after Arctic challenge",
@@ -378,22 +390,10 @@
      "published": "2026-12-08T22:02:35.000Z"
     },
     {
-     "title": "Sandbar releases AI-powered ring for note-taking",
-     "url": "https://www.dezeen.com/2026/12/08/sandbar-stream-ai-smart-ring/",
-     "source": "Dezeen",
-     "published": "2026-12-08T20:24:22.000Z"
-    },
-    {
      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-08T19:15:56.000Z"
-    },
-    {
-     "title": "Bug funerals, anime eyes and traditional Korean paper: step inside Hyeon O’s tender painted worlds",
-     "url": "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds/",
-     "source": "Creative Boom",
-     "published": "2026-12-08T07:00:00.000Z"
     }
    ]
   },
@@ -402,34 +402,40 @@
    "name": "London",
    "items": [
     {
-     "title": "Mind the gap no more: TfL to finally raise platform at major London station after string of injuries",
-     "url": "https://www.standard.co.uk/news/transport/transport-for-london-network-rail-ealing-broadway-b1308179.html",
-     "source": "The Standard",
-     "published": "2026-12-09T07:03:41.000Z"
-    },
-    {
-     "title": "Major London arts institution receives historic £50 million endowment",
-     "url": "https://www.standard.co.uk/news/london/national-theatre-endowment-stephen-a-schwarzman-b1308264.html",
-     "source": "The Standard",
-     "published": "2026-12-09T07:02:06.000Z"
-    },
-    {
-     "title": "TfL to fund work on Ealing Broadway platform gap",
+     "title": "Fix agreed for Ealing Broadway platform gap",
      "url": "https://www.bbc.co.uk/news/articles/cqm2jpx53g0yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-09T06:26:41.000Z"
+     "published": "2026-12-09T12:55:17.000Z"
     },
     {
-     "title": "Natural History Museum to open children's gallery",
-     "url": "https://www.bbc.co.uk/news/articles/cjg46pk4l5vdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-09T06:26:12.000Z"
+     "title": "Aerospace firm Melrose in talks over £8.8bn private equity takeover bid",
+     "url": "https://www.standard.co.uk/business/business-news/melrose-london-stock-exchange-intertek-swedish-b1308346.html",
+     "source": "The Standard",
+     "published": "2026-12-09T12:45:54.000Z"
     },
     {
-     "title": "Iraqi Jewish community keep Hanukkah traditions alive",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg2317y8v9o?at_medium=RSS&at_campaign=rss",
+     "title": "Christian Eriksen: Tottenham great who twice collapsed on pitch retires from football",
+     "url": "https://www.standard.co.uk/sport/football/eriksen-retirement-tottenham-b1308336.html",
+     "source": "The Standard",
+     "published": "2026-12-09T12:44:16.000Z"
+    },
+    {
+     "title": "West Ham 0-2 Middlesbrough - fans' verdicts",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ck4gn85x1y39o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-09T06:25:09.000Z"
+     "published": "2026-12-09T11:10:34.000Z"
+    },
+    {
+     "title": "Raducanu set for Grand Slam return in Australia",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T10:36:09.000Z"
+    },
+    {
+     "title": "Start Spreading The News! Fortnum & Mason Launches A Marmite Afternoon Tea",
+     "url": "https://londonist.com/london/food-and-drink/marmite-afternoon-tea-fortnum-and-mason",
+     "source": "Londonist",
+     "published": "2026-12-09T10:10:19.000Z"
     },
     {
      "title": "After years of fires, leaks, power cuts and mice, Westminster still awaits its revamp",
@@ -454,12 +460,6 @@
      "url": "https://londonist.com/london/christmas-in-london/what-open-london-christmas-day-restaurants-cafes-pubs-museums",
      "source": "Londonist",
      "published": "2026-12-08T09:50:00.000Z"
-    },
-    {
-     "title": "Where To Get Your Fix Of Dolly Parton Shows In London, 2027",
-     "url": "https://londonist.com/london/music/dolly-parton-tribute-shows-london-2027",
-     "source": "Londonist",
-     "published": "2026-12-08T09:21:47.000Z"
     }
    ]
   }
