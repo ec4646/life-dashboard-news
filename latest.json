@@ -1,17 +1,42 @@
 {
- "updated": "2026-12-09T04:08:37.130Z",
+ "updated": "2026-12-09T05:40:15.845Z",
  "items": [
   {
-   "title": "Trump's net worth falls to lowest level this year",
-   "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
-   "source": "Sky News",
-   "published": "2026-12-09T03:03:00.000Z"
+   "title": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
+   "url": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T05:22:56.000Z"
   },
   {
    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-09T02:56:05.000Z"
+   "published": "2026-12-09T05:11:37.000Z"
+  },
+  {
+   "title": "Burnham to hold cross-party talks on social care ahead of review",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T04:38:34.000Z"
+  },
+  {
+   "title": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
+   "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
+   "source": "Good Good Good",
+   "published": "2026-12-07T20:05:00.000Z",
+   "good": true
+  },
+  {
+   "title": "Ferrari boss says controversial EV was launched in wrong colour",
+   "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T04:23:48.000Z"
+  },
+  {
+   "title": "Revealed: How Trump's finances have taken a huge hit this year",
+   "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
+   "source": "Sky News",
+   "published": "2026-12-09T03:03:00.000Z"
   },
   {
    "title": "'It took over my brain': The hidden impact of neighbour noise",
@@ -20,11 +45,17 @@
    "published": "2026-12-09T02:08:18.000Z"
   },
   {
-   "title": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
-   "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
+   "title": "A record number of Latinas will serve in Congress",
+   "url": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
    "source": "Good Good Good",
-   "published": "2026-12-07T20:05:00.000Z",
+   "published": "2026-12-07T15:55:00.000Z",
    "good": true
+  },
+  {
+   "title": "Fifteen unis could close within a year - affecting 44,000 students",
+   "url": "https://news.sky.com/story/dozens-of-universities-at-risk-of-closure-leaving-students-with-debts-and-no-qualifications-report-warns-13621765",
+   "source": "Sky News",
+   "published": "2026-12-09T02:03:00.000Z"
   },
   {
    "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
@@ -39,37 +70,6 @@
    "published": "2026-12-09T01:48:00.000Z"
   },
   {
-   "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-   "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T01:21:51.000Z"
-  },
-  {
-   "title": "A record number of Latinas will serve in Congress",
-   "url": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
-   "source": "Good Good Good",
-   "published": "2026-12-07T15:55:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Councils say local government shake-up has cost millions and delayed decisions",
-   "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T01:18:02.000Z"
-  },
-  {
-   "title": "More universities at risk of going bust, report says",
-   "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T01:14:35.000Z"
-  },
-  {
-   "title": "AI revision adverts aimed at students banned after making misleading claims",
-   "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T01:11:36.000Z"
-  },
-  {
    "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
    "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
    "source": "Good Good Good",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
-   "url": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o?at_medium=RSS&at_campaign=rss",
+   "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-09T01:10:04.000Z"
+   "published": "2026-12-09T01:21:51.000Z"
   },
   {
    "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
