@@ -1,11 +1,55 @@
 {
- "updated": "2026-12-10T05:49:37.520Z",
+ "updated": "2026-12-10T07:26:42.732Z",
  "items": [
+  {
+   "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+   "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T06:58:20.000Z"
+  },
+  {
+   "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T06:56:45.000Z"
+  },
+  {
+   "title": "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
+   "url": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T06:13:37.000Z"
+  },
+  {
+   "title": "What We’re Reading: Can We End Factory Farming?",
+   "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-09T14:50:35.000Z",
+   "good": true
+  },
+  {
+   "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T06:07:39.000Z"
+  },
+  {
+   "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T05:49:20.000Z"
+  },
   {
    "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
    "url": "https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-10T05:19:58.000Z"
+  },
+  {
+   "title": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
+   "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
+   "source": "Good Good Good",
+   "published": "2026-12-07T20:05:00.000Z",
+   "good": true
   },
   {
    "title": "Watch: A close up look at the four Turner Prize contenders",
@@ -20,54 +64,10 @@
    "published": "2026-12-10T04:01:00.000Z"
   },
   {
-   "title": "What We’re Reading: Can We End Factory Farming?",
-   "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-12-09T14:50:35.000Z",
-   "good": true
-  },
-  {
    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-10T03:59:52.000Z"
-  },
-  {
-   "title": "Northern Ireland devices may be linked to Oxfordshire letter bomb",
-   "url": "https://news.sky.com/story/northern-ireland-devices-may-be-linked-to-oxfordshire-letter-bomb-13622154",
-   "source": "Sky News",
-   "published": "2026-12-10T03:33:00.000Z"
-  },
-  {
-   "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-10T03:04:24.000Z"
-  },
-  {
-   "title": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
-   "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
-   "source": "Good Good Good",
-   "published": "2026-12-07T20:05:00.000Z",
-   "good": true
-  },
-  {
-   "title": "Could you work at GCHQ? Try solving these seven puzzles",
-   "url": "https://news.sky.com/story/gchqs-christmas-challenge-solve-the-puzzles-set-by-its-secret-codebreakers-13622070",
-   "source": "Sky News",
-   "published": "2026-12-10T03:02:00.000Z"
-  },
-  {
-   "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
-   "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-10T02:38:14.000Z"
-  },
-  {
-   "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
-   "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
-   "source": "Sky News",
-   "published": "2026-12-10T02:04:00.000Z"
   },
   {
    "title": "A record number of Latinas will serve in Congress",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
-   "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-10T01:33:05.000Z"
+   "title": "Northern Ireland devices may be linked to Oxfordshire letter bomb",
+   "url": "https://news.sky.com/story/northern-ireland-devices-may-be-linked-to-oxfordshire-letter-bomb-13622154",
+   "source": "Sky News",
+   "published": "2026-12-10T03:33:00.000Z"
   },
   {
    "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
