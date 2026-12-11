@@ -1,11 +1,30 @@
 {
- "updated": "2026-12-11T02:09:49.921Z",
+ "updated": "2026-12-11T03:44:34.746Z",
  "items": [
+  {
+   "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T03:02:59.000Z"
+  },
+  {
+   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T02:42:20.000Z"
+  },
   {
    "title": "Chris Mason: Five big moments for PM before Christmas break",
    "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-11T01:53:50.000Z"
+  },
+  {
+   "title": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
+   "url": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
+   "source": "Good Good Good",
+   "published": "2026-12-10T22:13:00.000Z",
+   "good": true
   },
   {
    "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
@@ -20,17 +39,17 @@
    "published": "2026-12-11T01:21:52.000Z"
   },
   {
-   "title": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
-   "url": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
-   "source": "Good Good Good",
-   "published": "2026-12-10T22:13:00.000Z",
-   "good": true
-  },
-  {
    "title": "Don McLean, singer of American Pie, dies at 81",
    "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-11T01:06:31.000Z"
+  },
+  {
+   "title": "These children's hospitals have something unexpected: Radio stations run by kids",
+   "url": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital",
+   "source": "Good Good Good",
+   "published": "2026-12-10T17:57:00.000Z",
+   "good": true
   },
   {
    "title": "Is a white Christmas forecast for the UK this year?",
@@ -45,29 +64,10 @@
    "published": "2026-12-11T01:04:29.000Z"
   },
   {
-   "title": "These children's hospitals have something unexpected: Radio stations run by kids",
-   "url": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital",
-   "source": "Good Good Good",
-   "published": "2026-12-10T17:57:00.000Z",
-   "good": true
-  },
-  {
    "title": "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
    "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-11T00:57:41.000Z"
-  },
-  {
-   "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-   "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T00:57:03.000Z"
-  },
-  {
-   "title": "Professional footballers face 'double the risk' of motor neurone disease",
-   "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T00:18:04.000Z"
   },
   {
    "title": "Montana’s Speedy New Path to In-Demand Jobs",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+   "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+   "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-11T00:12:22.000Z"
+   "published": "2026-12-11T00:57:03.000Z"
   },
   {
    "title": "Electric vehicles are now outselling gasoline cars in Europe",
