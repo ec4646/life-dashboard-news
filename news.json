@@ -1,10 +1,40 @@
 {
- "updated": "2026-12-10T18:01:49.577Z",
+ "updated": "2026-12-11T07:09:40.159Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
+    {
+     "title": "Meike’s new 35mm F1.2 gives Nikon Z shooters a fast prime for less",
+     "url": "https://www.dpreview.com/news/meikes-new-35mm-f1-2-gives-nikon-z-shooters-a-fast-prime-for-less/",
+     "source": "DPReview",
+     "published": "2026-12-10T23:55:10.000Z"
+    },
+    {
+     "title": "Laugh out loud: The 2026 Nikon Comedy Wildlife Awards showcase hilarious animal antics",
+     "url": "https://www.dpreview.com/photography/2026-nikon-comedy-wildlife-award-winners/",
+     "source": "DPReview",
+     "published": "2026-12-10T23:41:40.000Z"
+    },
+    {
+     "title": "Boxing robots and Putin phones it in: photos of the day – Thursday",
+     "url": "https://www.theguardian.com/news/gallery/2026/dec/10/photos-of-the-day-thursday",
+     "source": "The Guardian",
+     "published": "2026-12-10T23:05:20.000Z"
+    },
+    {
+     "title": "Chroma Six:17 Review: The Most Well-Rounded Medium Format Panoramic Camera",
+     "url": "https://petapixel.com/2026/12/10/chroma-six17-review-the-most-well-rounded-medium-format-panoramic-camera/",
+     "source": "PetaPixel",
+     "published": "2026-12-10T21:05:18.000Z"
+    },
+    {
+     "title": "Falcam’s TreeRoot Pro Is Taller and Has a Substantially Improved Ball Head",
+     "url": "https://petapixel.com/2026/12/10/falcams-treeroot-pro-is-taller-and-has-a-substantially-improved-ball-head/",
+     "source": "PetaPixel",
+     "published": "2026-12-10T18:07:37.000Z"
+    },
     {
      "title": "The Geminids Meteor Shower Peaks This Weekend: Where to Get the Best View",
      "url": "https://petapixel.com/2026/12/10/the-geminids-meteor-shower-peaks-this-weekend-where-to-get-the-best-view/",
@@ -18,22 +48,10 @@
      "published": "2026-12-10T17:21:01.000Z"
     },
     {
-     "title": "Shutterstock to Cut Contributor Royalties to Photographers for 2027",
-     "url": "https://petapixel.com/2026/12/10/shutterstock-to-cut-contributor-royalties-to-photographers-for-2027/",
-     "source": "PetaPixel",
-     "published": "2026-12-10T16:38:21.000Z"
-    },
-    {
      "title": "What 40 years of photography taught this British bird photographer",
      "url": "https://www.dpreview.com/articles/what-40-years-of-photography-taught-this-british-bird-photographer/",
      "source": "DPReview",
      "published": "2026-12-10T15:28:31.000Z"
-    },
-    {
-     "title": "The Xiaomi 18 Has All the Important Photo Features of the 18 Pro",
-     "url": "https://petapixel.com/2026/12/10/the-xiaomi-18-has-all-the-important-photo-features-of-the-18-pro/",
-     "source": "PetaPixel",
-     "published": "2026-12-10T15:20:41.000Z"
     },
     {
      "title": "As shots rang out, Banjo wanted to run. Instead he took the Bondi pictures seared into Australia’s memory",
@@ -46,24 +64,6 @@
      "url": "https://www.theguardian.com/australia-news/video/2026/dec/11/why-a-photographer-risked-his-own-life-to-document-the-bondi-terror-attack-video-ntwnfb",
      "source": "The Guardian",
      "published": "2026-12-10T14:00:31.000Z"
-    },
-    {
-     "title": "Protests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026",
-     "url": "https://www.theguardian.com/australia-news/gallery/2026/dec/11/protests-bushfires-and-the-dolly-parton-festival-guardian-australias-best-photos-of-2026",
-     "source": "The Guardian",
-     "published": "2026-12-10T14:00:30.000Z"
-    },
-    {
-     "title": "Throwback Thursday: Canon’s PowerShot A720 IS, a forgotten rough diamond",
-     "url": "https://www.dpreview.com/opinion/throwback-thursday-canons-powershot-a720-is-a-forgotten-rough-diamond/",
-     "source": "DPReview",
-     "published": "2026-12-10T14:00:00.000Z"
-    },
-    {
-     "title": "My Gear of the Year is a lens I wish I could have bought as a beginner photographer",
-     "url": "https://www.dpreview.com/opinion/my-gear-of-the-year-is-a-lens-i-wish-i-could-have-bought-as-a-beginner-photographer/",
-     "source": "DPReview",
-     "published": "2026-12-10T14:00:00.000Z"
     }
    ]
   },
@@ -71,6 +71,36 @@
    "id": "ai",
    "name": "AI",
    "items": [
+    {
+     "title": "It’s hackageddon! Have a merry hackmas everyone (unless the supermarkets run out of food) | First Dog on the Moon",
+     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/11/its-hackageddon-have-a-merry-hackmas-everyone-unless-the-supermarkets-run-out-of-food",
+     "source": "The Guardian",
+     "published": "2026-12-11T05:50:33.000Z"
+    },
+    {
+     "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "source": "The Verge",
+     "published": "2026-12-10T21:59:56.000Z"
+    },
+    {
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "source": "The Verge",
+     "published": "2026-12-10T21:28:16.000Z"
+    },
+    {
+     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+     "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+     "source": "Ars Technica",
+     "published": "2026-12-10T19:48:22.000Z"
+    },
+    {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "source": "The Verge",
+     "published": "2026-12-10T19:29:32.000Z"
+    },
     {
      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
      "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
@@ -82,36 +112,6 @@
      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
      "source": "Ars Technica",
      "published": "2026-12-10T17:25:57.000Z"
-    },
-    {
-     "title": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’",
-     "url": "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
-     "source": "The Guardian",
-     "published": "2026-12-10T16:45:52.000Z"
-    },
-    {
-     "title": "Meet the man who designed Anthropic’s wild corporate structure",
-     "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-     "source": "The Verge",
-     "published": "2026-12-10T15:00:00.000Z"
-    },
-    {
-     "title": "I wore Google’s trendy new AI glasses for a week",
-     "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-     "source": "The Verge",
-     "published": "2026-12-10T14:00:00.000Z"
-    },
-    {
-     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-     "source": "The Verge",
-     "published": "2026-12-09T23:19:04.000Z"
-    },
-    {
-     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-     "source": "Ars Technica",
-     "published": "2026-12-09T21:15:28.000Z"
     },
     {
      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -138,64 +138,64 @@
    "name": "UK politics",
    "items": [
     {
-     "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-     "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T17:54:14.000Z"
-    },
-    {
-     "title": "'We'll work for best outcome' say Stormont leaders as budget talks resume",
-     "url": "https://www.bbc.co.uk/news/articles/crgj3xgv20g6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T17:52:21.000Z"
-    },
-    {
-     "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-     "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T17:51:01.000Z"
-    },
-    {
-     "title": "Khan must defend ‘decade of underperformance’ if he runs again, says Tories’ Cleverly – UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+     "title": "Full marks to Burnham: at least he's brave enough to tackle the crises other PMs preferred to forget | Polly Toynbee",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/11/andy-burnham-labour-bbc-social-care-eu",
      "source": "The Guardian",
-     "published": "2026-12-10T17:44:20.000Z"
+     "published": "2026-12-11T06:00:48.000Z"
     },
     {
-     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+     "title": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration",
      "source": "The Guardian",
-     "published": "2026-12-10T17:42:51.000Z"
+     "published": "2026-12-11T06:00:48.000Z"
     },
     {
-     "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-     "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+     "title": "Burnham expected to be drawn into battle over new UN secretary general",
+     "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
      "source": "The Guardian",
-     "published": "2026-12-10T17:35:49.000Z"
+     "published": "2026-12-11T05:00:47.000Z"
     },
     {
-     "title": "Essex to be broken up into five councils",
-     "url": "https://www.bbc.co.uk/news/articles/cm62p1x6r5gno?at_medium=RSS&at_campaign=rss",
+     "title": "More than £9bn of COVID fraud and errors still not recovered, MPs say",
+     "url": "https://news.sky.com/story/more-than-9bn-of-covid-fraud-and-errors-still-not-recovered-mps-say-13622571",
+     "source": "Sky News",
+     "published": "2026-12-11T03:27:00.000Z"
+    },
+    {
+     "title": "£3.85bn fighter jet contract will make war 'less likely', says Streeting",
+     "url": "https://news.sky.com/story/uks-385bn-fighter-jet-contract-will-make-war-less-likely-says-streeting-13622570",
+     "source": "Sky News",
+     "published": "2026-12-11T02:58:00.000Z"
+    },
+    {
+     "title": "Chris Mason: Five big moments for PM before Christmas break",
+     "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T17:27:02.000Z"
+     "published": "2026-12-11T01:53:50.000Z"
+    },
+    {
+     "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+     "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-11T01:34:21.000Z"
+    },
+    {
+     "title": "Construction jobs shielded as visa rules tightened further",
+     "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-10T19:49:11.000Z"
+    },
+    {
+     "title": "New Forest not split in new councils' reorganisation plan",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyme8k8kmno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-10T18:44:51.000Z"
     },
     {
      "title": "New scheme announced in bid to tackle illegal waste sites",
      "url": "https://news.sky.com/story/government-defends-37m-scheme-to-help-tackle-illegal-waste-sites-13622132",
      "source": "Sky News",
      "published": "2026-12-09T22:38:00.000Z"
-    },
-    {
-     "title": "MPs call on UK government to sanction Israeli non-profit accused of promoting illegal settlement activities",
-     "url": "https://news.sky.com/story/mps-call-on-uk-government-to-sanction-israeli-non-profit-accused-of-promoting-illegal-settlement-activities-13621957",
-     "source": "Sky News",
-     "published": "2026-12-09T15:43:00.000Z"
-    },
-    {
-     "title": "Britain urged to invest in second nuclear deterrent as threats rise",
-     "url": "https://news.sky.com/story/uk-urged-to-invest-in-second-nuclear-deterrent-as-threats-rise-13621764",
-     "source": "Sky News",
-     "published": "2026-12-09T01:48:00.000Z"
     }
    ]
   },
@@ -204,64 +204,64 @@
    "name": "Business",
    "items": [
     {
-     "title": "Welfare review was ‘fiscally unserious’, adviser says",
-     "url": "https://www.cityam.com/welfare-review-was-fiscally-unserious-adviser-says/",
-     "source": "City AM",
-     "published": "2026-12-10T17:37:19.000Z"
-    },
-    {
-     "title": "Hogan Lovells strikes again with surprise Wall Street tie-up",
-     "url": "https://www.cityam.com/hogan-lovells-strikes-again-with-surprise-wall-street-tie-up/",
-     "source": "City AM",
-     "published": "2026-12-10T17:33:16.000Z"
-    },
-    {
-     "title": "From Barnet to Wandsworth: Council tax hike plans spread across London",
-     "url": "https://www.cityam.com/from-barnet-to-wandsworth-council-tax-hike-plans-spread-across-london/",
-     "source": "City AM",
-     "published": "2026-12-10T16:19:41.000Z"
-    },
-    {
-     "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
-     "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+     "title": "UK economy stagnated in October as services sector contracted – business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
      "source": "The Guardian",
-     "published": "2026-12-10T15:50:52.000Z"
+     "published": "2026-12-11T07:05:20.000Z"
     },
     {
-     "title": "Woman claims £12m lottery prize after ticket thrown in bin",
-     "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T15:32:07.000Z"
-    },
-    {
-     "title": "Who is Vincent Bolloré, the billionaire who got slapped? | Explainer",
-     "url": "https://www.theguardian.com/world/video/2026/dec/10/who-is-vincent-bollore-the-billionaire-who-got-slapped-explainer",
+     "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+     "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
      "source": "The Guardian",
-     "published": "2026-12-10T15:31:00.000Z"
+     "published": "2026-12-11T07:00:50.000Z"
     },
     {
-     "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-     "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+     "title": "Homes for sale with big kitchens for hosting in England and Wales – in pictures",
+     "url": "https://www.theguardian.com/money/gallery/2026/dec/11/homes-for-sale-big-kitchens-christmas-hosting-england-wales",
      "source": "The Guardian",
-     "published": "2026-12-10T15:14:45.000Z"
+     "published": "2026-12-11T07:00:49.000Z"
     },
     {
-     "title": "Gatwick Airport announces £7bn investment",
-     "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T14:54:14.000Z"
+     "title": "FTSE 100 Live: Stocks to fall further; UK economy stagnated in October",
+     "url": "https://www.cityam.com/ftse-100-live-stocks-to-fall-further-uk-economic-growth-tipped-to-slow/",
+     "source": "City AM",
+     "published": "2026-12-11T06:31:00.000Z"
     },
     {
-     "title": "US inflation steady at 3.7% - here's what is happening with prices",
-     "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+     "title": "What GWR renationalisation means for passengers",
+     "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T14:37:50.000Z"
+     "published": "2026-12-11T06:20:05.000Z"
     },
     {
-     "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-     "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+     "title": "Mice destroy £10k of donated toys before Christmas",
+     "url": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T14:17:21.000Z"
+     "published": "2026-12-11T06:19:42.000Z"
+    },
+    {
+     "title": "Christmas gifts donated for 1,400 children",
+     "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-11T06:15:25.000Z"
+    },
+    {
+     "title": "9 of the best Christmassy things to do in London",
+     "url": "https://www.cityam.com/9-of-the-best-christmassy-things-to-do-in-london/",
+     "source": "City AM",
+     "published": "2026-12-11T06:08:00.000Z"
+    },
+    {
+     "title": "Your job shouldn’t dictate whether you can afford a home",
+     "url": "https://www.cityam.com/your-job-shouldnt-dictate-whether-you-can-afford-a-home/",
+     "source": "City AM",
+     "published": "2026-12-11T06:07:00.000Z"
+    },
+    {
+     "title": "Who is Time Person of The Year Dario Amodei?",
+     "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-11T04:44:15.000Z"
     }
    ]
   },
@@ -270,64 +270,64 @@
    "name": "Tech",
    "items": [
     {
-     "title": "Cryptography for normies",
-     "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-     "source": "The Verge",
-     "published": "2026-12-10T17:37:01.000Z"
+     "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-11T06:46:28.000Z"
     },
     {
-     "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
-     "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+     "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+     "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
      "source": "The Verge",
-     "published": "2026-12-10T17:30:00.000Z"
+     "published": "2026-12-11T02:57:18.000Z"
     },
     {
-     "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
-     "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+     "title": "Fallout season 3 streams in the summer",
+     "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
      "source": "The Verge",
-     "published": "2026-12-10T17:01:08.000Z"
+     "published": "2026-12-11T01:59:20.000Z"
     },
     {
-     "title": "The 2027 Rivian R2 more than lives up to the hype",
-     "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+     "title": "The next BioShock is a new shooter called Memento Mori",
+     "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+     "source": "The Verge",
+     "published": "2026-12-11T01:29:29.000Z"
+    },
+    {
+     "title": "Why packaging is becoming collectable",
+     "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-11T00:02:31.000Z"
+    },
+    {
+     "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+     "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
      "source": "Ars Technica",
-     "published": "2026-12-10T16:19:39.000Z"
+     "published": "2026-12-10T22:31:22.000Z"
+    },
+    {
+     "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+     "source": "Ars Technica",
+     "published": "2026-12-10T21:02:53.000Z"
+    },
+    {
+     "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-10T19:28:58.000Z"
+    },
+    {
+     "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+     "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+     "source": "Ars Technica",
+     "published": "2026-12-10T19:06:48.000Z"
     },
     {
      "title": "ChatGPT spots man is having stroke in chat about tech support",
      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-10T16:09:02.000Z"
-    },
-    {
-     "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-     "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-     "source": "Ars Technica",
-     "published": "2026-12-10T15:15:14.000Z"
-    },
-    {
-     "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-     "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-     "source": "Ars Technica",
-     "published": "2026-12-10T15:00:00.000Z"
-    },
-    {
-     "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-     "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T13:26:22.000Z"
-    },
-    {
-     "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-     "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T11:25:53.000Z"
-    },
-    {
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T10:10:25.000Z"
     }
    ]
   },
@@ -336,52 +336,52 @@
    "name": "Arts",
    "items": [
     {
-     "title": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
-     "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/",
+     "title": "GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance",
+     "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-11T06:49:00.000Z"
+    },
+    {
+     "title": "TV tonight: Rob Brydon’s sweet sitcom about a sad-sack landlord",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/tv-tonight-rob-brydons-sweet-sitcom-about-a-sad-sack-landlord",
+     "source": "The Guardian",
+     "published": "2026-12-11T06:15:48.000Z"
+    },
+    {
+     "title": "The 50 best UK films of 2026",
+     "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+     "source": "The Guardian",
+     "published": "2026-12-11T06:01:30.000Z"
+    },
+    {
+     "title": "Six Dezeen Award shortlisted and regional winning studios that use Programa software",
+     "url": "https://www.dezeen.com/2026/12/11/dezeen-award-regional-winning-studios-programa-software/",
      "source": "Dezeen",
-     "published": "2026-12-10T16:00:00.000Z"
+     "published": "2026-12-11T05:00:00.000Z"
     },
     {
-     "title": "TV presenter Eamonn Holmes dies aged 67",
-     "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T15:50:29.000Z"
-    },
-    {
-     "title": "Eamonn Holmes, breakfast TV host, dies aged 67",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies",
+     "title": "Don McLean’s American Pie is a song so big that it’ll never die | Jesse Hassenger",
+     "url": "https://www.theguardian.com/music/2026/dec/11/don-mclean-death-american-pie-a-song-so-big-it-will-never-die",
      "source": "The Guardian",
-     "published": "2026-12-10T15:46:12.000Z"
+     "published": "2026-12-11T03:02:07.000Z"
     },
     {
-     "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
-     "url": "https://www.bbc.co.uk/news/articles/cly5l45z54go?at_medium=RSS&at_campaign=rss",
+     "title": "Don McLean, singer of American Pie, dies at 81",
+     "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T15:35:47.000Z"
+     "published": "2026-12-11T01:06:31.000Z"
     },
     {
-     "title": "From the sublime to the meticulous: the year in classical recordings",
-     "url": "https://www.theguardian.com/music/2026/dec/10/from-the-sublime-to-the-meticulous-the-year-in-classical-recordings",
-     "source": "The Guardian",
-     "published": "2026-12-10T15:22:20.000Z"
-    },
-    {
-     "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-     "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+     "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+     "url": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T15:21:37.000Z"
+     "published": "2026-12-11T00:00:39.000Z"
     },
     {
-     "title": "There is only one way to save the BBC – and Andy Burnham has got it wrong",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/bbc-licence-fee-funding-reform-survive-streaming-subscription-model",
-     "source": "The Guardian",
-     "published": "2026-12-10T15:00:54.000Z"
-    },
-    {
-     "title": "Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf",
-     "url": "https://www.dezeen.com/2026/12/10/foster-partners-canary-wharf-skyscraper-jp-morgan/",
+     "title": "Tod Williams and Billie Tsien win AIA Gold Medal for \"enduring civic impact\"",
+     "url": "https://www.dezeen.com/2026/12/10/aia-gold-medal-2026-tod-williams-billie-tsien/",
      "source": "Dezeen",
-     "published": "2026-12-10T12:00:00.000Z"
+     "published": "2026-12-10T21:14:47.000Z"
     },
     {
      "title": "Manual rebrands The Social Hub, and it’s about time",
@@ -402,34 +402,40 @@
    "name": "London",
    "items": [
     {
-     "title": "Three charged as Police Scotland investigate 18 organised drug rape cases",
-     "url": "https://www.standard.co.uk/news/uk/sarah-taylor-police-scotland-gisele-pelicot-edinburgh-b1308535.html",
+     "title": "Former archbishop challenges Tommy Robinson’s ‘Christ back into Christmas’ claim",
+     "url": "https://www.standard.co.uk/news/politics/tommy-robinson-london-daily-mail-rowan-williams-church-of-england-b1308610.html",
      "source": "The Standard",
-     "published": "2026-12-10T17:56:59.000Z"
+     "published": "2026-12-11T06:52:34.000Z"
     },
     {
-     "title": "Residents forced to use lift ‘covered in urine and spit’ at south London tower block",
-     "url": "https://www.standard.co.uk/news/london/howard-house-deptford-lewisham-lift-b1308566.html",
+     "title": "Drone gangs behind London prison drops jailed",
+     "url": "https://www.standard.co.uk/news/crime/drong-gang-prison-smuggle-drugs-met-police-b1308541.html",
      "source": "The Standard",
-     "published": "2026-12-10T17:56:37.000Z"
+     "published": "2026-12-11T06:50:35.000Z"
     },
     {
-     "title": "Murder hunt begins as man shot dead in Mile End",
-     "url": "https://www.bbc.co.uk/news/articles/cme3d79dngneo?at_medium=RSS&at_campaign=rss",
+     "title": "Mother's search for answers over son's balcony fall death",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2xydpe61wo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T17:28:20.000Z"
+     "published": "2026-12-11T06:49:56.000Z"
     },
     {
-     "title": "'Serious consequences' if London bridges ignored",
-     "url": "https://www.bbc.co.uk/news/articles/c60qjy8e8vndo?at_medium=RSS&at_campaign=rss",
+     "title": "New DNA clue could solve officer murder, Met says",
+     "url": "https://www.bbc.co.uk/news/articles/ckregl9nrzr8o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T16:41:22.000Z"
+     "published": "2026-12-11T06:18:39.000Z"
     },
     {
-     "title": "Hundreds told to boil water after bacteria found",
-     "url": "https://www.bbc.co.uk/news/articles/cm0evyp22537o?at_medium=RSS&at_campaign=rss",
+     "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+     "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T16:14:07.000Z"
+     "published": "2026-12-11T06:02:24.000Z"
+    },
+    {
+     "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+     "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+     "source": "The Guardian",
+     "published": "2026-12-10T15:50:52.000Z"
     },
     {
      "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
@@ -454,12 +460,6 @@
      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/new-york-us-trolls-lies-london-uk-sadiq-khan",
      "source": "The Guardian",
      "published": "2026-12-10T08:29:36.000Z"
-    },
-    {
-     "title": "Sadiq Khan launches pro-London campaign to challenge Trump’s disinformation",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/09/sadiq-khan-london-campaign-challenge-trump-disinformation",
-     "source": "The Guardian",
-     "published": "2026-12-10T07:01:22.000Z"
     }
    ]
   }
