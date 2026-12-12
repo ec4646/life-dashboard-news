@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-11T23:52:27.605Z",
+ "updated": "2026-12-12T00:54:04.265Z",
  "items": [
+  {
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-12T00:28:04.000Z"
+  },
+  {
+   "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-12T00:11:39.000Z"
+  },
+  {
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T23:53:09.000Z"
+  },
+  {
+   "title": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
+   "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
+   "source": "Good Good Good",
+   "published": "2026-12-11T22:04:00.000Z",
+   "good": true
+  },
   {
    "title": "MP Sultana quits Your Party she founded with Corbyn",
    "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
@@ -20,10 +45,10 @@
    "published": "2026-12-11T22:08:16.000Z"
   },
   {
-   "title": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
-   "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
-   "source": "Good Good Good",
-   "published": "2026-12-11T22:04:00.000Z",
+   "title": "How Himalayan Homes Stay Toasty Without Heaters",
+   "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-11T08:00:28.000Z",
    "good": true
   },
   {
@@ -39,35 +64,10 @@
    "published": "2026-12-11T21:30:04.000Z"
   },
   {
-   "title": "Ryanair reports data breach, affecting half a million passengers",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T21:22:27.000Z"
-  },
-  {
-   "title": "How Himalayan Homes Stay Toasty Without Heaters",
-   "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
-   "source": "Reasons to be Cheerful",
-   "published": "2026-12-11T08:00:28.000Z",
-   "good": true
-  },
-  {
    "title": "Blind BBC News correspondent has surgery to remove both eyes",
    "url": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "published": "2026-12-11T21:21:32.000Z"
-  },
-  {
-   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T20:56:01.000Z"
-  },
-  {
-   "title": "World's oldest person dies aged 117",
-   "url": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T20:27:20.000Z"
   },
   {
    "title": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
@@ -77,10 +77,10 @@
    "good": true
   },
   {
-   "title": "Fatal shooting at US mosque 'targeted attack on Muslim community'",
-   "url": "https://news.sky.com/story/multiple-victims-feared-in-mass-shooting-at-mosque-in-milwaukee-13622810",
-   "source": "Sky News",
-   "published": "2026-12-11T20:10:00.000Z"
+   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T20:56:01.000Z"
   },
   {
    "title": "These children’s hospitals have something unexpected: Radio stations run by kids",
