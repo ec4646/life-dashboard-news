@@ -1,21 +1,51 @@
 {
- "updated": "2026-12-13T06:34:11.298Z",
+ "updated": "2026-12-14T02:36:48.259Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
     {
-     "title": "Chris and Jordan’s List of the Best and Worst Cameras and Lenses of 2026",
-     "url": "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026/",
-     "source": "PetaPixel",
-     "published": "2026-12-12T15:00:29.000Z"
+     "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
+     "url": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
+     "source": "The Guardian",
+     "published": "2026-12-13T22:15:47.000Z"
     },
     {
-     "title": "Tamron in 2026: A Very Successful New Direction",
-     "url": "https://petapixel.com/2026/12/12/tamron-in-2026-a-very-successful-new-direction/",
+     "title": "How Insta360 Grew From a 360-Camera Upstart Into a Global Imaging Powerhouse",
+     "url": "https://petapixel.com/2026/12/13/how-insta360-grew-from-a-360-camera-upstart-into-a-global-imaging-powerhouse/",
      "source": "PetaPixel",
-     "published": "2026-12-12T14:00:13.000Z"
+     "published": "2026-12-13T14:00:21.000Z"
+    },
+    {
+     "title": "YouTube star Trisha Paytas looks back: ‘I was the perfect test subject for a terrible kind of mutant fame’",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/youtube-star-trisha-paytas-looks-back-i-was-the-perfect-test-subject-for-a-terrible-kind-of-mutant-fame",
+     "source": "The Guardian",
+     "published": "2026-12-13T14:00:09.000Z"
+    },
+    {
+     "title": "New York City, steam and shadows – in pictures",
+     "url": "https://www.theguardian.com/us-news/gallery/2026/dec/13/nyc-steam-photo-gallery",
+     "source": "The Guardian",
+     "published": "2026-12-13T14:00:09.000Z"
+    },
+    {
+     "title": "Gear of the Year: The OM System PEN made me rethink what I need from a camera",
+     "url": "https://www.dpreview.com/opinion/gear-of-the-year-the-om-system-pen-made-me-rethink-what-i-need-from-a-camera/",
+     "source": "DPReview",
+     "published": "2026-12-13T14:00:00.000Z"
+    },
+    {
+     "title": "Ricoh Pentax in 2026: The Death of the Pentax DSLR Casts a Long Shadow",
+     "url": "https://petapixel.com/2026/12/13/ricoh-pentax-in-2026-the-death-of-the-pentax-dslr-casts-a-long-shadow/",
+     "source": "PetaPixel",
+     "published": "2026-12-13T13:00:27.000Z"
+    },
+    {
+     "title": "Leica Documentary Celebrates a Century of Photography and the People Behind the Camera",
+     "url": "https://petapixel.com/2026/12/13/leica-documentary-celebrates-a-century-of-photography-and-the-people-behind-the-camera/",
+     "source": "PetaPixel",
+     "published": "2026-12-13T12:00:53.000Z"
     },
     {
      "title": "The DPReview team discusses our picks for our 2026 Annual Awards",
@@ -30,40 +60,10 @@
      "published": "2026-12-12T13:00:00.000Z"
     },
     {
-     "title": "‘I popped my head round the door to ask a question and saw Dandelion perched by the sink‘: Marlee Riddle’s best phone picture",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/marlee-riddle-best-phone-picture-dandelion-cat",
-     "source": "The Guardian",
-     "published": "2026-12-12T11:00:32.000Z"
-    },
-    {
-     "title": "‘We conquered’: Anthony Joshua beats Tyson Fury in heavyweight showdown – in pictures",
-     "url": "https://www.theguardian.com/sport/gallery/2026/dec/12/we-conquered-anthony-joshua-beats-tyson-fury-in-wba-heavyweight-showdown-in-pictures",
-     "source": "The Guardian",
-     "published": "2026-12-12T04:42:38.000Z"
-    },
-    {
-     "title": "Nikon Japan Warns of a Z70 Shortage",
-     "url": "https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage/",
-     "source": "PetaPixel",
-     "published": "2026-12-11T23:00:13.000Z"
-    },
-    {
      "title": "Ron Howard on Making a Portrait of Richard Avedon",
      "url": "https://aperture.org/editorial/ron-howard-on-making-a-portrait-of-richard-avedon/",
      "source": "Aperture",
      "published": "2026-12-11T19:46:20.000Z"
-    },
-    {
-     "title": "The week around the world in 20 pictures",
-     "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/11/the-week-around-the-world-in-20-pictures",
-     "source": "The Guardian",
-     "published": "2026-12-11T18:11:51.000Z"
-    },
-    {
-     "title": "Through a virtual lens: how gamers are using GTA VI’s Photo Studio for social documentation",
-     "url": "https://www.dpreview.com/articles/through-a-virtual-lens-how-gamers-are-using-gta-vis-photo-studio-for-social-documentation/",
-     "source": "DPReview",
-     "published": "2026-12-11T15:00:00.000Z"
     }
    ]
   },
@@ -72,10 +72,28 @@
    "name": "AI",
    "items": [
     {
-     "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
-     "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+     "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
      "source": "The Guardian",
-     "published": "2026-12-13T03:46:04.000Z"
+     "published": "2026-12-14T00:49:41.000Z"
+    },
+    {
+     "title": "Jason White on the irresistible lure of AI – cartoon",
+     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
+     "source": "The Guardian",
+     "published": "2026-12-13T18:20:47.000Z"
+    },
+    {
+     "title": "How to mitigate the impact of datacentres | Letters",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+     "source": "The Guardian",
+     "published": "2026-12-13T17:56:30.000Z"
+    },
+    {
+     "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+     "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+     "source": "The Guardian",
+     "published": "2026-12-13T15:00:07.000Z"
     },
     {
      "title": "Researchers derailed AI cyberattacks with video games",
@@ -84,22 +102,10 @@
      "published": "2026-12-12T19:13:02.000Z"
     },
     {
-     "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
-     "source": "The Guardian",
-     "published": "2026-12-12T19:00:44.000Z"
-    },
-    {
      "title": "OpenAI’s new water and power numbers are missing the big picture",
      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
      "source": "The Verge",
      "published": "2026-12-12T17:24:57.000Z"
-    },
-    {
-     "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-     "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-     "source": "The Guardian",
-     "published": "2026-12-12T17:00:40.000Z"
     },
     {
      "title": "AI fan films have none of their low-budget predecessors’ human charm",
@@ -114,22 +120,16 @@
      "published": "2026-12-11T23:13:05.000Z"
     },
     {
+     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "source": "The Verge",
+     "published": "2026-12-11T19:00:00.000Z"
+    },
+    {
      "title": "Why dim software factories are the way forward",
      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
      "source": "MIT Technology Review",
      "published": "2026-12-11T18:23:07.000Z"
-    },
-    {
-     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-     "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-     "source": "Ars Technica",
-     "published": "2026-12-10T19:48:22.000Z"
-    },
-    {
-     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-     "source": "Ars Technica",
-     "published": "2026-12-10T17:25:57.000Z"
     }
    ]
   },
@@ -138,52 +138,52 @@
    "name": "UK politics",
    "items": [
     {
-     "title": "Burnham says plan will address 'social vandalism' of austerity",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+     "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-13T03:07:27.000Z"
+     "published": "2026-12-14T02:09:48.000Z"
     },
     {
-     "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
-     "url": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
-     "source": "The Guardian",
-     "published": "2026-12-12T22:30:46.000Z"
-    },
-    {
-     "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-     "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+     "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+     "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-12T18:40:53.000Z"
+     "published": "2026-12-14T01:44:41.000Z"
     },
     {
-     "title": "UK seeks Trump backing for major debt deal for poorer countries",
-     "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
-     "source": "The Guardian",
-     "published": "2026-12-12T17:00:39.000Z"
-    },
-    {
-     "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
-     "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
-     "source": "The Guardian",
-     "published": "2026-12-12T16:29:55.000Z"
-    },
-    {
-     "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
-     "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+     "title": "Burnham will call out Putin if he joins G20 via video",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-12T12:37:23.000Z"
+     "published": "2026-12-14T01:18:38.000Z"
     },
     {
-     "title": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
-     "url": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
+     "title": "Burnham rules out Scottish-style model for English social care system",
+     "url": "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system",
      "source": "The Guardian",
-     "published": "2026-12-12T11:43:26.000Z"
+     "published": "2026-12-13T22:30:15.000Z"
     },
     {
-     "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-     "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+     "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+     "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-12T08:06:20.000Z"
+     "published": "2026-12-13T22:00:49.000Z"
+    },
+    {
+     "title": "Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC",
+     "url": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
+     "source": "The Guardian",
+     "published": "2026-12-13T22:00:15.000Z"
+    },
+    {
+     "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+     "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+     "source": "The Guardian",
+     "published": "2026-12-13T20:00:12.000Z"
+    },
+    {
+     "title": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+     "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+     "source": "The Guardian",
+     "published": "2026-12-13T18:00:10.000Z"
     },
     {
      "title": "More than £9bn of COVID fraud and errors still not recovered, MPs say",
@@ -204,64 +204,64 @@
    "name": "Business",
    "items": [
     {
-     "title": "Too few applying for £350 heating subsidy, says MP",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
+     "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+     "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-13T06:17:47.000Z"
+     "published": "2026-12-14T00:01:45.000Z"
     },
     {
-     "title": "Can Europe create a rival to Elon Musk’s Starlink?",
-     "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
-     "source": "The Guardian",
-     "published": "2026-12-13T06:00:05.000Z"
-    },
-    {
-     "title": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
-     "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
-     "source": "The Guardian",
-     "published": "2026-12-12T16:17:01.000Z"
-    },
-    {
-     "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
-     "url": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
-     "source": "The Guardian",
-     "published": "2026-12-12T16:00:38.000Z"
-    },
-    {
-     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T11:14:55.000Z"
-    },
-    {
-     "title": "Free kids' Christmas events at 'challenging time'",
-     "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T09:17:46.000Z"
-    },
-    {
-     "title": "Food bank fears closure could lead to shoplifting",
-     "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T09:07:35.000Z"
-    },
-    {
-     "title": "How International Swimming League overcame war, Covid and lawsuits",
-     "url": "https://www.cityam.com/how-international-swimming-league-overcame-war-covid-and-lawsuits/",
+     "title": "Britain’s data centre crisis puts national security ‘at risk’",
+     "url": "https://www.cityam.com/britains-data-centre-crisis-puts-national-security-at-risk/",
      "source": "City AM",
-     "published": "2026-12-12T07:00:00.000Z"
+     "published": "2026-12-14T00:01:00.000Z"
     },
     {
-     "title": "UK digital sovereignty is not the enemy of innovation",
-     "url": "https://www.cityam.com/uk-digital-sovereignty-is-not-the-enemy-of-innovation/",
+     "title": "Young Londoners drawn back to the office by socialising with colleagues",
+     "url": "https://www.cityam.com/young-londoners-drawn-back-to-the-office-by-socialising-with-colleagues/",
      "source": "City AM",
-     "published": "2026-12-12T05:17:00.000Z"
+     "published": "2026-12-14T00:01:00.000Z"
     },
     {
-     "title": "Deepseek eyes $250bn IPO amid AI price war",
-     "url": "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/",
+     "title": "Should India's bank customers be worried about their money?",
+     "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-13T23:34:11.000Z"
+    },
+    {
+     "title": "Tories urge Burnham to get a grip on Britain’s ballooning benefits bill",
+     "url": "https://www.cityam.com/tories-urge-burnham-to-get-a-grip-on-britains-ballooning-benefits-bill/",
      "source": "City AM",
-     "published": "2026-12-11T16:36:11.000Z"
+     "published": "2026-12-13T22:00:00.000Z"
+    },
+    {
+     "title": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
+     "source": "The Guardian",
+     "published": "2026-12-13T16:45:03.000Z"
+    },
+    {
+     "title": "BBC chief suggests he does not support household levy through council tax",
+     "url": "https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy",
+     "source": "The Guardian",
+     "published": "2026-12-13T16:35:51.000Z"
+    },
+    {
+     "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+     "source": "The Guardian",
+     "published": "2026-12-13T15:54:09.000Z"
+    },
+    {
+     "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+     "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-13T07:13:08.000Z"
+    },
+    {
+     "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+     "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-13T07:12:23.000Z"
     }
    ]
   },
@@ -270,28 +270,40 @@
    "name": "Tech",
    "items": [
     {
-     "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-     "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+     "title": "Justice made more music for GTA VI than the rest of their albums combined",
+     "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
      "source": "The Verge",
-     "published": "2026-12-12T18:00:00.000Z"
+     "published": "2026-12-13T19:43:13.000Z"
     },
     {
-     "title": "Ledger tells Taproot users to move funds",
-     "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+     "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+     "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
      "source": "The Verge",
-     "published": "2026-12-12T17:20:14.000Z"
+     "published": "2026-12-13T15:34:23.000Z"
     },
     {
-     "title": "Boys Noize on his tech obsessions and investing in yourself",
-     "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+     "title": "My favorite albums of 2026",
+     "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
      "source": "The Verge",
-     "published": "2026-12-12T16:00:00.000Z"
+     "published": "2026-12-13T15:30:00.000Z"
+    },
+    {
+     "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+     "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+     "source": "Ars Technica",
+     "published": "2026-12-13T12:05:14.000Z"
     },
     {
      "title": "For sale: Custom space program, ready to launch",
      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
      "source": "Ars Technica",
      "published": "2026-12-12T12:11:14.000Z"
+    },
+    {
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-12T11:14:55.000Z"
     },
     {
      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
@@ -306,12 +318,6 @@
      "published": "2026-12-12T01:00:00.000Z"
     },
     {
-     "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-     "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-     "source": "Ars Technica",
-     "published": "2026-12-11T22:44:19.000Z"
-    },
-    {
      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
@@ -322,12 +328,6 @@
      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-11T20:56:01.000Z"
-    },
-    {
-     "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-     "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-11T16:21:44.000Z"
     }
    ]
   },
@@ -336,64 +336,64 @@
    "name": "Arts",
    "items": [
     {
-     "title": "TV tonight: gruesome goings-on in a Nordic noir set in lovely Lapland",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/13/tv-tonight-gruesome-goings-on-in-a-nordic-noir-set-in-lovely-lapland",
+     "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+     "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-14T01:07:44.000Z"
+    },
+    {
+     "title": "We have no money to keep national theatre going, says Michael Sheen",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-13T21:58:44.000Z"
+    },
+    {
+     "title": "TV actor Lee Majors dies aged 87",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-13T16:43:12.000Z"
+    },
+    {
+     "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/lee-majors-star-the-six-million-dollar-man-dies",
      "source": "The Guardian",
-     "published": "2026-12-13T06:15:00.000Z"
+     "published": "2026-12-13T16:35:23.000Z"
+    },
+    {
+     "title": "Stone cold classic: the shape-shifting genius of Nobel laureate Anne Carson",
+     "url": "https://www.theguardian.com/books/2026/dec/13/stone-cold-classic-the-shape-shifting-genius-of-nobel-laureate-anne-carson",
+     "source": "The Guardian",
+     "published": "2026-12-13T15:00:06.000Z"
+    },
+    {
+     "title": "‘Lost our sense of humour’: Michael Palin laments feud between Monty Python co-stars",
+     "url": "https://www.theguardian.com/culture/2026/dec/13/michael-palin-laments-feud-between-monty-python-co-stars-eric-idle-john-cleese",
+     "source": "The Guardian",
+     "published": "2026-12-13T14:58:27.000Z"
+    },
+    {
+     "title": "Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura",
+     "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+     "source": "Dezeen",
+     "published": "2026-12-13T11:00:00.000Z"
+    },
+    {
+     "title": "‘It takes its toll’: Michael Sheen on spearheading the Welsh National Theatre",
+     "url": "https://www.theguardian.com/culture/2026/dec/13/michael-sheen-spearheading-welsh-national-theatre",
+     "source": "The Guardian",
+     "published": "2026-12-13T10:00:03.000Z"
+    },
+    {
+     "title": "Eight living rooms where wooden panelling adds an organic touch",
+     "url": "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/",
+     "source": "Dezeen",
+     "published": "2026-12-13T10:00:00.000Z"
     },
     {
      "title": "Kristina Dam unveils \"refined and distinctive\" chicken shop in Copenhagen",
      "url": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
      "source": "Dezeen",
      "published": "2026-12-13T06:00:00.000Z"
-    },
-    {
-     "title": "Lacey Turner forced to withdraw from Strictly after injury",
-     "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T21:06:55.000Z"
-    },
-    {
-     "title": "I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua",
-     "url": "https://www.bbc.co.uk/news/articles/cqn4enddgg4wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T19:07:21.000Z"
-    },
-    {
-     "title": "Mid-century Japanese design informs Oscuro Ramen in Mexico City",
-     "url": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
-     "source": "Dezeen",
-     "published": "2026-12-12T18:00:00.000Z"
-    },
-    {
-     "title": "Arrest made over Strictly Come Dancing lewd noises",
-     "url": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T16:45:54.000Z"
-    },
-    {
-     "title": "The Rise and Fall of Little Voice returns with an absolute belter of a star turn",
-     "url": "https://www.theguardian.com/stage/2026/dec/12/the-rise-and-fall-of-little-voice-national-theatre-london",
-     "source": "The Guardian",
-     "published": "2026-12-12T12:00:35.000Z"
-    },
-    {
-     "title": "A glam rock band helped me to overcome shyness – then I got to play with my guitar hero",
-     "url": "https://www.theguardian.com/culture/2026/dec/12/my-cultural-awakening-hush-glam-rock-band-steve-harley-brian-may-guitar",
-     "source": "The Guardian",
-     "published": "2026-12-12T12:00:34.000Z"
-    },
-    {
-     "title": "Manual rebrands The Social Hub, and it’s about time",
-     "url": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
-     "source": "Creative Boom",
-     "published": "2026-12-10T07:00:00.000Z"
-    },
-    {
-     "title": "Maev’s holiday campaign gives dogs a proper seat at the table",
-     "url": "https://www.creativeboom.com/news/maevs-holiday-campaign-gives-dogs-a-proper-seat-at-the-table/",
-     "source": "Creative Boom",
-     "published": "2026-12-10T06:45:00.000Z"
     }
    ]
   },
@@ -402,16 +402,40 @@
    "name": "London",
    "items": [
     {
-     "title": "Michelle Mone pregnant at 55 ‘without fertility treatment’: ‘It’s a miracle’",
-     "url": "https://www.standard.co.uk/news/uk/michelle-mone-pregnant-no-ivf-b1308774.html",
+     "title": "Horoscope today: Your daily guide for Monday, December 14, 2026",
+     "url": "https://www.standard.co.uk/horoscopes/horoscope-today-your-daily-guide-for-monday-december-14-2026-b1308048.html",
      "source": "The Standard",
-     "published": "2026-12-13T06:12:50.000Z"
+     "published": "2026-12-14T01:00:57.000Z"
     },
     {
-     "title": "Meet the ‘artrepreneur’ offering cheap rent to London creatives – from Smithfield to Docklands",
-     "url": "https://www.standard.co.uk/business/creatives-cheap-rent-london-nick-hartwright-projekt-b1308659.html",
+     "title": "Andy Burnham prepared for Putin confrontation at G20",
+     "url": "https://www.standard.co.uk/news/politics/andy-burnham-vladimir-putin-g20-russian-donald-trump-b1308885.html",
      "source": "The Standard",
-     "published": "2026-12-13T06:00:46.000Z"
+     "published": "2026-12-14T00:01:03.000Z"
+    },
+    {
+     "title": "Ex-Southend and West Ham midfielder Butler dies aged 60",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwm2jmd8ngreo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-13T19:04:22.000Z"
+    },
+    {
+     "title": "Three more men arrested after fatal shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl5xkxpygo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-13T17:14:02.000Z"
+    },
+    {
+     "title": "Archbishop of Westminster Richard Moth to become Cardinal",
+     "url": "https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-13T16:14:56.000Z"
+    },
+    {
+     "title": "Walk: The Suffragettes' East End",
+     "url": "https://londonist.com/london/things-to-do/rebellious-walk-east-london",
+     "source": "Londonist",
+     "published": "2026-12-13T10:00:04.000Z"
     },
     {
      "title": "Best Of Londonist: 7-13 December 2026",
@@ -420,34 +444,10 @@
      "published": "2026-12-13T06:00:04.000Z"
     },
     {
-     "title": "Toughened up Barnet fair bet for promotion - Sam Parkin's EFL takeaways",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T21:04:19.000Z"
-    },
-    {
-     "title": "La Rochelle dent Saracens' Champions Cup hopes",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c623jy3d359lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T19:57:08.000Z"
-    },
-    {
-     "title": "Lewis-Potter catches the eye in front of Tuchel",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-12T19:54:58.000Z"
-    },
-    {
      "title": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
      "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
      "source": "The Guardian",
      "published": "2026-12-12T13:56:21.000Z"
-    },
-    {
-     "title": "Five Seasonal Drinks Invented In London To Quaff This Christmas",
-     "url": "https://londonist.com/london/christmas-in-london/christmas-drinks-invented-in-london",
-     "source": "Londonist",
-     "published": "2026-12-12T10:00:02.000Z"
     },
     {
      "title": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth",
