@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:00:32.263Z",
+ "updated": "2026-12-19T19:55:52.734Z",
  "topics": [
   {
    "id": "photography",
@@ -72,13 +72,19 @@
    "name": "AI",
    "items": [
     {
+     "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+     "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+     "source": "The Guardian",
+     "published": "2026-12-19T17:00:41.000Z"
+    },
+    {
      "title": "The year AI got better, and the backlash got worse",
      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
      "source": "The Verge",
      "published": "2026-12-19T15:00:00.000Z"
     },
     {
-     "title": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+     "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
      "source": "The Guardian",
      "published": "2026-12-19T14:00:39.000Z"
@@ -100,12 +106,6 @@
      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
      "source": "The Verge",
      "published": "2026-12-19T13:00:00.000Z"
-    },
-    {
-     "title": "‘It’s me but not me’: can AI give good beauty advice?",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
-     "source": "The Guardian",
-     "published": "2026-12-19T12:00:38.000Z"
     },
     {
      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -207,17 +207,17 @@
      "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
      "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
      "source": "The Guardian",
-     "published": "2026-12-19T13:00:37.000Z"
+     "published": "2026-12-19T17:46:33.000Z"
+    },
+    {
+     "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+     "source": "The Guardian",
+     "published": "2026-12-19T15:19:00.000Z"
     },
     {
      "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
      "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
-     "source": "The Guardian",
-     "published": "2026-12-19T12:00:38.000Z"
-    },
-    {
-     "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-     "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
      "source": "The Guardian",
      "published": "2026-12-19T12:00:38.000Z"
     },
@@ -270,6 +270,12 @@
    "name": "Tech",
    "items": [
     {
+     "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+     "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+     "source": "The Verge",
+     "published": "2026-12-19T18:00:00.000Z"
+    },
+    {
      "title": "The Verge’s 2026 holiday gift guide for kids",
      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
      "source": "The Verge",
@@ -292,12 +298,6 @@
      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-19T01:00:00.000Z"
-    },
-    {
-     "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-     "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-     "source": "The Verge",
-     "published": "2026-12-18T23:47:42.000Z"
     },
     {
      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -336,6 +336,12 @@
    "name": "Arts",
    "items": [
     {
+     "title": "Newkid's Toronto office features a 24-foot-long table",
+     "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
+     "source": "Dezeen",
+     "published": "2026-12-19T16:00:00.000Z"
+    },
+    {
      "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll",
      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
      "source": "The Guardian",
@@ -372,12 +378,6 @@
      "published": "2026-12-19T11:00:00.000Z"
     },
     {
-     "title": "The top 10 home interiors of 2026",
-     "url": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
-     "source": "Dezeen",
-     "published": "2026-12-19T10:00:00.000Z"
-    },
-    {
      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
@@ -402,28 +402,34 @@
    "name": "London",
    "items": [
     {
-     "title": "Liverpool XI vs Tottenham: Predicted lineup, confirmed team news, injury latest for Premier League today",
-     "url": "https://www.standard.co.uk/sport/football/liverpool-fc-xi-vs-tottenham-predicted-lineup-confirmed-team-news-injury-latest-2026-premier-league-b1309394.html",
+     "title": "East London councillor takes council to court for removing Palestinian scarf photo",
+     "url": "https://www.standard.co.uk/news/politics/hackney-green-councillor-pro-palestine-photo-row-b1309652.html",
      "source": "The Standard",
-     "published": "2026-12-19T15:39:54.000Z"
+     "published": "2026-12-19T19:40:48.000Z"
     },
     {
-     "title": "Tottenham XI vs Liverpool: Predicted lineup, confirmed team news, injury latest for Premier League today",
-     "url": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-liverpool-fc-predicted-lineup-confirmed-team-news-injury-latest-2026-premier-league-b1309355.html",
+     "title": "Williams stars in Sarries win on Gloucester return",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxvg2yj773y1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-19T19:38:13.000Z"
+    },
+    {
+     "title": "Cody Gakpo breaks Tottenham hearts as Liverpool snatch late victory in thriller",
+     "url": "https://www.standard.co.uk/sport/football/liverpool-fc-tottenham-premier-league-gakpo-b1309650.html",
      "source": "The Standard",
-     "published": "2026-12-19T15:39:31.000Z"
+     "published": "2026-12-19T19:34:28.000Z"
+    },
+    {
+     "title": "How do you solve a problem like Mavropanos?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5gpyzp8po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-19T18:54:04.000Z"
     },
     {
      "title": "When are roads busiest and have I missed the last post - your essential guide to Christmas",
      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-19T15:32:24.000Z"
-    },
-    {
-     "title": "Rubbish Christmas tree lights up South Norwood",
-     "url": "https://www.bbc.co.uk/news/articles/cx24e4g4d6g2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-19T14:55:02.000Z"
     },
     {
      "title": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
@@ -436,12 +442,6 @@
      "url": "https://londonist.com/london/the-top-exhibitions-to-see-in-london-in-2027",
      "source": "Londonist",
      "published": "2026-12-19T10:00:06.000Z"
-    },
-    {
-     "title": "MP calls for action on site's 'Rainham volcano'",
-     "url": "https://www.bbc.co.uk/news/articles/cqp838m2x5xzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-19T09:48:14.000Z"
     },
     {
      "title": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
