@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:16:57.075Z",
+ "updated": "2026-12-20T20:14:43.090Z",
  "topics": [
   {
    "id": "photography",
@@ -138,40 +138,40 @@
    "name": "UK politics",
    "items": [
     {
-     "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
-     "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+     "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+     "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
      "source": "The Guardian",
-     "published": "2026-12-20T13:07:30.000Z"
+     "published": "2026-12-20T19:24:32.000Z"
     },
     {
-     "title": "Will Burnham’s 10-year plan really change Britain? This family’s story shows the scale of the challenge | John Harris",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge",
+     "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+     "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
      "source": "The Guardian",
-     "published": "2026-12-20T12:00:09.000Z"
+     "published": "2026-12-20T19:09:32.000Z"
     },
     {
      "title": "Briefings against King over Lords plan must stop, says No 10",
      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-20T11:56:22.000Z"
+     "published": "2026-12-20T19:08:49.000Z"
     },
     {
-     "title": "No 10 tries to find source of briefing against king in House of Lords row",
-     "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
+     "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+     "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
      "source": "The Guardian",
-     "published": "2026-12-20T11:07:07.000Z"
+     "published": "2026-12-20T18:13:58.000Z"
+    },
+    {
+     "title": "The Guardian view on healthcare in England: too urban for its own good | Editorial",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-healthcare-in-england-too-urban-for-its-own-good",
+     "source": "The Guardian",
+     "published": "2026-12-20T17:30:11.000Z"
     },
     {
      "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
      "url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-20T08:49:42.000Z"
-    },
-    {
-     "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
-     "source": "The Guardian",
-     "published": "2026-12-20T07:00:02.000Z"
     },
     {
      "title": "PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
@@ -216,10 +216,10 @@
      "published": "2026-12-20T14:00:07.000Z"
     },
     {
-     "title": "How long can organisations keep your data, and should you be concerned?",
-     "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+     "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+     "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
      "source": "The Guardian",
-     "published": "2026-12-20T12:00:05.000Z"
+     "published": "2026-12-20T13:07:30.000Z"
     },
     {
      "title": "Jim Ratcliffe hits out at Burnham’s 10-year plan",
@@ -270,6 +270,12 @@
    "name": "Tech",
    "items": [
     {
+     "title": "The Verge’s 2026 holiday gift guide",
+     "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+     "source": "The Verge",
+     "published": "2026-12-20T18:00:00.000Z"
+    },
+    {
      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
      "source": "The Verge",
@@ -298,12 +304,6 @@
      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
      "source": "Ars Technica",
      "published": "2026-12-19T21:46:30.000Z"
-    },
-    {
-     "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-     "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-     "source": "The Verge",
-     "published": "2026-12-19T18:00:00.000Z"
     },
     {
      "title": "Trump aims to cement lax methane rules for oil and gas",
@@ -335,6 +335,12 @@
    "id": "arts",
    "name": "Arts",
    "items": [
+    {
+     "title": "'Dunesday' helps smash US box office record with $465m weekend",
+     "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-20T20:05:13.000Z"
+    },
     {
      "title": "‘Fun’ to ‘abysmal’: viewers’ verdicts on the new Pride and Prejudice",
      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/fun-to-abysmal-viewers-verdicts-on-the-new-pride-and-prejudice",
@@ -388,12 +394,6 @@
      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-20T03:56:01.000Z"
-    },
-    {
-     "title": "Strictly Come Dancing crowns its latest winner",
-     "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-19T21:49:01.000Z"
     }
    ]
   },
@@ -402,16 +402,16 @@
    "name": "London",
    "items": [
     {
-     "title": "Central London ‘Super Saturday’ footfall plunges 11.7% despite late Oxford Street crowds and cancelled Tube strikes",
-     "url": "https://www.standard.co.uk/news/london/super-saturday-footfall-plunges-despite-pedestrianisation-oxford-street-b1309678.html",
+     "title": "Arsenal survive after losing super strength as champions must address concerning theme",
+     "url": "https://www.standard.co.uk/sport/football/arsenal-fc-analysis-mikel-arteta-b1309713.html",
      "source": "The Standard",
-     "published": "2026-12-20T16:13:22.000Z"
+     "published": "2026-12-20T19:58:02.000Z"
     },
     {
-     "title": "What Manchester United need against Arsenal to avoid being bottom of Premier League table at Christmas",
-     "url": "https://www.standard.co.uk/sport/football/man-utd-premier-league-arsenal-fc-b1309696.html",
+     "title": "Watch: Roy Keane gets into heated exchange over Manchester United star after missed chances vs Arsenal",
+     "url": "https://www.standard.co.uk/sport/football/keane-man-utd-rashford-arsenal-fc-b1309714.html",
      "source": "The Standard",
-     "published": "2026-12-20T16:07:42.000Z"
+     "published": "2026-12-20T19:53:16.000Z"
     },
     {
      "title": "Skating In Trafalgar Square And Sunbathing By Tower Bridge: 13 Photos Of 1930s London",
