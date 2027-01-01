@@ -1,10 +1,28 @@
 {
- "updated": "2027-01-01T13:53:20.739Z",
+ "updated": "2027-01-01T22:24:33.913Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
+    {
+     "title": "The week around the world in 20 pictures",
+     "url": "https://www.theguardian.com/artanddesign/gallery/2027/jan/01/the-week-around-the-world-in-20-pictures",
+     "source": "The Guardian",
+     "published": "2027-01-01T18:01:35.000Z"
+    },
+    {
+     "title": "One Camera I Want Every Brand to Launch in 2027",
+     "url": "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027/",
+     "source": "PetaPixel",
+     "published": "2027-01-01T17:00:13.000Z"
+    },
+    {
+     "title": "Two Sony G Master Zooms Lead the List of Best-Selling Lenses in 2026",
+     "url": "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026/",
+     "source": "PetaPixel",
+     "published": "2027-01-01T15:00:15.000Z"
+    },
     {
      "title": "Start 2027 With These Camera and Photography Gear Deals",
      "url": "https://petapixel.com/2027/01/01/start-2027-with-these-camera-and-photography-gear-deals/",
@@ -36,24 +54,6 @@
      "published": "2026-12-31T22:42:30.000Z"
     },
     {
-     "title": "SmugMug Adds Support for Content Credentials",
-     "url": "https://petapixel.com/2026/12/31/smugmug-adds-support-for-content-credentials/",
-     "source": "PetaPixel",
-     "published": "2026-12-31T22:42:03.000Z"
-    },
-    {
-     "title": "New year celebrations around the world – in pictures",
-     "url": "https://www.theguardian.com/uk-news/gallery/2026/dec/31/new-year-celebrations-around-the-world-in-pictures",
-     "source": "The Guardian",
-     "published": "2026-12-31T21:44:20.000Z"
-    },
-    {
-     "title": "Can Nikon Afford a Seven-Year Flagship Cycle?",
-     "url": "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle/",
-     "source": "PetaPixel",
-     "published": "2026-12-31T20:00:46.000Z"
-    },
-    {
      "title": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years",
      "url": "https://www.dpreview.com/articles/from-paris-to-the-grand-canyon-this-reader-has-photographed-whatever-catches-his-eye-for-66-years/",
      "source": "DPReview",
@@ -72,6 +72,42 @@
    "name": "AI",
    "items": [
     {
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "source": "The Verge",
+     "published": "2027-01-01T21:08:31.000Z"
+    },
+    {
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "source": "The Verge",
+     "published": "2027-01-01T16:56:47.000Z"
+    },
+    {
+     "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+     "url": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+     "source": "The Guardian",
+     "published": "2027-01-01T16:13:51.000Z"
+    },
+    {
+     "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+     "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+     "source": "The Guardian",
+     "published": "2027-01-01T15:00:23.000Z"
+    },
+    {
+     "title": "Inside the lobbying war over the US AI laws",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+     "source": "The Guardian",
+     "published": "2027-01-01T15:00:22.000Z"
+    },
+    {
+     "title": "Martin Rowson on new year 2027 – cartoon",
+     "url": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+     "source": "The Guardian",
+     "published": "2027-01-01T14:18:39.000Z"
+    },
+    {
      "title": "Meet the new tech laws of 2027",
      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
      "source": "The Verge",
@@ -84,30 +120,6 @@
      "published": "2027-01-01T12:00:59.000Z"
     },
     {
-     "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
-     "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
-     "source": "The Guardian",
-     "published": "2027-01-01T12:00:19.000Z"
-    },
-    {
-     "title": "US school group that educates children using AI prepares to open London branch",
-     "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-     "source": "The Guardian",
-     "published": "2027-01-01T12:00:19.000Z"
-    },
-    {
-     "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-     "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
-     "source": "The Guardian",
-     "published": "2027-01-01T11:00:17.000Z"
-    },
-    {
-     "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-     "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
-     "source": "The Guardian",
-     "published": "2027-01-01T06:00:11.000Z"
-    },
-    {
      "title": "2026’s biggest power play",
      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
      "source": "The Verge",
@@ -118,18 +130,6 @@
      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
      "source": "The Verge",
      "published": "2026-12-30T14:28:47.000Z"
-    },
-    {
-     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-     "source": "The Verge",
-     "published": "2026-12-30T13:00:00.000Z"
-    },
-    {
-     "title": "The year AI hacked it all",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-     "source": "The Verge",
-     "published": "2026-12-30T12:00:00.000Z"
     }
    ]
   },
@@ -138,34 +138,34 @@
    "name": "UK politics",
    "items": [
     {
-     "title": "Nuclear plant could be built in south Wales without UK government signoff",
-     "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+     "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+     "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
      "source": "The Guardian",
-     "published": "2027-01-01T13:00:20.000Z"
+     "published": "2027-01-01T17:06:05.000Z"
+    },
+    {
+     "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+     "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+     "source": "The Guardian",
+     "published": "2027-01-01T17:05:16.000Z"
+    },
+    {
+     "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+     "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+     "source": "The Guardian",
+     "published": "2027-01-01T16:54:55.000Z"
+    },
+    {
+     "title": "‘You’d think I’m some kind of monster’: Green party’s Mothin Ali on being a rightwing target",
+     "url": "https://www.theguardian.com/politics/2027/jan/01/green-party-mothin-ali-rightwing-target",
+     "source": "The Guardian",
+     "published": "2027-01-01T14:00:21.000Z"
     },
     {
      "title": "Number of migrants arriving in UK after crossing Channel lowest in six years",
      "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070",
      "source": "Sky News",
      "published": "2027-01-01T11:47:00.000Z"
-    },
-    {
-     "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-     "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
-     "source": "The Guardian",
-     "published": "2027-01-01T10:00:15.000Z"
-    },
-    {
-     "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-     "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-     "source": "The Guardian",
-     "published": "2027-01-01T08:00:13.000Z"
-    },
-    {
-     "title": "Britain’s pubs and churches could thrum with life again – if only the government let them | Simon Jenkins",
-     "url": "https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities",
-     "source": "The Guardian",
-     "published": "2027-01-01T08:00:13.000Z"
     },
     {
      "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
@@ -204,6 +204,24 @@
    "name": "Business",
    "items": [
     {
+     "title": "Will there be a general election in 2027?",
+     "url": "https://www.cityam.com/will-there-be-a-general-election-in-2027/",
+     "source": "City AM",
+     "published": "2027-01-01T17:15:00.000Z"
+    },
+    {
+     "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+     "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+     "source": "The Guardian",
+     "published": "2027-01-01T15:00:22.000Z"
+    },
+    {
+     "title": "Nuclear plant could be built in south Wales without UK government signoff",
+     "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+     "source": "The Guardian",
+     "published": "2027-01-01T13:00:20.000Z"
+    },
+    {
      "title": "How new Employment Rights Act will hit Premier League from today",
      "url": "https://www.cityam.com/how-new-employment-rights-act-will-hit-premier-league-from-today/",
      "source": "City AM",
@@ -216,22 +234,10 @@
      "published": "2027-01-01T12:00:19.000Z"
     },
     {
-     "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-     "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
-     "source": "The Guardian",
-     "published": "2027-01-01T11:00:17.000Z"
-    },
-    {
      "title": "Energy bills rise for millions as price cap jumps by 26%",
      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2027-01-01T10:43:50.000Z"
-    },
-    {
-     "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
-     "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
-     "source": "The Guardian",
-     "published": "2027-01-01T10:00:17.000Z"
     },
     {
      "title": "Energy bills are soaring - here are four things you can do",
@@ -256,12 +262,6 @@
      "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2027-01-01T06:41:47.000Z"
-    },
-    {
-     "title": "I’m a Millennial – my New Year’s wish is that my generation stop being so cringe",
-     "url": "https://www.cityam.com/im-a-millennial-my-new-years-wish-is-that-we-all-stop-being-so-cringe/",
-     "source": "City AM",
-     "published": "2027-01-01T06:00:00.000Z"
     }
    ]
   },
@@ -270,40 +270,40 @@
    "name": "Tech",
    "items": [
     {
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "source": "Ars Technica",
+     "published": "2027-01-01T19:01:50.000Z"
+    },
+    {
+     "title": "Google raises Pixel 11 prices by up to $350",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "source": "The Verge",
+     "published": "2027-01-01T18:03:32.000Z"
+    },
+    {
+     "title": "Bacterial debris can reset cells' internal clocks",
+     "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+     "source": "Ars Technica",
+     "published": "2027-01-01T17:01:02.000Z"
+    },
+    {
+     "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+     "source": "Ars Technica",
+     "published": "2027-01-01T16:21:15.000Z"
+    },
+    {
+     "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+     "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+     "source": "The Verge",
+     "published": "2027-01-01T14:00:00.000Z"
+    },
+    {
      "title": "What to expect at CES 2027",
      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
      "source": "The Verge",
      "published": "2027-01-01T13:00:00.000Z"
-    },
-    {
-     "title": "Strange prehistoric squid was the chunkiest of its kind",
-     "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-     "source": "Ars Technica",
-     "published": "2027-01-01T13:00:00.000Z"
-    },
-    {
-     "title": "What made California storms bad enough to postpone the Rose Parade",
-     "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-     "source": "The Verge",
-     "published": "2026-12-31T19:24:54.000Z"
-    },
-    {
-     "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-     "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-     "source": "Ars Technica",
-     "published": "2026-12-31T13:00:55.000Z"
-    },
-    {
-     "title": "2026: a year in art on The Verge",
-     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-     "source": "The Verge",
-     "published": "2026-12-31T13:00:00.000Z"
-    },
-    {
-     "title": "The best cars Ars Technica drove in 2026",
-     "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-     "source": "Ars Technica",
-     "published": "2026-12-31T12:00:03.000Z"
     },
     {
      "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -336,10 +336,22 @@
    "name": "Arts",
    "items": [
     {
+     "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-01T13:48:33.000Z"
+    },
+    {
      "title": "The best recent poetry – review roundup",
      "url": "https://www.theguardian.com/books/2027/jan/01/the-best-recent-poetry-review-roundup",
      "source": "The Guardian",
      "published": "2027-01-01T12:00:18.000Z"
+    },
+    {
+     "title": "Lana Del Rey reveals release date for two new albums",
+     "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-01T11:19:42.000Z"
     },
     {
      "title": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire",
@@ -360,28 +372,16 @@
      "published": "2027-01-01T10:00:16.000Z"
     },
     {
-     "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
-     "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+     "title": "The Who to return with first album in nearly eight years in 2027",
+     "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2027-01-01T09:22:34.000Z"
+     "published": "2027-01-01T09:40:46.000Z"
     },
     {
      "title": "Happy new year from Dezeen!",
      "url": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
      "source": "Dezeen",
      "published": "2027-01-01T06:00:00.000Z"
-    },
-    {
-     "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-     "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T02:07:11.000Z"
-    },
-    {
-     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T01:08:55.000Z"
     },
     {
      "title": "UNS designs Baku pedestrian bridge to bolster city's \"social life\"",
@@ -402,40 +402,46 @@
    "name": "London",
    "items": [
     {
-     "title": "Barbeary starts for Saracens against former club Bath",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8891yl435o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T13:50:40.000Z"
-    },
-    {
-     "title": "Channel crossing migrant arrivals in 2026 lowest for six years, figures confirm",
-     "url": "https://www.standard.co.uk/news/politics/home-office-channel-english-channel-chris-philp-andy-burnham-b1310830.html",
+     "title": "New series of The Traitors ends on plain sight murder cliffhanger",
+     "url": "https://www.standard.co.uk/showbiz/celebrity-news/claudia-winkleman-bbc-one-jack-caroline-rebecca-b1310888.html",
      "source": "The Standard",
-     "published": "2027-01-01T13:46:50.000Z"
+     "published": "2027-01-01T21:55:43.000Z"
     },
     {
-     "title": "Tottenham XI vs Man City: Confirmed team news, predicted lineup, injury latest for Premier League",
-     "url": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-man-city-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310855.html",
+     "title": "Traitors exec highlights ‘boldness’ of the murder-in-plain-sight cliffhanger",
+     "url": "https://www.standard.co.uk/showbiz/celebrity-news/claudia-winkleman-bbc-traitors-bbc-one-b1310887.html",
      "source": "The Standard",
-     "published": "2027-01-01T13:28:14.000Z"
-    },
-    {
-     "title": "Charlton sign former Brighton winger March",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T13:16:30.000Z"
+     "published": "2027-01-01T21:05:59.000Z"
     },
     {
      "title": "Second teen charged with 17-year-old's murder",
      "url": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2027-01-01T11:16:08.000Z"
+     "published": "2027-01-01T16:35:37.000Z"
+    },
+    {
+     "title": "New Year's Day parade brings colour to London",
+     "url": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-01T15:23:04.000Z"
     },
     {
      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
      "source": "The Guardian",
-     "published": "2027-01-01T10:35:02.000Z"
+     "published": "2027-01-01T14:59:01.000Z"
+    },
+    {
+     "title": "Barbeary starts for Saracens against former club Bath",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8891yl435o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-01T14:51:56.000Z"
+    },
+    {
+     "title": "US school group that educates children using AI prepares to open London branch",
+     "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+     "source": "The Guardian",
+     "published": "2027-01-01T12:00:19.000Z"
     },
     {
      "title": "6 Challenge Events In London In 2027 To Sign Up For Right Now",
@@ -448,12 +454,6 @@
      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
      "source": "The Guardian",
      "published": "2026-12-31T17:00:01.000Z"
-    },
-    {
-     "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-     "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-     "source": "The Guardian",
-     "published": "2026-12-31T15:51:05.000Z"
     },
     {
      "title": "2026: A Year In London Photos",
