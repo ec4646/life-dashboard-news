@@ -1,10 +1,22 @@
 {
- "updated": "2027-01-01T22:24:33.913Z",
+ "updated": "2027-01-02T12:33:35.898Z",
  "topics": [
   {
    "id": "photography",
    "name": "Photography",
    "items": [
+    {
+     "title": "Photographer Documents the Lasting Impact of Northern Ireland’s Troubles",
+     "url": "https://petapixel.com/2027/01/02/photographer-documents-the-lasting-impact-of-northern-irelands-troubles/",
+     "source": "PetaPixel",
+     "published": "2027-01-02T12:00:32.000Z"
+    },
+    {
+     "title": "Three little birds, three sisters who seldom see each other: Susan Fowler’s best phone picture",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/susan-fowler-best-phone-picture-three-sparrows-sisters",
+     "source": "The Guardian",
+     "published": "2027-01-02T11:00:46.000Z"
+    },
     {
      "title": "The week around the world in 20 pictures",
      "url": "https://www.theguardian.com/artanddesign/gallery/2027/jan/01/the-week-around-the-world-in-20-pictures",
@@ -42,18 +54,6 @@
      "published": "2027-01-01T12:04:54.000Z"
     },
     {
-     "title": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
-     "url": "https://www.theguardian.com/environment/gallery/2027/jan/01/week-in-wildlife-rare-white-humpback-whale-courting-flamingos-and-a-hungry-fox",
-     "source": "The Guardian",
-     "published": "2027-01-01T08:00:14.000Z"
-    },
-    {
-     "title": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
-     "url": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/",
-     "source": "PetaPixel",
-     "published": "2026-12-31T22:42:30.000Z"
-    },
-    {
      "title": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years",
      "url": "https://www.dpreview.com/articles/from-paris-to-the-grand-canyon-this-reader-has-photographed-whatever-catches-his-eye-for-66-years/",
      "source": "DPReview",
@@ -72,6 +72,24 @@
    "name": "AI",
    "items": [
     {
+     "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+     "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+     "source": "The Guardian",
+     "published": "2027-01-02T06:00:43.000Z"
+    },
+    {
+     "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+     "url": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+     "source": "The Guardian",
+     "published": "2027-01-02T05:00:39.000Z"
+    },
+    {
+     "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Ep 6 – podcast",
+     "url": "https://www.theguardian.com/news/audio/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-ep-6-podcast",
+     "source": "The Guardian",
+     "published": "2027-01-02T03:00:36.000Z"
+    },
+    {
      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
      "source": "The Verge",
@@ -88,24 +106,6 @@
      "url": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
      "source": "The Guardian",
      "published": "2027-01-01T16:13:51.000Z"
-    },
-    {
-     "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-     "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-     "source": "The Guardian",
-     "published": "2027-01-01T15:00:23.000Z"
-    },
-    {
-     "title": "Inside the lobbying war over the US AI laws",
-     "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
-     "source": "The Guardian",
-     "published": "2027-01-01T15:00:22.000Z"
-    },
-    {
-     "title": "Martin Rowson on new year 2027 – cartoon",
-     "url": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
-     "source": "The Guardian",
-     "published": "2027-01-01T14:18:39.000Z"
     },
     {
      "title": "Meet the new tech laws of 2027",
@@ -138,6 +138,30 @@
    "name": "UK politics",
    "items": [
     {
+     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-02T11:58:49.000Z"
+    },
+    {
+     "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+     "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+     "source": "The Guardian",
+     "published": "2027-01-02T09:56:52.000Z"
+    },
+    {
+     "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+     "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-02T06:01:22.000Z"
+    },
+    {
+     "title": "Nigel Farage marries long-term partner Laure Ferrari",
+     "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-01T19:33:30.000Z"
+    },
+    {
      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
      "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
      "source": "The Guardian",
@@ -156,12 +180,6 @@
      "published": "2027-01-01T16:54:55.000Z"
     },
     {
-     "title": "‘You’d think I’m some kind of monster’: Green party’s Mothin Ali on being a rightwing target",
-     "url": "https://www.theguardian.com/politics/2027/jan/01/green-party-mothin-ali-rightwing-target",
-     "source": "The Guardian",
-     "published": "2027-01-01T14:00:21.000Z"
-    },
-    {
      "title": "Number of migrants arriving in UK after crossing Channel lowest in six years",
      "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070",
      "source": "Sky News",
@@ -178,24 +196,6 @@
      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-12-31T14:57:33.000Z"
-    },
-    {
-     "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
-     "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-30T18:35:33.000Z"
-    },
-    {
-     "title": "Councillor steps down to take new role with Reform",
-     "url": "https://www.bbc.co.uk/news/articles/cmvggegv1xzgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-30T14:53:41.000Z"
-    },
-    {
-     "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-30T10:54:55.000Z"
     }
    ]
   },
@@ -204,34 +204,46 @@
    "name": "Business",
    "items": [
     {
-     "title": "Will there be a general election in 2027?",
-     "url": "https://www.cityam.com/will-there-be-a-general-election-in-2027/",
+     "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+     "url": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+     "source": "The Guardian",
+     "published": "2027-01-02T12:00:49.000Z"
+    },
+    {
+     "title": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+     "url": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+     "source": "The Guardian",
+     "published": "2027-01-02T12:00:48.000Z"
+    },
+    {
+     "title": "Trump: Iran war ‘not finished by a long shot’ – as economic fears mount",
+     "url": "https://www.cityam.com/trump-iran-war-not-finished-by-a-long-shot-as-economic-fears-mount/",
      "source": "City AM",
-     "published": "2027-01-01T17:15:00.000Z"
+     "published": "2027-01-02T11:24:32.000Z"
     },
     {
-     "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-     "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+     "title": "Middle East conflict could tip world closer to recession, economist warns",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-02T10:51:56.000Z"
+    },
+    {
+     "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+     "url": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
      "source": "The Guardian",
-     "published": "2027-01-01T15:00:22.000Z"
+     "published": "2027-01-02T10:00:46.000Z"
     },
     {
-     "title": "Nuclear plant could be built in south Wales without UK government signoff",
-     "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-     "source": "The Guardian",
-     "published": "2027-01-01T13:00:20.000Z"
-    },
-    {
-     "title": "How new Employment Rights Act will hit Premier League from today",
-     "url": "https://www.cityam.com/how-new-employment-rights-act-will-hit-premier-league-from-today/",
+     "title": "Tour de France, Ashes and World Cups: Where brands will spend in sport in 2027",
+     "url": "https://www.cityam.com/tour-de-france-ashes-and-world-cups-where-brands-will-spend-in-sport-in-2027/",
      "source": "City AM",
-     "published": "2027-01-01T13:00:00.000Z"
+     "published": "2027-01-02T07:00:00.000Z"
     },
     {
-     "title": "A role in stone: British teenagers carve out futures in medieval building skills",
-     "url": "https://www.theguardian.com/society/2027/jan/01/british-teenagers-carve-out-futures-in-medieval-building-skills-beverley",
-     "source": "The Guardian",
-     "published": "2027-01-01T12:00:19.000Z"
+     "title": "All roads in 2027 lead to John Healey’s Spending Review",
+     "url": "https://www.cityam.com/all-roads-in-2027-lead-to-john-healeys-spending-review/",
+     "source": "City AM",
+     "published": "2027-01-02T05:00:00.000Z"
     },
     {
      "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -250,18 +262,6 @@
      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2027-01-01T08:59:50.000Z"
-    },
-    {
-     "title": "Greene King boss: Pubs are being hammered but we’re excited for the future",
-     "url": "https://www.cityam.com/greene-king-boss-pubs-are-being-hammered-but-were-excited-for-the-future/",
-     "source": "City AM",
-     "published": "2027-01-01T08:00:00.000Z"
-    },
-    {
-     "title": "Why it's getting easier to end your subscriptions",
-     "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T06:41:47.000Z"
     }
    ]
   },
@@ -336,64 +336,64 @@
    "name": "Arts",
    "items": [
     {
+     "title": "WandaVision helped me survive brain surgery",
+     "url": "https://www.theguardian.com/culture/2027/jan/02/wandavision-helped-me-survive-brain-surgery",
+     "source": "The Guardian",
+     "published": "2027-01-02T12:00:47.000Z"
+    },
+    {
+     "title": "Limestone bricks and timber enclose garden potting shed and sauna in London",
+     "url": "https://www.dezeen.com/2027/01/02/soak-potting-shed-sauna/",
+     "source": "Dezeen",
+     "published": "2027-01-02T11:00:00.000Z"
+    },
+    {
+     "title": "Dezeen's top five houses of December 2026",
+     "url": "https://www.dezeen.com/2027/01/02/top-houses-december-2026/",
+     "source": "Dezeen",
+     "published": "2027-01-02T10:00:00.000Z"
+    },
+    {
+     "title": "Books to look out for in 2027 – debuts",
+     "url": "https://www.theguardian.com/culture/2027/jan/02/books-to-look-out-for-in-2027-debuts",
+     "source": "The Guardian",
+     "published": "2027-01-02T09:00:44.000Z"
+    },
+    {
+     "title": "TV tonight: Ashley Jensen and Mark Bonnar star in a new Scottish comedy",
+     "url": "https://www.theguardian.com/tv-and-radio/2027/jan/02/tv-tonight-ashley-jensen-and-mark-bonnar-star-in-a-new-scottish-comedy",
+     "source": "The Guardian",
+     "published": "2027-01-02T06:15:40.000Z"
+    },
+    {
+     "title": "From Werwulf to The Pitt: your complete entertainment guide to the week ahead",
+     "url": "https://www.theguardian.com/culture/2027/jan/02/going-out-staying-in-werwulf-beethoven-complete-entertainment-guide-week-ahead",
+     "source": "The Guardian",
+     "published": "2027-01-02T06:00:42.000Z"
+    },
+    {
+     "title": "Melt restaurant is a blend of American diner and Parisian brasserie",
+     "url": "https://www.dezeen.com/2027/01/02/melt-restaurant-atelier-ha-paris/",
+     "source": "Dezeen",
+     "published": "2027-01-02T06:00:00.000Z"
+    },
+    {
+     "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+     "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-02T05:27:29.000Z"
+    },
+    {
+     "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-02T02:33:52.000Z"
+    },
+    {
      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2027-01-01T13:48:33.000Z"
-    },
-    {
-     "title": "The best recent poetry – review roundup",
-     "url": "https://www.theguardian.com/books/2027/jan/01/the-best-recent-poetry-review-roundup",
-     "source": "The Guardian",
-     "published": "2027-01-01T12:00:18.000Z"
-    },
-    {
-     "title": "Lana Del Rey reveals release date for two new albums",
-     "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T11:19:42.000Z"
-    },
-    {
-     "title": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire",
-     "url": "https://www.theguardian.com/culture/2027/jan/01/the-musicians-you-need-to-know-in-2027-leeds-tronica-duo-kiosk-dance-with-the-ghosts-of-cabaret-voltaire",
-     "source": "The Guardian",
-     "published": "2027-01-01T10:00:18.000Z"
-    },
-    {
-     "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
-     "url": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
-     "source": "The Guardian",
-     "published": "2027-01-01T10:00:17.000Z"
-    },
-    {
-     "title": "Alice Winn: ‘Bridget Jones’s Diary is still one of the funniest books I’ve ever read’",
-     "url": "https://www.theguardian.com/books/2027/jan/01/alice-winn-bridget-joness-diary-is-still-one-of-the-funniest-books-ive-ever-read",
-     "source": "The Guardian",
-     "published": "2027-01-01T10:00:16.000Z"
-    },
-    {
-     "title": "The Who to return with first album in nearly eight years in 2027",
-     "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T09:40:46.000Z"
-    },
-    {
-     "title": "Happy new year from Dezeen!",
-     "url": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
-     "source": "Dezeen",
-     "published": "2027-01-01T06:00:00.000Z"
-    },
-    {
-     "title": "UNS designs Baku pedestrian bridge to bolster city's \"social life\"",
-     "url": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
-     "source": "Dezeen",
-     "published": "2026-12-31T11:00:00.000Z"
-    },
-    {
-     "title": "Dezeen's top 10 architecture and design videos of 2026",
-     "url": "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/",
-     "source": "Dezeen",
-     "published": "2026-12-31T10:00:00.000Z"
     }
    ]
   },
@@ -402,40 +402,52 @@
    "name": "London",
    "items": [
     {
-     "title": "New series of The Traitors ends on plain sight murder cliffhanger",
-     "url": "https://www.standard.co.uk/showbiz/celebrity-news/claudia-winkleman-bbc-one-jack-caroline-rebecca-b1310888.html",
+     "title": "Why Luke Shaw is missing from Manchester United squad against Brighton today",
+     "url": "https://www.standard.co.uk/sport/football/luke-shaw-man-utd-squad-injury-news-everton-b1310910.html",
      "source": "The Standard",
-     "published": "2027-01-01T21:55:43.000Z"
+     "published": "2027-01-02T12:18:24.000Z"
     },
     {
-     "title": "Traitors exec highlights ‘boldness’ of the murder-in-plain-sight cliffhanger",
-     "url": "https://www.standard.co.uk/showbiz/celebrity-news/claudia-winkleman-bbc-traitors-bbc-one-b1310887.html",
+     "title": "Bukayo Saka injury update as Arsenal stars spotted ahead of Ipswich game",
+     "url": "https://www.standard.co.uk/sport/football/arsenal-fc-saka-injury-update-b1310914.html",
      "source": "The Standard",
-     "published": "2027-01-01T21:05:59.000Z"
+     "published": "2027-01-02T12:16:23.000Z"
     },
     {
-     "title": "Second teen charged with 17-year-old's murder",
-     "url": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T16:35:37.000Z"
+     "title": "The resolution I kept: I set aside my fears – and started cycling in the city",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/the-resolution-i-kept-i-set-aside-my-fears-and-started-cycling-in-the-city",
+     "source": "The Guardian",
+     "published": "2027-01-02T10:00:45.000Z"
     },
     {
-     "title": "New Year's Day parade brings colour to London",
-     "url": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss",
+     "title": "Man, 79, stabbed to death in Brixton",
+     "url": "https://www.bbc.co.uk/news/articles/cmn99jqdp9y0o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2027-01-01T15:23:04.000Z"
+     "published": "2027-01-02T09:34:45.000Z"
+    },
+    {
+     "title": "Boy, 14, funds granddad's friend's wheelchair",
+     "url": "https://www.bbc.co.uk/news/articles/cm70203g9zx0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-02T08:04:09.000Z"
+    },
+    {
+     "title": "Locals oppose immigration removal centre",
+     "url": "https://www.bbc.co.uk/news/articles/c3ewvexdyeweo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-02T08:02:56.000Z"
+    },
+    {
+     "title": "Georgian Londoners' Insatiable Fetish For 'Jelly Houses'",
+     "url": "https://londonist.com/london/history/jelly-houses-georgian-london",
+     "source": "Londonist",
+     "published": "2027-01-02T08:00:00.000Z"
     },
     {
      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
      "source": "The Guardian",
      "published": "2027-01-01T14:59:01.000Z"
-    },
-    {
-     "title": "Barbeary starts for Saracens against former club Bath",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8891yl435o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2027-01-01T14:51:56.000Z"
     },
     {
      "title": "US school group that educates children using AI prepares to open London branch",
@@ -448,18 +460,6 @@
      "url": "https://londonist.com/london/things-to-do/challenge-events-london-this-year-sign-up",
      "source": "Londonist",
      "published": "2027-01-01T09:10:00.000Z"
-    },
-    {
-     "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-     "source": "The Guardian",
-     "published": "2026-12-31T17:00:01.000Z"
-    },
-    {
-     "title": "2026: A Year In London Photos",
-     "url": "https://londonist.com/london/art-and-photography/london-in-pictures-2026",
-     "source": "Londonist",
-     "published": "2026-12-31T08:00:00.000Z"
     }
    ]
   }
